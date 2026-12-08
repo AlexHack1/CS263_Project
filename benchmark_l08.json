@@ -1,0 +1,369 @@
+{
+  "Course/L08_ExpLang.lean": {
+    "runs": [
+      {
+        "is_warmup": true,
+        "wall_ms": 16156.622399983462,
+        "metrics": {
+          "attribute application": 253.0,
+          "blocked (unaccounted)": 709.0,
+          "compilation (IR)": 15.0,
+          "compilation (LCNF base)": 204.0,
+          "compilation (LCNF impure)": 78.5,
+          "compilation (LCNF mono)": 141.0,
+          "congr simp thm": 12.7,
+          "elaboration": 372.0,
+          "fix level params": 2.63,
+          "import": 4810.0,
+          "initialization": 38.8,
+          "instantiate metavars": 5.01,
+          "interpretation": 7600.0,
+          "let-to-have transformation": 0.448,
+          "linting": 48.2,
+          "module linting": 0.008,
+          "overlappingInstancesLinter": 41.3,
+          "parsing": 33.5,
+          "process pre-definitions": 30.2,
+          "share common exprs": 9.41,
+          "simp": 1410.0,
+          "tactic execution": 601.0,
+          "tacticAnalysis": 169.0,
+          "type checking": 110.0,
+          "typeclass inference": 247.0
+        },
+        "exit_code": 0,
+        "log": "logs\\default\\L08_ExpLang_warmup1.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 15263.853499956895,
+        "metrics": {
+          "attribute application": 205.0,
+          "blocked (unaccounted)": 478.0,
+          "compilation (IR)": 9.68,
+          "compilation (LCNF base)": 131.0,
+          "compilation (LCNF impure)": 52.1,
+          "compilation (LCNF mono)": 92.7,
+          "congr simp thm": 11.1,
+          "elaboration": 246.0,
+          "fix level params": 1.21,
+          "import": 4600.0,
+          "initialization": 68.0,
+          "instantiate metavars": 4.17,
+          "interpretation": 6890.0,
+          "let-to-have transformation": 0.37,
+          "linting": 36.4,
+          "module linting": 0.0099,
+          "overlappingInstancesLinter": 22.5,
+          "parsing": 26.4,
+          "process pre-definitions": 25.1,
+          "share common exprs": 8.21,
+          "simp": 1310.0,
+          "tactic execution": 505.0,
+          "tacticAnalysis": 91.7,
+          "type checking": 94.0,
+          "typeclass inference": 174.0
+        },
+        "exit_code": 0,
+        "log": "logs\\default\\L08_ExpLang_run1.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 14677.7618000051,
+        "metrics": {
+          "attribute application": 174.0,
+          "blocked (unaccounted)": 493.0,
+          "compilation (IR)": 10.1,
+          "compilation (LCNF base)": 126.0,
+          "compilation (LCNF impure)": 54.1,
+          "compilation (LCNF mono)": 98.9,
+          "congr simp thm": 10.9,
+          "elaboration": 248.0,
+          "fix level params": 1.18,
+          "import": 4490.0,
+          "initialization": 38.4,
+          "instantiate metavars": 4.38,
+          "interpretation": 7000.0,
+          "let-to-have transformation": 0.378,
+          "linting": 38.3,
+          "module linting": 0.0243,
+          "overlappingInstancesLinter": 23.0,
+          "parsing": 24.9,
+          "process pre-definitions": 24.5,
+          "share common exprs": 8.3,
+          "simp": 1240.0,
+          "tactic execution": 488.0,
+          "tacticAnalysis": 94.6,
+          "type checking": 93.0,
+          "typeclass inference": 179.0
+        },
+        "exit_code": 0,
+        "log": "logs\\default\\L08_ExpLang_run2.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 14654.256300011184,
+        "metrics": {
+          "attribute application": 172.0,
+          "blocked (unaccounted)": 504.0,
+          "compilation (IR)": 10.2,
+          "compilation (LCNF base)": 136.0,
+          "compilation (LCNF impure)": 55.3,
+          "compilation (LCNF mono)": 96.3,
+          "congr simp thm": 10.6,
+          "elaboration": 246.0,
+          "fix level params": 1.26,
+          "import": 4470.0,
+          "initialization": 40.2,
+          "instantiate metavars": 4.58,
+          "interpretation": 6870.0,
+          "let-to-have transformation": 0.372,
+          "linting": 36.8,
+          "module linting": 0.0107,
+          "overlappingInstancesLinter": 22.0,
+          "parsing": 25.9,
+          "process pre-definitions": 24.9,
+          "share common exprs": 8.79,
+          "simp": 1240.0,
+          "tactic execution": 487.0,
+          "tacticAnalysis": 109.0,
+          "type checking": 95.5,
+          "typeclass inference": 177.0
+        },
+        "exit_code": 0,
+        "log": "logs\\default\\L08_ExpLang_run3.txt"
+      }
+    ],
+    "summary": {
+      "wall_ms_mean": 14865.290533324393,
+      "wall_ms_stdev": 345.3656843270136,
+      "categories": {
+        "attribute application": {
+          "mean_ms": 183.66666666666666,
+          "stdev_ms": 18.502252115170556,
+          "runs_ms": [
+            205.0,
+            174.0,
+            172.0
+          ]
+        },
+        "blocked (unaccounted)": {
+          "mean_ms": 491.6666666666667,
+          "stdev_ms": 13.051181300301261,
+          "runs_ms": [
+            478.0,
+            493.0,
+            504.0
+          ]
+        },
+        "compilation (IR)": {
+          "mean_ms": 9.993333333333332,
+          "stdev_ms": 0.2759226944876649,
+          "runs_ms": [
+            9.68,
+            10.1,
+            10.2
+          ]
+        },
+        "compilation (LCNF base)": {
+          "mean_ms": 131.0,
+          "stdev_ms": 5.0,
+          "runs_ms": [
+            131.0,
+            126.0,
+            136.0
+          ]
+        },
+        "compilation (LCNF impure)": {
+          "mean_ms": 53.833333333333336,
+          "stdev_ms": 1.6165807537309502,
+          "runs_ms": [
+            52.1,
+            54.1,
+            55.3
+          ]
+        },
+        "compilation (LCNF mono)": {
+          "mean_ms": 95.96666666666667,
+          "stdev_ms": 3.1134118476894987,
+          "runs_ms": [
+            92.7,
+            98.9,
+            96.3
+          ]
+        },
+        "congr simp thm": {
+          "mean_ms": 10.866666666666667,
+          "stdev_ms": 0.2516611478423584,
+          "runs_ms": [
+            11.1,
+            10.9,
+            10.6
+          ]
+        },
+        "elaboration": {
+          "mean_ms": 246.66666666666666,
+          "stdev_ms": 1.1547005383792515,
+          "runs_ms": [
+            246.0,
+            248.0,
+            246.0
+          ]
+        },
+        "fix level params": {
+          "mean_ms": 1.2166666666666666,
+          "stdev_ms": 0.040414518843273836,
+          "runs_ms": [
+            1.21,
+            1.18,
+            1.26
+          ]
+        },
+        "import": {
+          "mean_ms": 4520.0,
+          "stdev_ms": 70.0,
+          "runs_ms": [
+            4600.0,
+            4490.0,
+            4470.0
+          ]
+        },
+        "initialization": {
+          "mean_ms": 48.86666666666667,
+          "stdev_ms": 16.594376557536993,
+          "runs_ms": [
+            68.0,
+            38.4,
+            40.2
+          ]
+        },
+        "instantiate metavars": {
+          "mean_ms": 4.376666666666667,
+          "stdev_ms": 0.20502032419575714,
+          "runs_ms": [
+            4.17,
+            4.38,
+            4.58
+          ]
+        },
+        "interpretation": {
+          "mean_ms": 6920.0,
+          "stdev_ms": 70.0,
+          "runs_ms": [
+            6890.0,
+            7000.0,
+            6870.0
+          ]
+        },
+        "let-to-have transformation": {
+          "mean_ms": 0.37333333333333335,
+          "stdev_ms": 0.0041633319989322695,
+          "runs_ms": [
+            0.37,
+            0.378,
+            0.372
+          ]
+        },
+        "linting": {
+          "mean_ms": 37.166666666666664,
+          "stdev_ms": 1.0016652800877808,
+          "runs_ms": [
+            36.4,
+            38.3,
+            36.8
+          ]
+        },
+        "module linting": {
+          "mean_ms": 0.014966666666666666,
+          "stdev_ms": 0.008092795149596542,
+          "runs_ms": [
+            0.0099,
+            0.0243,
+            0.0107
+          ]
+        },
+        "overlappingInstancesLinter": {
+          "mean_ms": 22.5,
+          "stdev_ms": 0.5,
+          "runs_ms": [
+            22.5,
+            23.0,
+            22.0
+          ]
+        },
+        "parsing": {
+          "mean_ms": 25.73333333333333,
+          "stdev_ms": 0.7637626158259734,
+          "runs_ms": [
+            26.4,
+            24.9,
+            25.9
+          ]
+        },
+        "process pre-definitions": {
+          "mean_ms": 24.833333333333332,
+          "stdev_ms": 0.3055050463303898,
+          "runs_ms": [
+            25.1,
+            24.5,
+            24.9
+          ]
+        },
+        "share common exprs": {
+          "mean_ms": 8.433333333333334,
+          "stdev_ms": 0.31214312956291823,
+          "runs_ms": [
+            8.21,
+            8.3,
+            8.79
+          ]
+        },
+        "simp": {
+          "mean_ms": 1263.3333333333333,
+          "stdev_ms": 40.414518843273804,
+          "runs_ms": [
+            1310.0,
+            1240.0,
+            1240.0
+          ]
+        },
+        "tactic execution": {
+          "mean_ms": 493.3333333333333,
+          "stdev_ms": 10.115993936995679,
+          "runs_ms": [
+            505.0,
+            488.0,
+            487.0
+          ]
+        },
+        "tacticAnalysis": {
+          "mean_ms": 98.43333333333334,
+          "stdev_ms": 9.26516774447896,
+          "runs_ms": [
+            91.7,
+            94.6,
+            109.0
+          ]
+        },
+        "type checking": {
+          "mean_ms": 94.16666666666667,
+          "stdev_ms": 1.2583057392117916,
+          "runs_ms": [
+            94.0,
+            93.0,
+            95.5
+          ]
+        },
+        "typeclass inference": {
+          "mean_ms": 176.66666666666666,
+          "stdev_ms": 2.516611478423583,
+          "runs_ms": [
+            174.0,
+            179.0,
+            177.0
+          ]
+        }
+      }
+    }
+  }
+}

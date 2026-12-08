@@ -1,0 +1,12 @@
+{"set": "MIN6", "run": 1, "mode": "noext-noleak", "modules": 2178, "constants": 216490, "core_ms": 1605.501700, "finalize_ms": 389.937800}
+{"set": "MIN6", "run": 2, "mode": "noext-noleak", "modules": 2178, "constants": 216490, "core_ms": 1720.974800, "finalize_ms": 341.829200}
+{"set": "MIN6", "run": 3, "mode": "noext-noleak", "modules": 2178, "constants": 216490, "core_ms": 1721.007800, "finalize_ms": 340.460800}
+{"set": "MIN6", "run": 1, "mode": "noext", "modules": 2178, "constants": 216490, "core_ms": 1785.404500, "finalize_ms": 407.461000}
+{"set": "MIN6", "run": 2, "mode": "noext", "modules": 2178, "constants": 216490, "core_ms": 1977.322700, "finalize_ms": 415.415300}
+{"set": "MIN6", "run": 3, "mode": "noext", "modules": 2178, "constants": 216490, "core_ms": 1718.527600, "finalize_ms": 420.213500}
+{"set": "FULL", "run": 1, "mode": "noext-noleak", "modules": 4525, "constants": 431949, "core_ms": 3260.902700, "finalize_ms": 684.958500}
+{"set": "FULL", "run": 2, "mode": "noext-noleak", "modules": 4525, "constants": 431949, "core_ms": 3219.345500, "finalize_ms": 765.049700}
+{"set": "FULL", "run": 3, "mode": "noext-noleak", "modules": 4525, "constants": 431949, "core_ms": 3241.091100, "finalize_ms": 666.979100}
+{"set": "FULL", "run": 1, "mode": "noext", "modules": 4525, "constants": 431949, "core_ms": 4442.891400, "finalize_ms": 1524.950800}
+{"set": "FULL", "run": 2, "mode": "noext", "modules": 4525, "constants": 431949, "core_ms": 3975.583000, "finalize_ms": 872.207200}
+{"set": "FULL", "run": 3, "mode": "noext", "modules": 4525, "constants": 431949, "core_ms": 3714.920300, "finalize_ms": 892.203800}

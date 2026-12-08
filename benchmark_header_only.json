@@ -1,0 +1,161 @@
+{
+  "C:\\Users\\alexa\\Programming\\UCSB\\cs263\\CS263_Project\\bench\\HeaderOnly.lean": {
+    "runs": [
+      {
+        "is_warmup": true,
+        "wall_ms": 318990.67180004204,
+        "metrics": {
+          "elaboration": 5.44,
+          "import": 230000.0,
+          "initialization": 40.1,
+          "interpretation": 17900.0,
+          "linting": 88.0,
+          "module linting": 0.363,
+          "overlappingInstancesLinter": 16.0,
+          "parsing": 0.455,
+          "tacticAnalysis": 62.5
+        },
+        "exit_code": 0,
+        "log": "logs\\HeaderOnly_warmup1.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 22317.835200054105,
+        "metrics": {
+          "elaboration": 0.195,
+          "import": 6410.0,
+          "initialization": 41.8,
+          "interpretation": 12600.0,
+          "linting": 0.291,
+          "module linting": 0.0025,
+          "overlappingInstancesLinter": 2.94,
+          "parsing": 0.009,
+          "tacticAnalysis": 19.1
+        },
+        "exit_code": 0,
+        "log": "logs\\HeaderOnly_run1.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 23221.594900009222,
+        "metrics": {
+          "elaboration": 0.408,
+          "import": 6650.0,
+          "initialization": 38.7,
+          "interpretation": 13500.0,
+          "linting": 1.04,
+          "module linting": 0.0036,
+          "overlappingInstancesLinter": 4.19,
+          "parsing": 0.0419,
+          "tacticAnalysis": 47.7
+        },
+        "exit_code": 0,
+        "log": "logs\\HeaderOnly_run2.txt"
+      },
+      {
+        "is_warmup": false,
+        "wall_ms": 18612.65759996604,
+        "metrics": {
+          "elaboration": 0.16,
+          "import": 6080.0,
+          "initialization": 108.0,
+          "interpretation": 8770.0,
+          "linting": 0.304,
+          "module linting": 0.0029,
+          "overlappingInstancesLinter": 2.94,
+          "parsing": 0.0125,
+          "tacticAnalysis": 17.5
+        },
+        "exit_code": 0,
+        "log": "logs\\HeaderOnly_run3.txt"
+      }
+    ],
+    "summary": {
+      "wall_ms_mean": 21384.029233343124,
+      "wall_ms_stdev": 2442.2471100466278,
+      "categories": {
+        "elaboration": {
+          "mean_ms": 0.2543333333333333,
+          "stdev_ms": 0.13422493558699639,
+          "runs_ms": [
+            0.195,
+            0.408,
+            0.16
+          ]
+        },
+        "import": {
+          "mean_ms": 6380.0,
+          "stdev_ms": 286.18176042508367,
+          "runs_ms": [
+            6410.0,
+            6650.0,
+            6080.0
+          ]
+        },
+        "initialization": {
+          "mean_ms": 62.833333333333336,
+          "stdev_ms": 39.14617903874315,
+          "runs_ms": [
+            41.8,
+            38.7,
+            108.0
+          ]
+        },
+        "interpretation": {
+          "mean_ms": 11623.333333333334,
+          "stdev_ms": 2511.6992919800996,
+          "runs_ms": [
+            12600.0,
+            13500.0,
+            8770.0
+          ]
+        },
+        "linting": {
+          "mean_ms": 0.545,
+          "stdev_ms": 0.42873185092782645,
+          "runs_ms": [
+            0.291,
+            1.04,
+            0.304
+          ]
+        },
+        "module linting": {
+          "mean_ms": 0.003,
+          "stdev_ms": 0.0005567764362830022,
+          "runs_ms": [
+            0.0025,
+            0.0036,
+            0.0029
+          ]
+        },
+        "overlappingInstancesLinter": {
+          "mean_ms": 3.356666666666667,
+          "stdev_ms": 0.7216878364870325,
+          "runs_ms": [
+            2.94,
+            4.19,
+            2.94
+          ]
+        },
+        "parsing": {
+          "mean_ms": 0.021133333333333334,
+          "stdev_ms": 0.018069403236779386,
+          "runs_ms": [
+            0.009,
+            0.0419,
+            0.0125
+          ]
+        },
+        "tacticAnalysis": {
+          "mean_ms": 28.1,
+          "stdev_ms": 16.992939710362066,
+          "runs_ms": [
+            19.1,
+            47.7,
+            17.5
+          ]
+        }
+      }
+    }
+  }
+}

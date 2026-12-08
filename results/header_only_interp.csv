@@ -1,0 +1,1636 @@
+rank,constant,ms,package,prefix,kind
+1,Mathlib.Tactic.ToDual.guessNameExt,150.000,Mathlib,Mathlib.Tactic,environment extension
+2,Mathlib.Tactic.ToDual.to_dual,143.000,Mathlib,Mathlib.Tactic,parser / syntax
+3,Mathlib.Tactic.ToAdditive.guessNameExt,129.000,Mathlib,Mathlib.Tactic,environment extension
+4,"Mathlib.Tactic.ToDual.commandTo_dual_insert_cast_fun_:=_,_",46.200,Mathlib,Mathlib.Tactic,parser / syntax
+5,Aesop.Frontend.saturate,44.700,Aesop,Aesop,other (macro/elab/attr/...)
+6,CategoryTheory.Prod.term_×ₘ_,41.600,CategoryTheory,CategoryTheory,parser / syntax
+7,Mathlib.Notation3.notation3,40.800,Mathlib,Mathlib.Notation3,other (macro/elab/attr/...)
+8,"Batteries.ExtendedBinder.term∃ᵉ_,_",38.300,Batteries,Batteries,parser / syntax
+9,Aesop.Frontend.Parser.declareRuleSets,34.100,Aesop,Aesop,parser / syntax
+10,Mathlib.Tactic.Translate.reorder,33.100,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+11,"Mathlib.Tactic.ToDual.commandTo_dual_name_hint__,,",30.500,Mathlib,Mathlib.Tactic,parser / syntax
+12,Mathlib.Tactic.TFAE.Parser.tfaeHaveDecl,29.900,Mathlib,Mathlib.Tactic,parser / syntax
+13,Batteries.Tactic.Lint.command#lint+-*Only___,27.900,Batteries,Batteries,parser / syntax
+14,Lean.Parser.Attr.simps,25.900,Lean,Lean.Parser,parser / syntax
+15,BigOperators.bigsum,25.400,BigOperators,BigOperators,other (macro/elab/attr/...)
+16,Mathlib.Tactic.ToDual.commandTo_dual_insert_cast_:=_,24.700,Mathlib,Mathlib.Tactic,parser / syntax
+17,Mathlib.Tactic.ExtendDocs.commandExtend_docs__Before__After_,24.300,Mathlib,Mathlib.Tactic,parser / syntax
+18,Aesop.Frontend.Parser.showRules,24.100,Aesop,Aesop,parser / syntax
+19,Mathlib.Linter.HaveILetI.tacticHaveI__,23.500,Mathlib,Mathlib.Linter,parser / syntax
+20,Mathlib.Tactic.LinearCombinationPrime.linearCombination',23.500,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+21,Mathlib.Tactic.ExtractGoal.extractGoal,22.900,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+22,_private.Aesop.Frontend.Extension.0.Aesop.Frontend.initFn._@.Aesop.Frontend.Extension.3818590508._hygCtx._hyg.2._boxed,22.400,Aesop,_private,init function
+23,Mathlib.Linter.UnusedTactic.command#allow_unused_tactic!___,22.200,Mathlib,Mathlib.Linter,parser / syntax
+24,Mathlib.Tactic.LinearCombination.linearCombination,22.100,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+25,Mathlib.Tactic.Choose.choose,21.500,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+26,Mathlib.Meta.setBuilder,17.700,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+27,LeanSearchClient.loogle_cmd,17.700,LeanSearchClient,LeanSearchClient,parser / syntax
+28,Batteries.Tactic.casePatt,17.200,Batteries,Batteries,other (macro/elab/attr/...)
+29,Aesop.Frontend.Parser.tactic_clause(Rule_sets:=[_]),16.500,Aesop,Aesop,parser / syntax
+30,Lean.Elab.Command.openPrivate,16.400,Lean,Lean.Elab,other (macro/elab/attr/...)
+31,Mathlib.Tactic.casesM,16.200,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+32,Aesop.Frontend.Parser.addRules,16.100,Aesop,Aesop,parser / syntax
+33,_private.Mathlib.Tactic.Widget.LibraryRewrite.0.Mathlib.Tactic.LibraryRewrite.initFn._@.Mathlib.Tactic.Widget.LibraryRewrite.1677067558._hygCtx._hyg.2._boxed,15.700,Mathlib,_private,init function
+34,Mathlib.Tactic.Peel.peel,15.700,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+35,_private.Mathlib.Tactic.Polynomial.Core.0.Mathlib.Tactic.Polynomial.initFn._@.Mathlib.Tactic.Polynomial.Core.737497776._hygCtx._hyg.2._boxed,15.600,Mathlib,_private,init function
+36,Lean.Elab.Command.command_Irreducible_def____,15.600,Lean,Lean.Elab,parser / syntax
+37,Batteries.Tactic.command#help_Option___,15.500,Batteries,Batteries,parser / syntax
+38,_private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.ignoreTacticKindsRef,15.400,Mathlib,_private,other (macro/elab/attr/...)
+39,Lean.Parser.Command.initialize_simps_projections,15.400,Lean,Lean.Parser,parser / syntax
+40,_private.Aesop.Frontend.Attribute.0.Aesop.Frontend.initFn._@.Aesop.Frontend.Attribute.2269118540._hygCtx._hyg.2._boxed,15.200,Aesop,_private,init function
+41,Aesop.Frontend.Parser.builder_option(Transparency:=_),14.300,Aesop,Aesop,parser / syntax
+42,Batteries.CodeAction.tactic_code_action,14.300,Batteries,Batteries,parser / syntax
+43,Parser.Attr.functor_norm,14.300,Parser,Parser,parser / syntax
+44,Mathlib.Tactic.casesType,14.200,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+45,Mathlib.Tactic.dsimpPercent,14.200,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+46,Mathlib.Tactic.LibrarySearch.observe,14.100,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+47,Mathlib.Tactic.tacticSimp_intro_____..Only_,14.100,Mathlib,Mathlib.Tactic,parser / syntax
+48,_private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._lam_4._@.Mathlib.Tactic.Positivity.Core.3395534674._hygCtx._hyg.2._boxed,14.100,Mathlib,_private,init function
+49,Mathlib.Tactic.intervalCases,13.900,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+50,Mathlib.Tactic.to_fun,13.700,Mathlib,Mathlib.Tactic,parser / syntax
+51,Mathlib.Tactic.ToDual.to_dual_ignore_args,13.600,Mathlib,Mathlib.Tactic,parser / syntax
+52,Mathlib.Tactic.DeprecateTo.commandDeprecateTo______,13.400,Mathlib,Mathlib.Tactic,parser / syntax
+53,Mathlib.Tactic.convert,13.200,Mathlib,Mathlib.Tactic,parser / syntax
+54,lemma,13.100,lemma,lemma,other (macro/elab/attr/...)
+55,Batteries.Linter.UnnecessarySeqFocus.multigoalAttr,13.000,Batteries,Batteries,other (macro/elab/attr/...)
+56,Batteries.Util.LibraryNote.commandLibrary_note___,13.000,Batteries,Batteries,parser / syntax
+57,Mathlib.Tactic.lift,12.900,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+58,Mathlib.Tactic.Translate.translateReorder.quot,12.600,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+59,Mathlib.Tactic.setTactic,12.600,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+60,command#import_diff_,12.500,command#import_diff_,command#import_diff_,parser / syntax
+61,Mathlib.Tactic.induction',12.400,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+62,Mathlib.Tactic.filterUpwards,12.300,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+63,Mathlib.Tactic.ITauto.itauto,12.200,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+64,Mathlib.Linter.UnusedTactic.allowedRef,12.100,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+65,Mathlib.Tactic.haveIdLhs',12.000,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+66,Mathlib.Tactic.ByContra.byContra!,11.900,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+67,Mathlib.Tactic.Monotonicity.mono,11.600,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+68,Aesop.Frontend.Parser.builder_option(Immediate:=[_]),11.400,Aesop,Aesop,parser / syntax
+69,Aesop.Frontend.Parser.eraseRules,11.300,Aesop,Aesop,parser / syntax
+70,Mathlib.Command.MinImports.minImpsStx,11.300,Mathlib,Mathlib.Command,other (macro/elab/attr/...)
+71,Mathlib.Tactic.Push.pushAttr,11.200,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+72,Batteries.Tactic.command#help_Cat+______,11.000,Batteries,Batteries,parser / syntax
+73,Mathlib.Tactic.Sat.commandLrat_proof_Example____,10.900,Mathlib,Mathlib.Tactic,parser / syntax
+74,Mathlib.Tactic.Conv.convLHS,10.800,Mathlib,Mathlib.Tactic,parser / syntax
+75,Mathlib.Tactic.wlog,10.800,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+76,Algebra.subalgebra_adjoin,10.800,Algebra,Algebra,parser / syntax
+77,_private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._@.Mathlib.Tactic.Positivity.Core.1480635622._hygCtx._hyg.2._boxed,10.700,Mathlib,_private,init function
+78,Aesop.Frontend.Parser.Aesop.attr_rules.quot,10.600,Aesop,Aesop,parser / syntax
+79,"Mathlib.Tactic.tacticSwap_var__,,",10.500,Mathlib,Mathlib.Tactic,parser / syntax
+80,Aesop.Frontend.Parser.Aesop.bool_lit.quot,10.400,Aesop,Aesop,parser / syntax
+81,Mathlib.Tactic.GCongr.gcongr,10.400,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+82,Mathlib.Tactic.Monotonicity.Attr.mono,10.300,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+83,Mathlib.Tactic.tactic#check__,10.100,Mathlib,Mathlib.Tactic,parser / syntax
+84,Mathlib.Tactic.linarith,10.100,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+85,Mathlib.Tactic.Nontriviality.nontriviality,9.900,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+86,Aesop.Frontend.Parser.tactic_clause(Config:=_),9.880,Aesop,Aesop,parser / syntax
+87,_private.Mathlib.Tactic.Linter.CommandRanges.0.Mathlib.Linter.CommandRanges.initFn._@.Mathlib.Tactic.Linter.CommandRanges.1154947710._hygCtx._hyg.2._boxed,9.870,Mathlib,_private,init function
+88,Aesop.Frontend.Parser.feature__4,9.730,Aesop,Aesop,parser / syntax
+89,Mathlib.Meta.FunProp.funPropTacStx,9.610,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+90,_private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.unusedTacticLinter._lam_0._boxed,9.570,Mathlib,_private,parser / syntax
+91,_private.Mathlib.Tactic.DeriveFintype.0.Mathlib.Deriving.Fintype.initFn._@.Mathlib.Tactic.DeriveFintype.1866687142._hygCtx._hyg.2._boxed,9.550,Mathlib,_private,init function
+92,_private.Mathlib.Tactic.Translate.ToDual.0.Mathlib.Tactic.ToDual.initFn._@.Mathlib.Tactic.Translate.ToDual.4009335259._hygCtx._hyg.2._boxed,9.500,Mathlib,_private,init function
+93,Mathlib.Tactic.scopedNS,9.490,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+94,Mathlib.Tactic.ModCases.tacticMod_cases_:_%_,9.470,Mathlib,Mathlib.Tactic,parser / syntax
+95,Batteries.Tactic.tacticTrans___,9.380,Batteries,Batteries,parser / syntax
+96,Batteries.Linter.UnreachableTactic.unreachableTacticLinter._lam_0._boxed,9.370,Batteries,Batteries,parser / syntax
+97,"Mathlib.Notation3.termExpand_binders%(_=>_)_,_",9.340,Mathlib,Mathlib.Notation3,parser / syntax
+98,_private.Mathlib.Tactic.Translate.ToAdditive.0.Mathlib.Tactic.ToAdditive.initFn._@.Mathlib.Tactic.Translate.ToAdditive.3091569921._hygCtx._hyg.2._boxed,9.330,Mathlib,_private,init function
+99,Aesop.Frontend.Parser.showStats,9.290,Aesop,Aesop,parser / syntax
+100,_private.Mathlib.Tactic.Linter.Whitespace.0.Mathlib.Linter.Style.Whitespace.initFn._@.Mathlib.Tactic.Linter.Whitespace.391367517._hygCtx._hyg.2._boxed,9.280,Mathlib,_private,init function
+101,Mathlib.Tactic.Polyrith.tacticPolyrithOnly[_],9.280,Mathlib,Mathlib.Tactic,parser / syntax
+102,ProofWidgets.withPanelWidgetsTacticStx,9.240,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+103,Mathlib.Tactic.tacticAlgebraize__,9.230,Mathlib,Mathlib.Tactic,parser / syntax
+104,_private.Mathlib.Tactic.AdaptationNote.0.initFn._@.Mathlib.Tactic.AdaptationNote.1330411147._hygCtx._hyg.2._boxed,9.100,Mathlib,_private,init function
+105,_private.Mathlib.Tactic.DepRewrite.0.Mathlib.Tactic.DepRewrite.initFn._@.Mathlib.Tactic.DepRewrite.762945641._hygCtx._hyg.2._boxed,9.060,Mathlib,_private,init function
+106,_private.Mathlib.Tactic.Linter.Header.0.Mathlib.Linter.Style.header.initFn._@.Mathlib.Tactic.Linter.Header.1276962649._hygCtx._hyg.2._boxed,9.030,Mathlib,_private,init function
+107,_private.Mathlib.Tactic.CategoryTheory.ToApp.0.Mathlib.Tactic.CategoryTheory.ToApp.initFn._@.Mathlib.Tactic.CategoryTheory.ToApp.3382173775._hygCtx._hyg.2._boxed,9.020,Mathlib,_private,init function
+108,Lean.Elab.Tactic.clearExceptTactic,9.000,Lean,Lean.Elab,other (macro/elab/attr/...)
+109,Aesop.Frontend.Parser.Aesop.rule_expr.quot,8.990,Aesop,Aesop,parser / syntax
+110,_private.Mathlib.Tactic.CrossRefAttribute.0.Mathlib.CrossRef.initFn._@.Mathlib.Tactic.CrossRefAttribute.2143948442._hygCtx._hyg.2._boxed,8.870,Mathlib,_private,init function
+111,Congr!.congr!,8.850,Congr!,Congr!,other (macro/elab/attr/...)
+112,_private.Mathlib.Tactic.CategoryTheory.Reassoc.0.Mathlib.Tactic.Reassoc.initFn._@.Mathlib.Tactic.CategoryTheory.Reassoc.1740786265._hygCtx._hyg.2._boxed,8.840,Mathlib,_private,init function
+113,Batteries.Tactic.command#help_Note___,8.830,Batteries,Batteries,parser / syntax
+114,Mathlib.Tactic.Push.pushStx,8.820,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+115,Mathlib.Tactic.Recall.recall,8.820,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+116,command#find_home!_,8.800,command#find_home!_,command#find_home!_,parser / syntax
+117,Set.term𝒫_,8.800,Set,Set,parser / syntax
+118,Mathlib.Tactic.NoncommRing.noncomm_ring,8.800,Mathlib,Mathlib.Tactic,parser / syntax
+119,finiteness,8.780,finiteness,finiteness,other (macro/elab/attr/...)
+120,Function.term_∘'_,8.770,Function,Function,parser / syntax
+121,_private.Mathlib.Tactic.CategoryTheory.Elementwise.0.Mathlib.Tactic.Elementwise.initFn._@.Mathlib.Tactic.CategoryTheory.Elementwise.3754623819._hygCtx._hyg.2._boxed,8.670,Mathlib,_private,init function
+122,Batteries.Linter.UnnecessarySeqFocus.unnecessarySeqFocusLinter._lam_1._boxed,8.640,Batteries,Batteries,parser / syntax
+123,Batteries.Tactic.command#help_AttrAttribute___,8.590,Batteries,Batteries,parser / syntax
+124,Aesop.Frontend.Parser.aesopTactic,8.570,Aesop,Aesop,parser / syntax
+125,_private.Mathlib.Tactic.ProxyType.0.Mathlib.ProxyType.initFn._@.Mathlib.Tactic.ProxyType.56113752._hygCtx._hyg.2._boxed,8.530,Mathlib,_private,init function
+126,Mathlib.Notation3.expandFoldl,8.520,Mathlib,Mathlib.Notation3,other (macro/elab/attr/...)
+127,Mathlib.Tactic.rsuffices,8.500,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+128,Batteries.Linter.UnreachableTactic.ignoreTacticKindsRef,8.480,Batteries,Batteries,other (macro/elab/attr/...)
+129,Mathlib.Tactic.namePowerVarsOver,8.450,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+130,Aesop.BaseRuleSet.add,8.430,Aesop,Aesop,other (macro/elab/attr/...)
+131,Lean.Elab.Tactic.finCases,8.330,Lean,Lean.Elab,other (macro/elab/attr/...)
+132,notation_class,8.300,notation_class,notation_class,parser / syntax
+133,Mathlib.Tactic.GCongr.gcongrAttr,8.280,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+134,Aesop.BaseRuleSet.add,8.270,Aesop,Aesop,other (macro/elab/attr/...)
+135,_private.Mathlib.Tactic.FunProp.Attr.0.Mathlib.Meta.FunProp.initFn._@.Mathlib.Tactic.FunProp.Attr.1199799326._hygCtx._hyg.2._boxed,8.240,Mathlib,_private,init function
+136,Mathlib.Tactic.command#clear_deprecations___Really,8.240,Mathlib,Mathlib.Tactic,parser / syntax
+137,Mathlib.Tactic.Order.tacticOrder_,8.210,Mathlib,Mathlib.Tactic,parser / syntax
+138,Mathlib.Tactic.applyWith,8.190,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+139,Batteries.Tactic.congrConfigWith,8.190,Batteries,Batteries,other (macro/elab/attr/...)
+140,Lean.Elab.Term.withoutCDot,8.170,Lean,Lean.Elab,other (macro/elab/attr/...)
+141,Mathlib.Tactic.tacticNth_rewrite_____,8.140,Mathlib,Mathlib.Tactic,parser / syntax
+142,Mathlib.Tactic.GRewrite.tacticNth_grewrite_____,8.090,Mathlib,Mathlib.Tactic,parser / syntax
+143,_private.Aesop.Saturate.0.Aesop.initFn._@.Aesop.Saturate.2642905901._hygCtx._hyg.2._boxed,8.060,Aesop,_private,init function
+144,bdsimp,8.000,bdsimp,bdsimp,other (macro/elab/attr/...)
+145,_private.Mathlib.Tactic.CategoryTheory.Monoidal.Datatypes.0.Mathlib.Tactic.Monoidal.initFn._@.Mathlib.Tactic.CategoryTheory.Monoidal.Datatypes.76606406._hygCtx._hyg.2._boxed,7.990,Mathlib,_private,init function
+146,Mathlib.Tactic.rename',7.980,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+147,eqns,7.910,eqns,eqns,other (macro/elab/attr/...)
+148,Mathlib.Tactic.ByCases.byCases!,7.880,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+149,Mathlib.Tactic.command#check'_,7.880,Mathlib,Mathlib.Tactic,parser / syntax
+150,Mathlib.Tactic.subsingletonStx,7.840,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+151,adaptationNoteCmd,7.820,adaptationNoteCmd,adaptationNoteCmd,other (macro/elab/attr/...)
+152,Matrix.matrixNotation,7.800,Matrix,Matrix,other (macro/elab/attr/...)
+153,Mathlib.Tactic.ToDual.attrTo_dual?_,7.740,Mathlib,Mathlib.Tactic,parser / syntax
+154,_private.Mathlib.Tactic.GCongr.Core.0.Mathlib.Tactic.GCongr.initFn._@.Mathlib.Tactic.GCongr.Core.703138361._hygCtx._hyg.2._boxed,7.710,Mathlib,_private,init function
+155,_private.Mathlib.Tactic.SetNotationForOrder.0.Mathlib.Meta.SetNotationForOrder.initFn._@.Mathlib.Tactic.SetNotationForOrder.2300165026._hygCtx._hyg.2._boxed,7.670,Mathlib,_private,init function
+156,Mathlib.Tactic.Polynomial.polynomialExt,7.670,Mathlib,Mathlib.Tactic,environment extension
+157,_private.Mathlib.Tactic.ToFun.0.Mathlib.Tactic.initFn._@.Mathlib.Tactic.ToFun.2055784324._hygCtx._hyg.2._boxed,7.660,Mathlib,_private,init function
+158,_private.Mathlib.Tactic.MkIffOfInductiveProp.0.Mathlib.Tactic.MkIff.initFn._@.Mathlib.Tactic.MkIffOfInductiveProp.1665152415._hygCtx._hyg.2._boxed,7.630,Mathlib,_private,init function
+159,Lean.Elab.Command.exportPrivate,7.610,Lean,Lean.Elab,other (macro/elab/attr/...)
+160,_private.Mathlib.Tactic.Push.Attr.0.Mathlib.Tactic.Push.initFn._@.Mathlib.Tactic.Push.Attr.2591766601._hygCtx._hyg.2._boxed,7.590,Mathlib,_private,init function
+161,_private.Mathlib.Tactic.GCongr.ForwardAttr.0.Mathlib.Tactic.GCongr.initFn._@.Mathlib.Tactic.GCongr.ForwardAttr.3318740503._hygCtx._hyg.2._boxed,7.580,Mathlib,_private,init function
+162,ProofWidgets.Jsx.proofWidgetsJsxAttrVal{_},7.530,ProofWidgets,ProofWidgets,parser / syntax
+163,_private.Mathlib.Tactic.Explode.Datatypes.0.Mathlib.Explode.initFn._@.Mathlib.Tactic.Explode.Datatypes.2645827398._hygCtx._hyg.2._boxed,7.520,Mathlib,_private,init function
+164,Aesop.Frontend.Parser.Aesop.tactic_clause.quot,7.520,Aesop,Aesop,parser / syntax
+165,_private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._@.Batteries.CodeAction.Attr.2443277903._hygCtx._hyg.2._boxed,7.510,Batteries,_private,init function
+166,Batteries.Tactic.Alias.aliasExt,7.500,Batteries,Batteries,environment extension
+167,_private.Mathlib.Tactic.Linter.Multigoal.0.Mathlib.Linter.Style.multiGoal.initFn._@.Mathlib.Tactic.Linter.Multigoal.276707340._hygCtx._hyg.2._boxed,7.500,Mathlib,_private,init function
+168,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.63533076._hygCtx._hyg.2._boxed,7.500,Plausible,_private,init function
+169,Mathlib.Tactic.namePolyVarsOver,7.480,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+170,Mathlib.Linter.Style.show,7.440,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+171,_private.Mathlib.Tactic.PPWithUniv.0.Mathlib.PPWithUniv.initFn._@.Mathlib.Tactic.PPWithUniv.1553184991._hygCtx._hyg.2._boxed,7.410,Mathlib,_private,init function
+172,Mathlib.Tactic.splitIfs,7.380,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+173,"Batteries.ExtendedBinder.term∀ᵉ_,_",7.360,Batteries,Batteries,parser / syntax
+174,Lean.Elab.Tactic.inhabit,7.320,Lean,Lean.Elab,other (macro/elab/attr/...)
+175,Parser.Attr.rclike_simps,7.310,Parser,Parser,parser / syntax
+176,_private.Batteries.Tactic.Lint.Basic.0.Batteries.Tactic.Lint.initFn._@.Batteries.Tactic.Lint.Basic.3164034710._hygCtx._hyg.2._boxed,7.300,Batteries,_private,init function
+177,transImportsStx,7.280,transImportsStx,transImportsStx,other (macro/elab/attr/...)
+178,OreLocalization.term__[_⁻¹_],7.270,OreLocalization,OreLocalization,parser / syntax
+179,_private.Mathlib.Tactic.Bound.Attribute.0.Mathlib.Tactic.Bound.initFn._@.Mathlib.Tactic.Bound.Attribute.1868565755._hygCtx._hyg.2._boxed,7.180,Mathlib,_private,init function
+180,_private.Mathlib.Tactic.Variable.0.Mathlib.Command.Variable.initFn._@.Mathlib.Tactic.Variable.1422233303._hygCtx._hyg.2._boxed,7.130,Mathlib,_private,init function
+181,tacticBound[_],7.120,tacticBound[_],tacticBound[_],parser / syntax
+182,CategoryTheory.Bicategory.term_⥤ᵒᵖᴸ_,7.120,CategoryTheory,CategoryTheory,parser / syntax
+183,_private.Mathlib.Tactic.DeriveCountable.0.Mathlib.Deriving.Countable.initFn._@.Mathlib.Tactic.DeriveCountable.2905788527._hygCtx._hyg.2._boxed,7.090,Mathlib,_private,init function
+184,_private.Mathlib.Tactic.CategoryTheory.Bicategory.Datatypes.0.Mathlib.Tactic.Bicategory.initFn._@.Mathlib.Tactic.CategoryTheory.Bicategory.Datatypes.1569332283._hygCtx._hyg.2._boxed,7.060,Mathlib,_private,init function
+185,Mathlib.CountHeartbeats.tactic#count_heartbeats!_In__,7.060,Mathlib,Mathlib.CountHeartbeats,parser / syntax
+186,_private.Mathlib.Tactic.Translate.Core.0.Mathlib.Tactic.Translate.initFn._@.Mathlib.Tactic.Translate.Core.1162112896._hygCtx._hyg.2._boxed,7.040,Mathlib,_private,init function
+187,Mathlib.Tactic.useSyntax,7.030,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+188,Mathlib.Tactic.Slice.sliceRHS,7.010,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+189,linarithToGrindRegressions,7.010,linarithToGrindRegressions,linarithToGrindRegressions,other (macro/elab/attr/...)
+190,_private.Mathlib.Tactic.FastInstance.0.Mathlib.Elab.FastInstance.initFn._@.Mathlib.Tactic.FastInstance.414705255._hygCtx._hyg.2._boxed,6.990,Mathlib,_private,init function
+191,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.setOption.initFn._@.Mathlib.Tactic.Linter.Style.3512398344._hygCtx._hyg.2._boxed,6.960,Mathlib,_private,init function
+192,_private.Mathlib.Tactic.NormNum.Core.0.Mathlib.Meta.NormNum.initFn._@.Mathlib.Tactic.NormNum.Core.3041507515._hygCtx._hyg.2._boxed,6.950,Mathlib,_private,init function
+193,Mathlib.Tactic.CategoryStar.termCategory*__,6.920,Mathlib,Mathlib.Tactic,parser / syntax
+194,Mathlib.Tactic.Elementwise.termElementwise_of%_,6.910,Mathlib,Mathlib.Tactic,parser / syntax
+195,_private.Mathlib.Tactic.DeriveEncodable.0.Mathlib.Deriving.Encodable.initFn._@.Mathlib.Tactic.DeriveEncodable.342706281._hygCtx._hyg.2._boxed,6.890,Mathlib,_private,init function
+196,Mathlib.Tactic.tacticApply_At_,6.890,Mathlib,Mathlib.Tactic,parser / syntax
+197,Qq.Impl.term_qq_match_←_|_In_,6.850,Qq,Qq,parser / syntax
+198,Mathlib.Tactic.Contrapose.contrapose,6.820,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+199,_private.Mathlib.Tactic.GRewrite.Core.0.Mathlib.Tactic.GRewrite.initFn._@.Mathlib.Tactic.GRewrite.Core.3959275054._hygCtx._hyg.2._boxed,6.810,Mathlib,_private,init function
+200,_private.Mathlib.Tactic.Linter.UpstreamableDecl.0.Mathlib.Linter.DoubleImports.initFn._@.Mathlib.Tactic.Linter.UpstreamableDecl.380890088._hygCtx._hyg.2._boxed,6.810,Mathlib,_private,init function
+201,_private.Mathlib.Tactic.Widget.StringDiagram.0.Mathlib.Tactic.Widget.StringDiagram.initFn._@.Mathlib.Tactic.Widget.StringDiagram.3159654386._hygCtx._hyg.2._boxed,6.800,Mathlib,_private,init function
+202,_private.Batteries.Tactic.Lint.Frontend.0.Batteries.Tactic.Lint.initFn._@.Batteries.Tactic.Lint.Frontend.971841226._hygCtx._hyg.2._boxed,6.790,Batteries,_private,init function
+203,_private.Mathlib.Tactic.Linter.MinImports.0.Mathlib.Linter.MinImports.initFn._@.Mathlib.Tactic.Linter.MinImports.1947129272._hygCtx._hyg.2._boxed,6.780,Mathlib,_private,init function
+204,_private.Mathlib.Tactic.Linter.AuxLemma.0.Mathlib.Linter.AuxLemma.initFn._@.Mathlib.Tactic.Linter.AuxLemma.2530988339._hygCtx._hyg.2._boxed,6.760,Mathlib,_private,init function
+205,Convex.term[_-[_]_],6.740,Convex,Convex,parser / syntax
+206,_private.Mathlib.Tactic.Linter.Lint.0.Mathlib.Linter.DupNamespaceLinter.initFn._@.Mathlib.Tactic.Linter.Lint.3996576634._hygCtx._hyg.2._boxed,6.730,Mathlib,_private,init function
+207,_private.Mathlib.Tactic.Linter.FlexibleLinter.0.Mathlib.Linter.Flexible.initFn._@.Mathlib.Tactic.Linter.FlexibleLinter.242819373._hygCtx._hyg.2._boxed,6.720,Mathlib,_private,init function
+208,Quotient.term⟦_⟧,6.720,Quotient,Quotient,parser / syntax
+209,term|___|ₘ,6.720,term|___|ₘ,term|___|ₘ,parser / syntax
+210,eqnsAttribute,6.710,eqnsAttribute,eqnsAttribute,other (macro/elab/attr/...)
+211,Mathlib.GuardExceptions.parseCmd,6.700,Mathlib,Mathlib.GuardExceptions,other (macro/elab/attr/...)
+212,_private.Batteries.Tactic.GeneralizeProofs.0.Batteries.Tactic.initFn._@.Batteries.Tactic.GeneralizeProofs.228762948._hygCtx._hyg.2._boxed,6.690,Batteries,_private,init function
+213,_private.Mathlib.Tactic.Linter.OldObtain.0.Mathlib.Linter.Style.initFn._@.Mathlib.Tactic.Linter.OldObtain.3115300298._hygCtx._hyg.2._boxed,6.660,Mathlib,_private,init function
+214,BigOperators.bigexpect,6.660,BigOperators,BigOperators,other (macro/elab/attr/...)
+215,Aesop.doElemAesop_trace![_]__,6.650,Aesop,Aesop,parser / syntax
+216,Mathlib.Tactic.Substs.substs,6.650,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+217,CategoryTheory.term_≌_,6.640,CategoryTheory,CategoryTheory,parser / syntax
+218,_private.Mathlib.Tactic.Linarith.Datatypes.0.initFn._@.Mathlib.Tactic.Linarith.Datatypes.189509315._hygCtx._hyg.2._boxed,6.630,Mathlib,_private,init function
+219,_private.Mathlib.Tactic.FunProp.Types.0.Mathlib.Meta.FunProp.initFn._@.Mathlib.Tactic.FunProp.Types.33604414._hygCtx._hyg.2._boxed,6.590,Mathlib,_private,init function
+220,Qq.tacticRun_tacq_=>_,6.580,Qq,Qq,parser / syntax
+221,commandSudoSet_option___,6.550,commandSudoSet_option___,commandSudoSet_option___,parser / syntax
+222,ProofWidgets.Jsx.proofWidgetsJsxElement.quot,6.530,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+223,_private.Mathlib.Tactic.Measurability.0.initFn._@.Mathlib.Tactic.Measurability.2556387689._hygCtx._hyg.2._boxed,6.520,Mathlib,_private,init function
+224,"Filter.term∀ᶠ_In_,_",6.520,Filter,Filter,parser / syntax
+225,_private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.initFn._@.Mathlib.Tactic.Linter.DocString.3364454516._hygCtx._hyg.2._boxed,6.500,Mathlib,_private,init function
+226,"term∏'[_]_,_",6.480,"term∏'[_]_,_","term∏'[_]_,_",parser / syntax
+227,tacticGeneralize'_:_=_,6.480,tacticGeneralize'_:_=_,tacticGeneralize'_:_=_,parser / syntax
+228,Lean.Parser.Tactic.applyCongr,6.470,Lean,Lean.Parser,parser / syntax
+229,Mathlib.Tactic.Conv.command#simpOnly_=>__,6.470,Mathlib,Mathlib.Tactic,parser / syntax
+230,Mathlib.Tactic.tacticHave_,6.460,Mathlib,Mathlib.Tactic,parser / syntax
+231,Batteries.Tactic.generalizeProofsElab,6.450,Batteries,Batteries,other (macro/elab/attr/...)
+232,Mathlib.WhatsNew.command#whats_newIn__,6.440,Mathlib,Mathlib.WhatsNew,parser / syntax
+233,Mathlib.PrintSorries.printSorriesStx,6.430,Mathlib,Mathlib.PrintSorries,other (macro/elab/attr/...)
+234,Mathlib.Command.Variable.variable?,6.400,Mathlib,Mathlib.Command,other (macro/elab/attr/...)
+235,"PiNotation.termΠ__,_",6.400,PiNotation,PiNotation,parser / syntax
+236,"UniformConvergenceCLM.term_→SLᵤ[_,_]_",6.400,UniformConvergenceCLM,UniformConvergenceCLM,parser / syntax
+237,Mathlib.Meta.NormNum.normNumExt,6.380,Mathlib,Mathlib.Meta,environment extension
+238,_private.Mathlib.Tactic.MoveAdd.0.Mathlib.MoveAdd.initFn._@.Mathlib.Tactic.MoveAdd.331066901._hygCtx._hyg.2._boxed,6.380,Mathlib,_private,init function
+239,_private.Mathlib.Tactic.TacticAnalysis.0.Mathlib.TacticAnalysis.initFn._@.Mathlib.Tactic.TacticAnalysis.2535838111._hygCtx._hyg.2._boxed,6.350,Mathlib,_private,init function
+240,"InnerProductSpace.term⟪_,_⟫__",6.350,InnerProductSpace,InnerProductSpace,parser / syntax
+241,ArithmeticFunction.bigproddvd,6.330,ArithmeticFunction,ArithmeticFunction,other (macro/elab/attr/...)
+242,Aesop.Frontend.Parser.Aesop.priority.quot,6.320,Aesop,Aesop,parser / syntax
+243,CategoryTheory.term↾_,6.320,CategoryTheory,CategoryTheory,parser / syntax
+244,Mathlib.Tactic.FieldSimp.field,6.310,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+245,Qq.Impl.term_comefrom_Do_In_,6.290,Qq,Qq,parser / syntax
+246,Mathlib.Tactic.tacticRename_bvar_→__,6.290,Mathlib,Mathlib.Tactic,parser / syntax
+247,FBinopElab.prodSyntax,6.270,FBinopElab,FBinopElab,other (macro/elab/attr/...)
+248,Batteries.Tactic.tacticMap_tacs[_;],6.260,Batteries,Batteries,parser / syntax
+249,letImplDetailStx,6.220,letImplDetailStx,letImplDetailStx,other (macro/elab/attr/...)
+250,_private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.2519722026._hygCtx._hyg.2._boxed,6.190,Batteries,_private,init function
+251,_private.ProofWidgets.Cancellable.0.ProofWidgets.initFn._@.ProofWidgets.Cancellable.680169540._hygCtx._hyg.2._boxed,6.150,ProofWidgets,_private,init function
+252,"MatrixGroups.termGL(_,_)⁺",6.150,MatrixGroups,MatrixGroups,parser / syntax
+253,Aesop.option._@.Aesop.Check.3841271143._hygCtx._hyg.3,6.130,Aesop,Aesop,other (macro/elab/attr/...)
+254,_private.Mathlib.Lean.Meta.CongrTheorems.0.Lean.Meta.initFn._@.Mathlib.Lean.Meta.CongrTheorems.3122272532._hygCtx._hyg.2._boxed,6.130,Mathlib,_private,init function
+255,"Interval.term[[_,_]]",6.120,Interval,Interval,parser / syntax
+256,_private.Mathlib.Tactic.Linter.HaveLetLinter.0.Mathlib.Linter.haveLet.initFn._@.Mathlib.Tactic.Linter.HaveLetLinter.3906617390._hygCtx._hyg.2._boxed,6.110,Mathlib,_private,init function
+257,_private.Mathlib.Tactic.Simps.Basic.0.initFn._@.Mathlib.Tactic.Simps.Basic.462932316._hygCtx._hyg.2._boxed,6.100,Mathlib,_private,init function
+258,_private.Mathlib.Tactic.ComputeDegree.0.Mathlib.Tactic.ComputeDegree.initFn._@.Mathlib.Tactic.ComputeDegree.1830119225._hygCtx._hyg.2._boxed,6.090,Mathlib,_private,init function
+259,PiNotation.piNotation,6.090,PiNotation,PiNotation,other (macro/elab/attr/...)
+260,_private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.initFn._@.Mathlib.Tactic.Linter.UnusedTactic.300650473._hygCtx._hyg.2._boxed,6.060,Mathlib,_private,init function
+261,Mathlib.Meta.Positivity.positivityExt,6.060,Mathlib,Mathlib.Meta,environment extension
+262,_private.Mathlib.Tactic.Use.0.Mathlib.Tactic.initFn._@.Mathlib.Tactic.Use.721082523._hygCtx._hyg.2._boxed,6.030,Mathlib,_private,init function
+263,_private.Mathlib.Tactic.CancelDenoms.Core.0.initFn._@.Mathlib.Tactic.CancelDenoms.Core.1602764063._hygCtx._hyg.2._boxed,6.020,Mathlib,_private,init function
+264,Mathlib.Meta.SetNotationForOrder.subsetStx',6.020,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+265,_private.Mathlib.Tactic.TermCongr.0.Mathlib.Tactic.TermCongr.initFn._@.Mathlib.Tactic.TermCongr.920020848._hygCtx._hyg.2._boxed,6.010,Mathlib,_private,init function
+266,Parser.Attr.enat_to_nat_coe,6.010,Parser,Parser,parser / syntax
+267,Lean.Elab.Command.commandWith_weak_namespace__,6.010,Lean,Lean.Elab,parser / syntax
+268,Aesop.Frontend.Parser.tactic_clause(Add_),5.990,Aesop,Aesop,parser / syntax
+269,_private.Mathlib.Tactic.Linter.DocPrime.0.Mathlib.Linter.DocPrime.initFn._@.Mathlib.Tactic.Linter.DocPrime.856601495._hygCtx._hyg.2._boxed,5.970,Mathlib,_private,init function
+270,Mathlib.Tactic.clear!,5.960,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+271,_private.Mathlib.Tactic.FieldSimp.0.Mathlib.Tactic.FieldSimp.initFn._@.Mathlib.Tactic.FieldSimp.1446599731._hygCtx._hyg.2._boxed,5.950,Mathlib,_private,init function
+272,Batteries.Tactic.byContra,5.940,Batteries,Batteries,other (macro/elab/attr/...)
+273,Mathlib.FindSyntax.command#find_syntax_Approx,5.930,Mathlib,Mathlib.FindSyntax,parser / syntax
+274,Mathlib.Linter.UnusedTactic.command#show_kind_,5.910,Mathlib,Mathlib.Linter,parser / syntax
+275,Mathlib.Meta.term{_|_},5.890,Mathlib,Mathlib.Meta,parser / syntax
+276,Batteries.Tactic.tacticOn_goal-_=>_,5.880,Batteries,Batteries,parser / syntax
+277,CategoryTheory.Limits.term_⨯_,5.850,CategoryTheory,CategoryTheory,parser / syntax
+278,_private.Mathlib.Tactic.Linter.PPRoundtrip.0.Mathlib.Linter.PPRoundtrip.initFn._@.Mathlib.Tactic.Linter.PPRoundtrip.3724386594._hygCtx._hyg.2._boxed,5.830,Mathlib,_private,init function
+279,"FinsetInterval.term[[_,_]]",5.830,FinsetInterval,FinsetInterval,parser / syntax
+280,term_[⋀^_]→ₗ[_]_,5.830,term_[⋀^_]→ₗ[_]_,term_[⋀^_]→ₗ[_]_,parser / syntax
+281,_private.Mathlib.Tactic.Abel.0.Mathlib.Tactic.Abel.initFn._@.Mathlib.Tactic.Abel.1000861767._hygCtx._hyg.2._boxed,5.820,Mathlib,_private,init function
+282,theorem_wanted,5.820,theorem_wanted,theorem_wanted,parser / syntax
+283,Parser.Attr.parity_simps,5.810,Parser,Parser,parser / syntax
+284,"Mathlib.Notation.term∃!__,_",5.810,Mathlib,Mathlib.Notation,parser / syntax
+285,_private.Mathlib.Tactic.Tauto.0.Mathlib.Tactic.Tauto.initFn._@.Mathlib.Tactic.Tauto.3330388757._hygCtx._hyg.2._boxed,5.790,Mathlib,_private,init function
+286,term_≃_,5.790,term_≃_,term_≃_,parser / syntax
+287,Batteries.Tactic.congrConfig,5.780,Batteries,Batteries,other (macro/elab/attr/...)
+288,Mathlib.Tactic.applyFun,5.750,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+289,Mathlib.Tactic.MkIff.mkIff,5.740,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+290,Mathlib.Tactic.tacticWhnf__,5.710,Mathlib,Mathlib.Tactic,parser / syntax
+291,_private.Aesop.Util.EqualUpToIds.0.Aesop.initFn._@.Aesop.Util.EqualUpToIds.1192428161._hygCtx._hyg.2._boxed,5.700,Aesop,_private,init function
+292,Mathlib.Tactic.TermCongr.termCongr,5.690,Mathlib,Mathlib.Tactic,parser / syntax
+293,Mathlib.Tactic.variables,5.660,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+294,Mathlib.Tactic.Elementwise.elementwise,5.640,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+295,_private.Mathlib.Tactic.Order.0.Mathlib.Tactic.Order.initFn._@.Mathlib.Tactic.Order.2841239826._hygCtx._hyg.2._boxed,5.600,Mathlib,_private,init function
+296,_private.Mathlib.Tactic.FBinop.0.FBinopElab.initFn._@.Mathlib.Tactic.FBinop.1378038792._hygCtx._hyg.2._boxed,5.590,Mathlib,_private,init function
+297,Aesop.Frontend.Parser.tactic_clause(Simp_config:=_),5.580,Aesop,Aesop,parser / syntax
+298,AddCommGroup.term_≡_[PMOD_],5.570,AddCommGroup,AddCommGroup,parser / syntax
+299,Mathlib.Meta.macroPattSetBuilder,5.560,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+300,"Mathlib.Notation.term∃!_,_",5.550,Mathlib,Mathlib.Notation,parser / syntax
+301,Mathlib.Tactic.GCongr.forwardExt,5.540,Mathlib,Mathlib.Tactic,environment extension
+302,Mathlib.Tactic.TermCongr.cHoleExpand,5.530,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+303,term_≡_[ZMOD_],5.510,term_≡_[ZMOD_],term_≡_[ZMOD_],parser / syntax
+304,term_≃A[_]_,5.510,term_≃A[_]_,term_≃A[_]_,parser / syntax
+305,_private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._@.Batteries.Tactic.Trans.2429574326._hygCtx._hyg.2._boxed,5.500,Batteries,_private,init function
+306,NumberTheorySymbols.termJ(_|_),5.490,NumberTheorySymbols,NumberTheorySymbols,parser / syntax
+307,_private.Mathlib.Util.Notation3.0.Mathlib.Notation3.initFn._@.Mathlib.Util.Notation3.790138031._hygCtx._hyg.2._boxed,5.470,Mathlib,_private,init function
+308,Batteries.Tactic.command#help_Term+____,5.460,Batteries,Batteries,parser / syntax
+309,Aesop.Frontend.Parser.builder_option(Transparency!:=_),5.450,Aesop,Aesop,parser / syntax
+310,Aesop.Frontend.Parser.builder_option(Index:=[_]),5.440,Aesop,Aesop,parser / syntax
+311,Aesop.Frontend.Parser.Aesop.feature.quot,5.430,Aesop,Aesop,parser / syntax
+312,Mathlib.Tactic.Push.pushCommand,5.430,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+313,Batteries.Tactic.Alias.aliasLR,5.420,Batteries,Batteries,other (macro/elab/attr/...)
+314,_private.Mathlib.Tactic.Linter.HashCommandLinter.0.Mathlib.Linter.HashCommandLinter.initFn._@.Mathlib.Tactic.Linter.HashCommandLinter.682754668._hygCtx._hyg.2._boxed,5.390,Mathlib,_private,init function
+315,Mathlib.Meta.NormNum.evalNatMod,5.380,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+316,"IntermediateField.term_⟮_,,⟯",5.370,IntermediateField,IntermediateField,parser / syntax
+317,_private.Mathlib.Tactic.ApplyFun.0.Mathlib.Tactic.initFn._@.Mathlib.Tactic.ApplyFun.3448584465._hygCtx._hyg.2._boxed,5.360,Mathlib,_private,init function
+318,"termLine[_,_,_]",5.340,"termLine[_,_,_]","termLine[_,_,_]",parser / syntax
+319,Batteries.Tactic.tacticPick_goal-_,5.330,Batteries,Batteries,parser / syntax
+320,Matrix.vecNotation,5.330,Matrix,Matrix,other (macro/elab/attr/...)
+321,term_→ₛₗ.[_]_,5.330,term_→ₛₗ,term_→ₛₗ,parser / syntax
+322,Batteries.Tactic.exacts,5.310,Batteries,Batteries,other (macro/elab/attr/...)
+323,Mathlib.Tactic.tacticTry_this__,5.310,Mathlib,Mathlib.Tactic,parser / syntax
+324,_private.Mathlib.Tactic.CongrM.0.Mathlib.Tactic.initFn._@.Mathlib.Tactic.CongrM.1572680169._hygCtx._hyg.2._boxed,5.300,Mathlib,_private,init function
+325,Lean.Parser.Attr.higherOrder,5.300,Lean,Lean.Parser,parser / syntax
+326,Topology.term𝓝[_]_,5.290,Topology,Topology,parser / syntax
+327,LeanSearchClient.leansearch_search_cmd,5.260,LeanSearchClient,LeanSearchClient,parser / syntax
+328,nonZeroSMulDivisors.term_⁰[_],5.250,nonZeroSMulDivisors,nonZeroSMulDivisors,parser / syntax
+329,Mathlib.Tactic.RewriteSearch.tacticRw_search_,5.240,Mathlib,Mathlib.Tactic,parser / syntax
+330,Mathlib.Tactic.RingNF.ringNF,5.230,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+331,change?,5.230,change?,change?,other (macro/elab/attr/...)
+332,Mathlib.Tactic.normNumCmd,5.210,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+333,Aesop.Frontend.Parser.builder_option(Pattern:=_),5.200,Aesop,Aesop,parser / syntax
+334,AddMonoidAlgebra.term__[_],5.190,AddMonoidAlgebra,AddMonoidAlgebra,parser / syntax
+335,ProofWidgets.HtmlCommand.htmlCmd,5.190,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+336,assume,5.180,assume,assume,other (macro/elab/attr/...)
+337,Mathlib.Tactic.Reassoc.reassoc,5.180,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+338,Mathlib.Tactic.FieldSimp.NF.term_::ᵣ_,5.180,Mathlib,Mathlib.Tactic,parser / syntax
+339,_private.Mathlib.Tactic.Linter.OverlappingInstances.0.Mathlib.Linter.OverlappingInstances.linter.overlappingInstances,5.150,Mathlib,_private,other (macro/elab/attr/...)
+340,Mathlib.TacticAnalysis.tacticAnalysisExt,5.150,Mathlib,Mathlib.TacticAnalysis,environment extension
+341,ext._@.Mathlib.Tactic.Attr.Register.2336186397._hygCtx._hyg.3,5.140,ext,ext,other (macro/elab/attr/...)
+342,_private.Mathlib.Tactic.Linter.PrivateModule.0.Mathlib.Linter.initFn._@.Mathlib.Tactic.Linter.PrivateModule.3751228466._hygCtx._hyg.2._boxed,5.120,Mathlib,_private,init function
+343,Mathlib.Tactic.ToDual.unfoldBoundaries,5.120,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+344,Lean.Parser.Attr.compactness,5.120,Lean,Lean.Parser,parser / syntax
+345,Batteries.Tactic.command#help_Cats___,5.110,Batteries,Batteries,parser / syntax
+346,"MatrixGroups.termSL(_,_)",5.110,MatrixGroups,MatrixGroups,parser / syntax
+347,_private.Mathlib.Tactic.CongrExclamation.0.initFn._@.Mathlib.Tactic.CongrExclamation.2899176114._hygCtx._hyg.2._boxed,5.090,Mathlib,_private,init function
+348,ProofWidgets.Jsx.proofWidgetsJsxAttr_=_,5.090,ProofWidgets,ProofWidgets,parser / syntax
+349,_private.Batteries.Util.ProofWanted.0.wantedInstancesExt,5.070,Batteries,_private,environment extension
+350,Mathlib.CrossRef.stacksTagDB.quot,5.040,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+351,Batteries.Tactic.Alias.alias,5.030,Batteries,Batteries,other (macro/elab/attr/...)
+352,Mathlib.Tactic.Slice.sliceLHS,5.000,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+353,Mathlib.Linter.linter.countHeartbeats,4.990,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+354,Mathlib.Tactic.LibraryRewrite.rw??Command,4.990,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+355,Batteries.CodeAction.tacticSeqCodeActionExt,4.980,Batteries,Batteries,environment extension
+356,Mathlib.Tactic.ToAdditive.to_additive_ignore_args,4.970,Mathlib,Mathlib.Tactic,parser / syntax
+357,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.nameCheck.doubleUnderscore._lam_2._boxed,4.970,Mathlib,_private,parser / syntax
+358,Mathlib.Tactic.GCongr.tacticRel[_],4.960,Mathlib,Mathlib.Tactic,parser / syntax
+359,Aesop.Frontend.Parser.Aesop.builder_option.quot,4.940,Aesop,Aesop,parser / syntax
+360,Mathlib.Tactic.Rify.rify,4.940,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+361,Batteries.Tactic.command#help_Conv+____,4.920,Batteries,Batteries,parser / syntax
+362,Mathlib.Tactic.ComputeDegree.computeDegree,4.910,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+363,Batteries.CodeAction.tacticCodeActionExt,4.900,Batteries,Batteries,environment extension
+364,Mathlib.Tactic.GRewrite.grewriteSeq,4.880,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+365,Aesop.Frontend.tacticForward?____,4.870,Aesop,Aesop,parser / syntax
+366,term_≃ᵃ[_]_,4.870,term_≃ᵃ[_]_,term_≃ᵃ[_]_,parser / syntax
+367,_private.Plausible.DeriveShrinkable.0.initFn._@.Plausible.DeriveShrinkable.2530155140._hygCtx._hyg.2._boxed,4.830,Plausible,_private,init function
+368,Mathlib.Tactic.Slice.slice,4.830,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+369,command_#guard_error_,4.830,command_#guard_error_,command_#guard_error_,parser / syntax
+370,LeanSearchClient.loogle_tactic,4.820,LeanSearchClient,LeanSearchClient,parser / syntax
+371,"Pi.termΠₗ_,_",4.820,Pi,Pi,parser / syntax
+372,termGal(_/_),4.820,termGal(_/_),termGal(_/_),parser / syntax
+373,AddSubgroup.torsionByStx,4.820,AddSubgroup,AddSubgroup,other (macro/elab/attr/...)
+374,Qq.termQ(__),4.800,Qq,Qq,parser / syntax
+375,Mathlib.Tactic.convertTo,4.800,Mathlib,Mathlib.Tactic,parser / syntax
+376,Parser.Attr.enat_to_nat_top,4.780,Parser,Parser,parser / syntax
+377,Nat.term⌊_⌋₊,4.780,Nat,Nat,parser / syntax
+378,Mathlib.Tactic.Module.NF.term_::ᵣ_,4.780,Mathlib,Mathlib.Tactic,parser / syntax
+379,"termS(_,_)",4.780,"termS(_,_)","termS(_,_)",parser / syntax
+380,Aesop.Frontend.Parser.attr_rules[_],4.770,Aesop,Aesop,parser / syntax
+381,Lean.Elab.Term.CoeImpl.term(↑),4.770,Lean,Lean.Elab,parser / syntax
+382,"Mathlib.Tactic.tacticExistsi_,,",4.770,Mathlib,Mathlib.Tactic,parser / syntax
+383,Mathlib.Tactic.casesm!,4.760,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+384,CategoryTheory.Limits.term_⨿_,4.750,CategoryTheory,CategoryTheory,parser / syntax
+385,ProofWidgets.Jsx.proofWidgetsJsxAttrVal.quot,4.740,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+386,RingTheory.LinearMap.termη[_],4.740,RingTheory,RingTheory,parser / syntax
+387,"termC(_,_)",4.740,"termC(_,_)","termC(_,_)",parser / syntax
+388,Mathlib.Tactic.Elementwise._aux_Mathlib_Tactic_CategoryTheory_Elementwise___elabRules_Mathlib_Tactic_Elementwise_termElementwise_of%__1,4.740,Mathlib,Mathlib.Tactic,parser / syntax
+389,Mathlib.Tactic.DefEqAbuse.defeqAbuse,4.730,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+390,_private.Mathlib.Tactic.Linter.DeprecatedSyntaxLinter.0.Mathlib.Linter.Style.initFn._@.Mathlib.Tactic.Linter.DeprecatedSyntaxLinter.2374602524._hygCtx._hyg.2._boxed,4.720,Mathlib,_private,init function
+391,Mathlib.Tactic.refoldLetStx,4.720,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+392,ext._@.Mathlib.Tactic.GrindAttrs.943899233._hygCtx._hyg.3,4.710,ext,ext,other (macro/elab/attr/...)
+393,Aesop.Frontend.tacticForward____,4.710,Aesop,Aesop,parser / syntax
+394,Asymptotics.term_=O[_]_,4.700,Asymptotics,Asymptotics,parser / syntax
+395,term_→SL[_]_,4.700,term_→SL[_]_,term_→SL[_]_,parser / syntax
+396,"termΠ₀_,_",4.700,"termΠ₀_,_","termΠ₀_,_",parser / syntax
+397,termOfNat(_),4.690,termOfNat(_),termOfNat(_),parser / syntax
+398,term_→ₛₗᵢ[_]_,4.690,term_→ₛₗᵢ[_]_,term_→ₛₗᵢ[_]_,parser / syntax
+399,Function.term↿_,4.680,Function,Function,parser / syntax
+400,Mathlib.Tactic.tacticSimp_rw___,4.680,Mathlib,Mathlib.Tactic,parser / syntax
+401,Aesop.Frontend.Parser.rule_expr___,4.660,Aesop,Aesop,parser / syntax
+402,CategoryTheory.Bicategory.term_⥤ᴸ_,4.660,CategoryTheory,CategoryTheory,parser / syntax
+403,term_≡_[SMOD_],4.660,term_≡_[SMOD_],term_≡_[SMOD_],parser / syntax
+404,term_≡_[MOD_],4.650,term_≡_[MOD_],term_≡_[MOD_],parser / syntax
+405,Mathlib.Tactic.successIfFailWithMsg,4.640,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+406,_private.Batteries.CodeAction.Attr.0.Batteries.CodeAction.initFn._lam_4._@.Batteries.CodeAction.Attr.3685358032._hygCtx._hyg.2._boxed,4.610,Batteries,_private,init function
+407,commandUnsuppress_compilationIn_,4.590,commandUnsuppress_compilationIn_,commandUnsuppress_compilationIn_,parser / syntax
+408,Mathlib.Tactic.casesType!,4.580,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+409,_private.Mathlib.Tactic.Linter.GlobalAttributeIn.0.Mathlib.Linter.globalAttributeInLinter.initFn._@.Mathlib.Tactic.Linter.GlobalAttributeIn.3315358037._hygCtx._hyg.2._boxed,4.570,Mathlib,_private,init function
+410,Aesop.Frontend.Parser.builder_option(Cases_patterns:=[_]),4.570,Aesop,Aesop,parser / syntax
+411,CategoryTheory.Limits.term∏ᶜ_,4.570,CategoryTheory,CategoryTheory,parser / syntax
+412,"term⁅_,_⁆",4.550,"term⁅_,_⁆","term⁅_,_⁆",parser / syntax
+413,term_→ₛₙₐ[_]_,4.530,term_→ₛₙₐ[_]_,term_→ₛₙₐ[_]_,parser / syntax
+414,Nat.termOrdProj[_]_,4.530,Nat,Nat,parser / syntax
+415,List.term_<+~_,4.520,List,List,parser / syntax
+416,Mathlib.CrossRef.stacksTag,4.510,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+417,SetRel.term_~[_]_,4.500,SetRel,SetRel,parser / syntax
+418,_private.Mathlib.Tactic.TacticAnalysis.0.Mathlib.TacticAnalysis.initFn._lam_4._@.Mathlib.Tactic.TacticAnalysis.358552301._hygCtx._hyg.2._boxed,4.500,Mathlib,_private,init function
+419,Aesop.Frontend.saturate?,4.490,Aesop,Aesop,other (macro/elab/attr/...)
+420,term_→ₗ⋆[_]_,4.480,term_→ₗ⋆[_]_,term_→ₗ⋆[_]_,parser / syntax
+421,Mathlib.Meta.NormNum.evalOrdinalMul,4.470,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+422,Mathlib.Tactic.tactic#check'__,4.460,Mathlib,Mathlib.Tactic,parser / syntax
+423,Mathlib.CountHeartbeats.command#count_heartbeatsApproximatelyIn__,4.460,Mathlib,Mathlib.CountHeartbeats,parser / syntax
+424,term_≃ₐ[_]_,4.460,term_≃ₐ[_]_,term_≃ₐ[_]_,parser / syntax
+425,CategoryTheory.Discrete.tacticDiscrete_cases,4.460,CategoryTheory,CategoryTheory,parser / syntax
+426,Aesop.Frontend.Parser.indexing_modeUnindexed,4.440,Aesop,Aesop,parser / syntax
+427,Set.Notation.term_↓∩_,4.430,Set,Set,parser / syntax
+428,Mathlib.Command.MinImports.command#min_importsIn_,4.410,Mathlib,Mathlib.Command,parser / syntax
+429,term_→A[_]_,4.400,term_→A[_]_,term_→A[_]_,parser / syntax
+430,ProofWidgets.Jsx.proofWidgetsJsxAttr.quot,4.390,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+431,Mathlib.Util.TermReduce.betaStx,4.390,Mathlib,Mathlib.Util,other (macro/elab/attr/...)
+432,term_→ₛₗ[_]_,4.390,term_→ₛₗ[_]_,term_→ₛₗ[_]_,parser / syntax
+433,Batteries.Tactic.command#help_Tactic+____,4.380,Batteries,Batteries,parser / syntax
+434,Mathlib.Tactic.FieldSimp.fieldSimp,4.380,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+435,Mathlib.Linter.linter.commandRanges,4.370,Mathlib,Mathlib.Linter,parser / syntax
+436,Mathlib.Notation3.expandFoldr,4.370,Mathlib,Mathlib.Notation3,other (macro/elab/attr/...)
+437,"DirectSum.term⨁_,_",4.350,DirectSum,DirectSum,parser / syntax
+438,Mathlib.Tactic.Polynomial.polynomial,4.350,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+439,Mathlib.Linter.HaveILetI.tacticLetI__,4.330,Mathlib,Mathlib.Linter,parser / syntax
+440,MulActionHomLocal≺,4.330,MulActionHomLocal≺,MulActionHomLocal≺,parser / syntax
+441,term_≃ᵤ_,4.330,term_≃ᵤ_,term_≃ᵤ_,parser / syntax
+442,ProofWidgets.Jsx.proofWidgetsJsxElement<__>_</_>,4.320,ProofWidgets,ProofWidgets,parser / syntax
+443,Batteries.Tactic.Lint.nolintAttr,4.310,Batteries,Batteries,other (macro/elab/attr/...)
+444,term_→ᵃ[_]_,4.310,term_→ᵃ[_]_,term_→ᵃ[_]_,parser / syntax
+445,Mathlib.Meta.NormNum.evalNatModEq,4.300,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+446,adaptationNoteTermStx,4.290,adaptationNoteTermStx,adaptationNoteTermStx,other (macro/elab/attr/...)
+447,term_≃ₛₗ[_]_,4.290,term_≃ₛₗ[_]_,term_≃ₛₗ[_]_,parser / syntax
+448,Mathlib.Tactic.HaveI.doElemHaveI'_,4.270,Mathlib,Mathlib.Tactic,parser / syntax
+449,ProofWidgets.Jsx.proofWidgetsJsxElement<__/>,4.260,ProofWidgets,ProofWidgets,parser / syntax
+450,Mathlib.Explode.command#explode_,4.260,Mathlib,Mathlib.Explode,parser / syntax
+451,Parser.Attr.parity_simps_proc,4.250,Parser,Parser,parser / syntax
+452,Mathlib.Tactic.ClickSuggestions.command#unfold?_,4.250,Mathlib,Mathlib.Tactic,parser / syntax
+453,Mathlib.Meta.FunProp.lambdaTheoremsExt,4.240,Mathlib,Mathlib.Meta,environment extension
+454,CategoryTheory.Bicategory.term_⥤ᵖ_,4.230,CategoryTheory,CategoryTheory,parser / syntax
+455,Mathlib.Tactic.TautoSet.specialize_all,4.230,Mathlib,Mathlib.Tactic,parser / syntax
+456,Mathlib.Meta.SetNotationForOrder.supsetStx',4.220,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+457,Qq.termQl(_),4.220,Qq,Qq,parser / syntax
+458,Parser.Attr.pnat_to_nat_coe,4.210,Parser,Parser,parser / syntax
+459,Qq.Impl.term_qq_match_:=_|_,4.210,Qq,Qq,parser / syntax
+460,_private.Mathlib.Tactic.Linter.Lint.0.Mathlib.Linter.DupNamespaceLinter.dupNamespace._lam_1._boxed,4.210,Mathlib,_private,parser / syntax
+461,Mathlib.Tactic.Says.says,4.190,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+462,Mathlib.Tactic.Qify.qify,4.150,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+463,Mathlib.Tactic.GCongr.gcongrHoleExpand,4.140,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+464,Polynomial.term_/ₘ_,4.130,Polynomial,Polynomial,parser / syntax
+465,Relator.term_⇒_,4.110,Relator,Relator,parser / syntax
+466,Qq.termAssumeInstancesCommute'_,4.110,Qq,Qq,parser / syntax
+467,term_≃SL[_]_,4.110,term_≃SL[_]_,term_≃SL[_]_,parser / syntax
+468,Uniformity.term𝓤[_],4.100,Uniformity,Uniformity,parser / syntax
+469,Lean.Attr.algebraizeAttr,4.090,Lean,Lean.Attr,other (macro/elab/attr/...)
+470,Aesop.commandDeclare_aesop_exception___,4.080,Aesop,Aesop,parser / syntax
+471,Valued.term𝒪[_],4.080,Valued,Valued,parser / syntax
+472,Mathlib.Tactic.Hint.registerHintStx,4.070,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+473,_private.Mathlib.Tactic.SetNotationForOrder.0.Mathlib.Meta.SetNotationForOrder.initFn._@.Mathlib.Tactic.SetNotationForOrder.3871832695._hygCtx._hyg.2._boxed,4.060,Mathlib,_private,init function
+474,Aesop.Frontend.Parser.indexing_modeTarget_,4.050,Aesop,Aesop,parser / syntax
+475,"term∑ᶠ_,_",4.050,"term∑ᶠ_,_","term∑ᶠ_,_",parser / syntax
+476,_private.Mathlib.Tactic.FunProp.Theorems.0.Mathlib.Meta.FunProp.initFn._lam_0._@.Mathlib.Tactic.FunProp.Theorems.1054951927._hygCtx._hyg.2,4.020,Mathlib,_private,init function
+477,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.nameCheck.initFn._@.Mathlib.Tactic.Linter.Style.1285535146._hygCtx._hyg.2._boxed,4.010,Mathlib,_private,init function
+478,Mathlib.Meta.SetNotationForOrder.ssupsetStx',4.010,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+479,Mathlib.Tactic.Ring.ring1,4.010,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+480,Matroid.aesop_mat,4.010,Matroid,Matroid,parser / syntax
+481,term_→L⋆[_]_,3.990,term_→L⋆[_]_,term_→L⋆[_]_,parser / syntax
+482,Lean.Elab.Term.termSort*,3.980,Lean,Lean.Elab,parser / syntax
+483,Aesop.tacticAesop_unfold_,3.970,Aesop,Aesop,parser / syntax
+484,RingTheory.LinearMap.term_⊗ₘ_,3.970,RingTheory,RingTheory,parser / syntax
+485,nonZeroDivisors.term_⁰,3.940,nonZeroDivisors,nonZeroDivisors,parser / syntax
+486,"term⨆_,_",3.930,"term⨆_,_","term⨆_,_",parser / syntax
+487,_private.Mathlib.Tactic.Linter.UnusedInstancesInType.0.Mathlib.Linter.UnusedInstancesInType.initFn._@.Mathlib.Tactic.Linter.UnusedInstancesInType.1258466126._hygCtx._hyg.2._boxed,3.920,Mathlib,_private,init function
+488,Mathlib.Meta.NormNum.evalMkRat,3.920,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+489,_private.Mathlib.Util.CountHeartbeats.0.Mathlib.Linter.CountHeartbeats.initFn._@.Mathlib.Util.CountHeartbeats.347709687._hygCtx._hyg.8._boxed,3.910,Mathlib,_private,init function
+490,Mathlib.Tactic.ToAdditive.to_additive,3.910,Mathlib,Mathlib.Tactic,parser / syntax
+491,Mathlib.Tactic.Positivity.positivity,3.910,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+492,Mathlib.Linter.UnusedTactic.allowedUnusedTacticExt,3.900,Mathlib,Mathlib.Linter,environment extension
+493,Mathlib.Tactic.tacticRepeat1_,3.900,Mathlib,Mathlib.Tactic,parser / syntax
+494,BoundedContinuousFunction.term_→ᵇ_,3.900,BoundedContinuousFunction,BoundedContinuousFunction,parser / syntax
+495,Batteries.Tactic.Lint.nolint,3.890,Batteries,Batteries,other (macro/elab/attr/...)
+496,Mathlib.Tactic.Zify.zify,3.890,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+497,Mathlib.Tactic.normNum,3.880,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+498,Batteries.Tactic.Lint.command#list_linters,3.870,Batteries,Batteries,parser / syntax
+499,Mathlib.Meta.SetNotationForOrder.ssubsetStx',3.870,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+500,Mathlib.Tactic.TFAE.tfaeHave,3.860,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+501,RingTheory.LinearMap.termμ[_],3.860,RingTheory,RingTheory,parser / syntax
+502,Qq.Impl.termAssertInstancesCommuteImpl_,3.850,Qq,Qq,parser / syntax
+503,CategoryTheory.Bicategory.term_◁_,3.850,CategoryTheory,CategoryTheory,parser / syntax
+504,Mathlib.Tactic.CategoryTheory.ToApp.termTo_app_of%_,3.840,Mathlib,Mathlib.Tactic,parser / syntax
+505,Aesop.Frontend.Parser.bool_litTrue,3.830,Aesop,Aesop,parser / syntax
+506,Mathlib.Tactic.Find.command#find_,3.830,Mathlib,Mathlib.Tactic,parser / syntax
+507,Mathlib.Meta.NormNum.evalNot,3.830,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+508,Mathlib.Tactic.higherOrderAttr,3.820,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+509,Mathlib.Tactic.AddGroup.addGroup,3.820,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+510,Mathlib.Linter.AuxLemma.linter.auxLemma,3.810,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+511,Parser.Attr.monad_norm,3.810,Parser,Parser,parser / syntax
+512,Topology.IsOpen_of,3.800,Topology,Topology,parser / syntax
+513,Mathlib.Meta.FunProp.transitionTheoremsExt,3.790,Mathlib,Mathlib.Meta,environment extension
+514,Prod.Lex.term_×ₗ_,3.790,Prod,Prod,parser / syntax
+515,_private.Mathlib.Tactic.GCongr.ForwardAttr.0.Mathlib.Tactic.GCongr.initFn._lam_4._@.Mathlib.Tactic.GCongr.ForwardAttr.242967595._hygCtx._hyg.2._boxed,3.790,Mathlib,_private,init function
+516,Mathlib.Tactic.Push.pushExt,3.780,Mathlib,Mathlib.Tactic,environment extension
+517,CategoryTheory.MonoidalCategory.term_⊗_,3.780,CategoryTheory,CategoryTheory,parser / syntax
+518,TensorProduct.term_⊗_,3.770,TensorProduct,TensorProduct,parser / syntax
+519,Mathlib.Util.commandCompile_def%_,3.760,Mathlib,Mathlib.Util,parser / syntax
+520,Sum.Lex.term_⊕ₗ_,3.760,Sum,Sum,parser / syntax
+521,Aesop.aesop.smallErrorMessages,3.750,Aesop,Aesop,other (macro/elab/attr/...)
+522,Lean.Elab.Command.unsetOption,3.730,Lean,Lean.Elab,other (macro/elab/attr/...)
+523,Aesop.Check.all,3.710,Aesop,Aesop,other (macro/elab/attr/...)
+524,Parser.Attr.rclike_simps_proc,3.710,Parser,Parser,parser / syntax
+525,Mathlib.ProxyType.proxy_equiv,3.710,Mathlib,Mathlib.ProxyType,parser / syntax
+526,Complex.term_×ℂ_,3.700,Complex,Complex,parser / syntax
+527,Mathlib.Meta.FunProp.funPropDeclsExt,3.690,Mathlib,Mathlib.Meta,environment extension
+528,Parser.Attr.mfld_simps,3.690,Parser,Parser,parser / syntax
+529,Batteries.Tactic.Lint.batteriesLinterExt,3.680,Batteries,Batteries,environment extension
+530,ProofWidgets.termMk_rpc_widget%_,3.680,ProofWidgets,ProofWidgets,parser / syntax
+531,Lean.Parser.Tactic.trace,3.680,Lean,Lean.Parser,parser / syntax
+532,Mathlib.Tactic.UnfoldBoundary.registerUnfoldBoundaryExt._lam_0._boxed,3.680,Mathlib,Mathlib.Tactic,parser / syntax
+533,Mathlib.Tactic.DepRewrite.depRewriteSeq,3.670,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+534,Mathlib.Tactic.failIfNoProgress,3.670,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+535,Mathlib.Tactic.Group.group,3.670,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+536,CategoryTheory.NatTrans.term_◫_,3.670,CategoryTheory,CategoryTheory,parser / syntax
+537,Parser.Attr.push_end,3.660,Parser,Parser,parser / syntax
+538,Mathlib.CountHeartbeats.commandGuard_min_heartbeatsApproximately_In__,3.660,Mathlib,Mathlib.CountHeartbeats,parser / syntax
+539,"UniformConvergenceCLM.term_→Lᵤ[_,_]_",3.660,UniformConvergenceCLM,UniformConvergenceCLM,parser / syntax
+540,LeanSearchClient.leansearch_search_tactic,3.650,LeanSearchClient,LeanSearchClient,parser / syntax
+541,Aesop.option._@.Aesop.Check.2536445200._hygCtx._hyg.3,3.640,Aesop,Aesop,other (macro/elab/attr/...)
+542,Aesop.option._@.Aesop.Check.1191392668._hygCtx._hyg.3,3.630,Aesop,Aesop,other (macro/elab/attr/...)
+543,Qq.termBy_elabq_,3.630,Qq,Qq,parser / syntax
+544,Mathlib.Tactic.constructorM,3.630,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+545,CategoryTheory.Limits.term⊤__,3.630,CategoryTheory,CategoryTheory,parser / syntax
+546,term_≃ₜ_,3.610,term_≃ₜ_,term_≃ₜ_,parser / syntax
+547,Mathlib.Meta.NormNum.evalPow,3.610,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+548,Mathlib.Meta.NormNum.evalEven,3.610,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+549,_private.Aesop.Frontend.Tactic.0.Aesop.Frontend.Parser.initFn._@.Aesop.Frontend.Tactic.1696840279._hygCtx._hyg.2._boxed,3.600,Aesop,_private,init function
+550,Mathlib.Command.Variable.variable?.maxSteps,3.600,Mathlib,Mathlib.Command,other (macro/elab/attr/...)
+551,Mathlib.CrossRef.tagExt,3.600,Mathlib,Mathlib.CrossRef,environment extension
+552,Mathlib.Tactic.Conv.command#conv_=>_,3.600,Mathlib,Mathlib.Tactic,parser / syntax
+553,Mathlib.Tactic.GRewrite.tacticNth_grw_____,3.600,Mathlib,Mathlib.Tactic,parser / syntax
+554,Mathlib.Tactic.FieldSimp.tacticField_simp_discharge,3.600,Mathlib,Mathlib.Tactic,parser / syntax
+555,Mathlib.Meta.NormNum.evalNatSucc,3.600,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+556,Batteries.Tactic.Conv.equals,3.590,Batteries,Batteries,other (macro/elab/attr/...)
+557,OmegaCompletePartialOrder.term_→𝒄_,3.590,OmegaCompletePartialOrder,OmegaCompletePartialOrder,parser / syntax
+558,List.Vector.term_::ᵥ_,3.580,List,List,parser / syntax
+559,term_^[_],3.570,term_^[_],term_^[_],parser / syntax
+560,Computation.term_~>_,3.570,Computation,Computation,parser / syntax
+561,ContinuousMonoidHom.term_→ₜ+_,3.560,ContinuousMonoidHom,ContinuousMonoidHom,parser / syntax
+562,Mathlib.Tactic.tacticRecover_,3.550,Mathlib,Mathlib.Tactic,parser / syntax
+563,Mathlib.Meta.NormNum.evalFalse,3.550,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+564,extProc._@.Mathlib.Tactic.Attr.Register.2336186397._hygCtx._hyg.3,3.540,extProc,extProc,other (macro/elab/attr/...)
+565,term_→ₙₐ_,3.540,term_→ₙₐ_,term_→ₙₐ_,parser / syntax
+566,Batteries.Util.LibraryNote.libraryNoteExt,3.530,Batteries,Batteries,environment extension
+567,Mathlib.Tactic.Find.findDeclsPerHead,3.530,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+568,CompactCoherentification.term𝐤_,3.530,CompactCoherentification,CompactCoherentification,parser / syntax
+569,_private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.docStringLinter._lam_0._boxed,3.520,Mathlib,_private,parser / syntax
+570,Prod.PrettyPrinting.pp.numericProj.prod,3.510,Prod,Prod,other (macro/elab/attr/...)
+571,Mathlib.Linter.TextBased.linter.adaptationNote,3.510,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+572,Mathlib.Tactic.ToDual.to_dual_dont_translate,3.500,Mathlib,Mathlib.Tactic,parser / syntax
+573,ProofWidgets.Jsx.jsxText,3.500,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+574,Mathlib.Tactic.Push.pull,3.490,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+575,Mathlib.CountHeartbeats.tactic#count_heartbeats_,3.480,Mathlib,Mathlib.CountHeartbeats,parser / syntax
+576,Kronecker.term_⊗ₖₜ[_]_,3.480,Kronecker,Kronecker,parser / syntax
+577,Mathlib.Tactic.Says.says.verify,3.470,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+578,UniformConvergence.term_→ᵤ_,3.470,UniformConvergence,UniformConvergence,parser / syntax
+579,Mathlib.Tactic.Widget.stringDiagram,3.470,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+580,Aesop.TraceOption.steps,3.450,Aesop,Aesop,other (macro/elab/attr/...)
+581,Mathlib.Linter.linter.style.whitespace,3.450,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+582,Mathlib.Tactic.replace',3.450,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+583,Mathlib.Tactic.ToDual.ignoreArgsAttr,3.440,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+584,instance_wanted,3.440,instance_wanted,instance_wanted,parser / syntax
+585,_private.Mathlib.Tactic.Translate.ToAdditive.0.Mathlib.Tactic.ToAdditive.initFn._@.Mathlib.Tactic.Translate.ToAdditive.1826194073._hygCtx._hyg.2._boxed,3.430,Mathlib,_private,init function
+586,"Uniformity.termUniformContinuous[_,_]",3.430,Uniformity,Uniformity,parser / syntax
+587,Mathlib.Tactic.tacticLet_,3.430,Mathlib,Mathlib.Tactic,parser / syntax
+588,Tactic.ReduceModChar.reduce_mod_char,3.430,Tactic,Tactic,parser / syntax
+589,wantedRef,3.420,wantedRef,wantedRef,other (macro/elab/attr/...)
+590,term_→ₙ+*_,3.420,term_→ₙ+*_,term_→ₙ+*_,parser / syntax
+591,Submodule.term_∙_,3.420,Submodule,Submodule,parser / syntax
+592,term_→*₀o_,3.420,term_→*₀o_,term_→*₀o_,parser / syntax
+593,Mathlib.Deriving.Fintype.termDerive_fintype%_,3.420,Mathlib,Mathlib.Deriving,parser / syntax
+594,Mathlib.Tactic.PNatToNat.tacticPnat_positivity,3.420,Mathlib,Mathlib.Tactic,parser / syntax
+595,Mathlib.Linter.Style.linter.oldObtain,3.400,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+596,Aesop.Frontend.Parser.rule_expr_[_],3.400,Aesop,Aesop,parser / syntax
+597,CategoryTheory.term_≅_,3.400,CategoryTheory,CategoryTheory,parser / syntax
+598,Mathlib.Tactic.cleanStx,3.390,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+599,term_→⋆ₙₐ[_]_,3.390,term_→⋆ₙₐ[_]_,term_→⋆ₙₐ[_]_,parser / syntax
+600,BinaryTree.term_△_,3.380,BinaryTree,BinaryTree,parser / syntax
+601,Mathlib.Meta.eval_expr,3.380,Mathlib,Mathlib.Meta,parser / syntax
+602,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.dollarSyntax.initFn._@.Mathlib.Tactic.Linter.Style.1303717341._hygCtx._hyg.2._boxed,3.360,Mathlib,_private,init function
+603,Mathlib.Tactic.ToAdditive.ignoreArgsAttr,3.350,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+604,Multiset.term_::ₘ_,3.350,Multiset,Multiset,parser / syntax
+605,_private.Mathlib.Tactic.Polynomial.Core.0.Mathlib.Tactic.Polynomial.initFn._lam_4._@.Mathlib.Tactic.Polynomial.Core.2526669815._hygCtx._hyg.2._boxed,3.350,Mathlib,_private,init function
+606,Mathlib.Tactic.Hint.hintExtension,3.340,Mathlib,Mathlib.Tactic,environment extension
+607,Mathlib.Tactic.ToDual.to_dual_do_translate,3.340,Mathlib,Mathlib.Tactic,parser / syntax
+608,Mathlib.Meta.term{_|_}_1,3.340,Mathlib,Mathlib.Meta,parser / syntax
+609,Plausible.command#sample_,3.340,Plausible,Plausible,parser / syntax
+610,CategoryTheory.term_⥤_,3.340,CategoryTheory,CategoryTheory,parser / syntax
+611,Heyting.term∂_,3.340,Heyting,Heyting,parser / syntax
+612,Mathlib.Linter.HaveILetI.linter.style.haveILetI,3.330,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+613,Batteries.Tactic.command#help_Command+____,3.330,Batteries,Batteries,parser / syntax
+614,MulSemiringActionHomLocal≺,3.330,MulSemiringActionHomLocal≺,MulSemiringActionHomLocal≺,parser / syntax
+615,ProofWidgets.Jsx.proofWidgetsJsxChild.quot,3.310,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+616,CategoryTheory.MonoidalCategory.term_⊗≫_,3.310,CategoryTheory,CategoryTheory,parser / syntax
+617,Kronecker.term_⊗ₖ_,3.310,Kronecker,Kronecker,parser / syntax
+618,Parser.Attr.mon_tauto,3.300,Parser,Parser,parser / syntax
+619,Functor.term_$>_,3.300,Functor,Functor,parser / syntax
+620,Aesop.aesop.dev.dynamicStructuring,3.290,Aesop,Aesop,other (macro/elab/attr/...)
+621,Mathlib.Tactic.Algebra.algebraWith,3.290,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+622,InitialSeg.term_≼i_,3.290,InitialSeg,InitialSeg,parser / syntax
+623,Aesop.Frontend.Parser.bool_litFalse,3.280,Aesop,Aesop,parser / syntax
+624,Mathlib.Tactic.DefEqAbuse.defeqAbuseCmd,3.280,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+625,CategoryTheory.Bicategory.term_⊗≫_,3.280,CategoryTheory,CategoryTheory,parser / syntax
+626,Qq.Impl.pp.qq,3.270,Qq,Qq,other (macro/elab/attr/...)
+627,RightActions.term_•>_,3.270,RightActions,RightActions,parser / syntax
+628,CategoryTheory.TwoSquare.term_≫ₕ_,3.270,CategoryTheory,CategoryTheory,parser / syntax
+629,Mathlib.Tactic.GCongr.gcongrExt,3.260,Mathlib,Mathlib.Tactic,environment extension
+630,Mathlib.Tactic.ToAdditive.commandInsert_to_additive_translation__,3.260,Mathlib,Mathlib.Tactic,parser / syntax
+631,ArithmeticFunction.arith_mult,3.260,ArithmeticFunction,ArithmeticFunction,parser / syntax
+632,CategoryTheory.term_⊣_,3.260,CategoryTheory,CategoryTheory,parser / syntax
+633,term_≃ᵈ_,3.260,term_≃ᵈ_,term_≃ᵈ_,parser / syntax
+634,Aesop.option._@.Aesop.Check.611402289._hygCtx._hyg.3,3.250,Aesop,Aesop,other (macro/elab/attr/...)
+635,simpsAttr,3.250,simpsAttr,simpsAttr,other (macro/elab/attr/...)
+636,Mathlib.Tactic.congrM,3.250,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+637,Mathlib.Tactic.tacticAlgebraize_only__,3.250,Mathlib,Mathlib.Tactic,parser / syntax
+638,_private.Mathlib.Tactic.Linter.OverlappingInstances.0.Mathlib.Linter.OverlappingInstances.initFn._@.Mathlib.Tactic.Linter.OverlappingInstances.2887050497._hygCtx._hyg.2._boxed,3.240,Mathlib,_private,init function
+639,Parser.Attr.rify_simps,3.240,Parser,Parser,parser / syntax
+640,Real.term√_,3.240,Real,Real,parser / syntax
+641,Stream'.term_::_,3.230,Stream',Stream',parser / syntax
+642,Mathlib.Tactic.convert_to!,3.210,Mathlib,Mathlib.Tactic,parser / syntax
+643,TensorProduct.term_⊗[_]_,3.210,TensorProduct,TensorProduct,parser / syntax
+644,Plausible.command#test_,3.200,Plausible,Plausible,parser / syntax
+645,Mathlib.Tactic.LibrarySearch.tacticObserve?__:_,3.200,Mathlib,Mathlib.Tactic,parser / syntax
+646,Prefunctor.term_⥤q_,3.200,Prefunctor,Prefunctor,parser / syntax
+647,Mathlib.Tactic.MkIff.mkIffOfInductiveProp,3.190,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+648,term‖_‖,3.190,term‖_‖,term‖_‖,parser / syntax
+649,Sym.term_::ₛ_,3.190,Sym,Sym,parser / syntax
+650,Mathlib.Tactic.Coherence.warn.refl_coherence,3.180,Mathlib,Mathlib.Tactic,parser / syntax
+651,Aesop.Frontend.Parser.indexing_modeHyp_,3.180,Aesop,Aesop,parser / syntax
+652,Parser.Attr.integral_simps,3.180,Parser,Parser,parser / syntax
+653,Set.term_⁻¹'_,3.170,Set,Set,parser / syntax
+654,term_→⋆ₙ+*_,3.170,term_→⋆ₙ+*_,term_→⋆ₙ+*_,parser / syntax
+655,Mathlib.Meta.NormNum.evalNatSub,3.170,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+656,Mathlib.Meta.NormNum.evalNatLog,3.170,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+657,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.lambdaSyntax.initFn._@.Mathlib.Tactic.Linter.Style.1166937461._hygCtx._hyg.2._boxed,3.160,Mathlib,_private,init function
+658,Aesop.Frontend.Parser.aesopTactic?,3.160,Aesop,Aesop,parser / syntax
+659,Function.term_↪_,3.160,Function,Function,parser / syntax
+660,term_→⋆ₙₐ_,3.160,term_→⋆ₙₐ_,term_→⋆ₙₐ_,parser / syntax
+661,Mathlib.Command.Variable.variable?.checkRedundant,3.150,Mathlib,Mathlib.Command,other (macro/elab/attr/...)
+662,Mathlib.Elab.FastInstance.fastInstance,3.150,Mathlib,Mathlib.Elab,other (macro/elab/attr/...)
+663,Cardinal.term_^<_,3.150,Cardinal,Cardinal,parser / syntax
+664,Aesop.option._@.Aesop.Check.445867947._hygCtx._hyg.3,3.140,Aesop,Aesop,other (macro/elab/attr/...)
+665,Aesop.Frontend.Parser.feature(_),3.130,Aesop,Aesop,parser / syntax
+666,tactic#adaptation_note_,3.130,tactic#adaptation_note_,tactic#adaptation_note_,parser / syntax
+667,symmDiff.term_∆_,3.130,symmDiff,symmDiff,parser / syntax
+668,positivity,3.130,positivity,positivity,other (macro/elab/attr/...)
+669,Matroid.term_↾_,3.130,Matroid,Matroid,parser / syntax
+670,Mathlib.Meta.NormNum.evalNatSqrt,3.130,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+671,Mathlib.Tactic.Erw?.erw?,3.120,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+672,term_⊔_,3.120,term_⊔_,term_⊔_,parser / syntax
+673,List.term_~r_,3.120,List,List,parser / syntax
+674,Lean.Elab.Term.withoutCDotImpl,3.120,Lean,Lean.Elab,other (macro/elab/attr/...)
+675,Affine.term_∥_,3.110,Affine,Affine,parser / syntax
+676,Mathlib.Tactic.Polynomial.polynomialPreExt,3.100,Mathlib,Mathlib.Tactic,environment extension
+677,Parser.Attr.qify_simps,3.100,Parser,Parser,parser / syntax
+678,Qq.term_=Q_,3.100,Qq,Qq,parser / syntax
+679,norm_num,3.100,norm_num,norm_num,parser / syntax
+680,CategoryTheory.aesop_cat,3.100,CategoryTheory,CategoryTheory,parser / syntax
+681,Ordinal.termTypeLT_,3.100,Ordinal,Ordinal,parser / syntax
+682,CategoryTheory.TwoSquare.term𝟙ₕ,3.100,CategoryTheory,CategoryTheory,parser / syntax
+683,Batteries.Tactic.Lint.env_linter,3.090,Batteries,Batteries,parser / syntax
+684,Asymptotics.term_=o[_]_,3.090,Asymptotics,Asymptotics,parser / syntax
+685,term_→ₐ[_]_,3.080,term_→ₐ[_]_,term_→ₐ[_]_,parser / syntax
+686,Filter.term_=ᶠ[_]_,3.080,Filter,Filter,parser / syntax
+687,term_→⋆*_,3.080,term_→⋆*_,term_→⋆*_,parser / syntax
+688,Mathlib.Meta.NormNum.evalNatDvd,3.080,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+689,ProofWidgets.Jsx.proofWidgetsJsxAttr{..._},3.070,ProofWidgets,ProofWidgets,parser / syntax
+690,Finset.term#_,3.070,Finset,Finset,parser / syntax
+691,Cardinal.term#_,3.070,Cardinal,Cardinal,parser / syntax
+692,Mathlib.Meta.NormNum.evalNatDiv,3.070,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+693,Mathlib.Tactic.BicategoryCoherence.whisker_simps,3.060,Mathlib,Mathlib.Tactic,parser / syntax
+694,Mathlib.Meta.NormNum.evalDiv,3.060,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+695,Mathlib.Linter.linter.dupNamespace,3.050,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+696,Mathlib.PrintSorries.command#printSorriesIn_,3.050,Mathlib,Mathlib.PrintSorries,parser / syntax
+697,Mathlib.Tactic.tacticSet!_,3.040,Mathlib,Mathlib.Tactic,parser / syntax
+698,CategoryTheory.term_≫_,3.040,CategoryTheory,CategoryTheory,parser / syntax
+699,Mathlib.Tactic.wlog!,3.030,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+700,term_→ₙ+_,3.030,term_→ₙ+_,term_→ₙ+_,parser / syntax
+701,UniformConvergence.term_→ᵤ[_]_,3.030,UniformConvergence,UniformConvergence,parser / syntax
+702,_private.Mathlib.Tactic.Bound.Attribute.0.Mathlib.Tactic.Bound.initFn._@.Mathlib.Tactic.Bound.Attribute.2543913104._hygCtx._hyg.2._boxed,3.020,Mathlib,_private,init function
+703,term_⬝ᵥ_,3.020,term_⬝ᵥ_,term_⬝ᵥ_,parser / syntax
+704,Aesop.Frontend.Parser.Aesop.indexing_mode.quot,3.010,Aesop,Aesop,parser / syntax
+705,plausibleSyntax,3.010,plausibleSyntax,plausibleSyntax,other (macro/elab/attr/...)
+706,extProc._@.Mathlib.Tactic.Attr.Register.1503578496._hygCtx._hyg.3,2.990,extProc,extProc,other (macro/elab/attr/...)
+707,Mathlib.Tactic.cancelDenoms,2.990,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+708,Aesop.statsExtension,2.980,Aesop,Aesop,environment extension
+709,Mathlib.Linter.Style.linter.style.refine,2.980,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+710,Aesop.Frontend.Parser.tactic_clause(Erase_),2.980,Aesop,Aesop,parser / syntax
+711,Mathlib.MoveAdd.moveOperTac,2.980,Mathlib,Mathlib.MoveAdd,other (macro/elab/attr/...)
+712,term_≃+*_,2.970,term_≃+*_,term_≃+*_,parser / syntax
+713,Batteries.Tactic.tacticTransitivity___,2.960,Batteries,Batteries,parser / syntax
+714,Matrix.matrixNotation0xC,2.960,Matrix,Matrix,other (macro/elab/attr/...)
+715,Complex.termCexp,2.960,Complex,Complex,parser / syntax
+716,Nat.termSf_,2.960,Nat,Nat,parser / syntax
+717,_private.Mathlib.Tactic.Translate.ToDual.0.Mathlib.Tactic.ToDual.initFn._@.Mathlib.Tactic.Translate.ToDual.1319075495._hygCtx._hyg.2._boxed,2.950,Mathlib,_private,init function
+718,extProc._@.Mathlib.Tactic.Attr.Register.2016062075._hygCtx._hyg.3,2.950,extProc,extProc,other (macro/elab/attr/...)
+719,_private.Mathlib.Tactic.NormNum.Core.0.Mathlib.Meta.NormNum.initFn._@.Mathlib.Tactic.NormNum.Core.1919626320._hygCtx._hyg.2._boxed,2.950,Mathlib,_private,init function
+720,Lean.Elab.Term.termType*,2.950,Lean,Lean.Elab,parser / syntax
+721,Batteries.Tactic.casePatt',2.950,Batteries,Batteries,other (macro/elab/attr/...)
+722,Mathlib.Tactic.Conv.convConvIn__=>_,2.950,Mathlib,Mathlib.Tactic,parser / syntax
+723,Mathlib.Tactic.Conv.dischargeConv,2.950,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+724,"term∑'[_]_,_",2.950,"term∑'[_]_,_","term∑'[_]_,_",parser / syntax
+725,tryAtEachStepSimpAll,2.940,tryAtEachStepSimpAll,tryAtEachStepSimpAll,other (macro/elab/attr/...)
+726,Mathlib.Meta.NormNum.evalTrue,2.940,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+727,ext._@.Mathlib.Tactic.Attr.Register.2016062075._hygCtx._hyg.3,2.930,ext,ext,other (macro/elab/attr/...)
+728,term_+ᵥ_,2.930,term_+ᵥ_,term_+ᵥ_,parser / syntax
+729,Aesop.Frontend.Parser.Aesop.builder_name.quot,2.920,Aesop,Aesop,parser / syntax
+730,term_/ₚ_,2.920,term_/ₚ_,term_/ₚ_,parser / syntax
+731,Topology.Continuous_of,2.920,Topology,Topology,parser / syntax
+732,Mathlib.Tactic.introv,2.910,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+733,Mathlib.Tactic.Abel.abel,2.910,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+734,term_≃ᵢ_,2.910,term_≃ᵢ_,term_≃ᵢ_,parser / syntax
+735,Mathlib.TacticAnalysis.rwMerge,2.910,Mathlib,Mathlib.TacticAnalysis,other (macro/elab/attr/...)
+736,Simps.notationClassAttr,2.900,Simps,Simps,other (macro/elab/attr/...)
+737,Mathlib.Command.Variable.variableAliasAttr,2.900,Mathlib,Mathlib.Command,other (macro/elab/attr/...)
+738,term_→*₀_,2.900,term_→*₀_,term_→*₀_,parser / syntax
+739,"Filter.term∃ᶠ_In_,_",2.900,Filter,Filter,parser / syntax
+740,Batteries.Tactic.transExt,2.890,Batteries,Batteries,environment extension
+741,term_→₀_,2.890,term_→₀_,term_→₀_,parser / syntax
+742,term_→+*o_,2.890,term_→+*o_,term_→+*o_,parser / syntax
+743,ContinuousLinearMap.term_∘L_,2.890,ContinuousLinearMap,ContinuousLinearMap,parser / syntax
+744,term_≤ᵥ_,2.890,term_≤ᵥ_,term_≤ᵥ_,parser / syntax
+745,Mathlib.Tactic.Erw?.tactic.erw?.verbose,2.880,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+746,term_×ˢ_,2.880,term_×ˢ_,term_×ˢ_,parser / syntax
+747,Mathlib.Tactic.tacticNth_rw_____,2.880,Mathlib,Mathlib.Tactic,parser / syntax
+748,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.missingEnd.initFn._@.Mathlib.Tactic.Linter.Style.3360231377._hygCtx._hyg.2._boxed,2.870,Mathlib,_private,init function
+749,ext._@.Mathlib.Tactic.Attr.Register.668879677._hygCtx._hyg.3,2.870,ext,ext,other (macro/elab/attr/...)
+750,term_→+o_,2.870,term_→+o_,term_→+o_,parser / syntax
+751,ArithmeticFunction.zeta.termζ,2.870,ArithmeticFunction,ArithmeticFunction,parser / syntax
+752,_aux_Plausible_Tactic___elabRules_plausibleSyntax_1,2.870,_aux_Plausible_Tactic___elabRules_plausibleSyntax_1,_aux_Plausible_Tactic___elabRules_plausibleSyntax_1,parser / syntax
+753,Mathlib.TacticAnalysis.introMerge,2.870,Mathlib,Mathlib.TacticAnalysis,other (macro/elab/attr/...)
+754,Mathlib.Meta.NormNum.evalEq,2.870,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+755,_private.Batteries.Util.ProofWanted.0.wantedArityExt,2.860,Batteries,_private,environment extension
+756,Mathlib.Tactic.TFAE.useDeprecated,2.860,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+757,Mathlib.Meta.SetNotationForOrder.binderPred⊃_,2.860,Mathlib,Mathlib.Meta,parser / syntax
+758,term_⁻¹'o_,2.860,term_⁻¹'o_,term_⁻¹'o_,parser / syntax
+759,Mathlib.Tactic.inferOptParam,2.850,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+760,term_∣ᵣ_,2.850,term_∣ᵣ_,term_∣ᵣ_,parser / syntax
+761,term_→ₐ_,2.850,term_→ₐ_,term_→ₐ_,parser / syntax
+762,term_→L[_]_,2.850,term_→L[_]_,term_→L[_]_,parser / syntax
+763,tryAtEachStepGrind,2.850,tryAtEachStepGrind,tryAtEachStepGrind,other (macro/elab/attr/...)
+764,Mathlib.Tactic.ClickSuggestions.click_suggestions.debug,2.840,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+765,Aesop.Frontend.Parser.priority_%,2.840,Aesop,Aesop,parser / syntax
+766,term_⩿_,2.840,term_⩿_,term_⩿_,parser / syntax
+767,_private.Batteries.Linter.UnreachableTactic.0.Batteries.Linter.UnreachableTactic.initFn._@.Batteries.Linter.UnreachableTactic.179727238._hygCtx._hyg.2._boxed,2.830,Batteries,_private,init function
+768,Mathlib.Tactic.Push.pullCommand,2.830,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+769,ProofWidgets.Jsx.proofWidgetsJsxAttrVal_,2.830,ProofWidgets,ProofWidgets,parser / syntax
+770,term_→ᵈ_,2.830,term_→ᵈ_,term_→ᵈ_,parser / syntax
+771,Mathlib.Linter.linter.style.header,2.820,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+772,Parser.Attr.pnat_to_nat_coe_proc,2.820,Parser,Parser,parser / syntax
+773,term_≃*_,2.820,term_≃*_,term_≃*_,parser / syntax
+774,linter.tacticAnalysis.tautoToGrind,2.810,linter,linter,other (macro/elab/attr/...)
+775,_private.Mathlib.Data.Sym.Sym2.Init.0.initFn._@.Mathlib.Data.Sym.Sym2.Init.444600000._hygCtx._hyg.3._boxed,2.810,Mathlib,_private,init function
+776,term_→r_,2.810,term_→r_,term_→r_,parser / syntax
+777,term_⟶_,2.810,term_⟶_,term_⟶_,parser / syntax
+778,Mathlib.Tactic.Reassoc.termReassoc_of%_,2.810,Mathlib,Mathlib.Tactic,parser / syntax
+779,Mathlib.Meta.NormNum.evalIntDiv,2.800,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+780,Batteries.Tactic.Lint.linter.simpNF.respectTransparency,2.790,Batteries,Batteries,other (macro/elab/attr/...)
+781,Aesop.Frontend.Parser.Aesop.phase.quot,2.790,Aesop,Aesop,parser / syntax
+782,term_→ₙₐ[_]_,2.790,term_→ₙₐ[_]_,term_→ₙₐ[_]_,parser / syntax
+783,term_⧸_,2.790,term_⧸_,term_⧸_,parser / syntax
+784,Parser.Attr.push_end_proc,2.780,Parser,Parser,parser / syntax
+785,term_→o_,2.780,term_→o_,term_→o_,parser / syntax
+786,_private.Mathlib.Tactic.FunProp.Theorems.0.Mathlib.Meta.FunProp.initFn._lam_1._@.Mathlib.Tactic.FunProp.Theorems.2854048689._hygCtx._hyg.2,2.780,Mathlib,_private,init function
+787,Mathlib.Meta.NormNum.evalIsSquareNat,2.780,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+788,Mathlib.Tactic.convert!,2.770,Mathlib,Mathlib.Tactic,parser / syntax
+789,Mathlib.Tactic.tacticSuffices_,2.770,Mathlib,Mathlib.Tactic,parser / syntax
+790,Mathlib.Linter.UnusedInstancesInType.linter.unusedDecidableInType,2.760,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+791,Mathlib.Tactic.Push.pullExt,2.760,Mathlib,Mathlib.Tactic,environment extension
+792,Mathlib.Meta.SetNotationForOrder.binderPred⊇_,2.760,Mathlib,Mathlib.Meta,parser / syntax
+793,Mathlib.Tactic.Interactive.tacticUnit_interval,2.760,Mathlib,Mathlib.Tactic,parser / syntax
+794,Mathlib.Linter.linter.hashCommand,2.750,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+795,Parser.Attr.pull_end,2.750,Parser,Parser,parser / syntax
+796,Mathlib.Tactic.DepRewrite.depRwSeq,2.750,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+797,term⅟_,2.750,term⅟_,term⅟_,parser / syntax
+798,Mathlib.Tactic.LinearCombinationPrime.tacticLinear_combination2____,2.750,Mathlib,Mathlib.Tactic,parser / syntax
+799,Aesop.Frontend.Parser.rule_expr_,2.740,Aesop,Aesop,parser / syntax
+800,guardGoalNums,2.740,guardGoalNums,guardGoalNums,other (macro/elab/attr/...)
+801,Topology.IsClosed_of,2.740,Topology,Topology,parser / syntax
+802,omegaToLiaRegressions,2.740,omegaToLiaRegressions,omegaToLiaRegressions,other (macro/elab/attr/...)
+803,_private.Mathlib.Tactic.SetLike.0.initFn._@.Mathlib.Tactic.SetLike.3544750014._hygCtx._hyg.3._boxed,2.730,Mathlib,_private,init function
+804,CategoryTheory.Bicategory.term_≪⊗≫_,2.730,CategoryTheory,CategoryTheory,parser / syntax
+805,Lean.Parser.Attr.attrSimps?_,2.720,Lean,Lean.Parser,parser / syntax
+806,Mathlib.Linter.linter.directoryDependency,2.710,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+807,extProc._@.Mathlib.Tactic.Attr.Register.1086225606._hygCtx._hyg.3,2.710,extProc,extProc,other (macro/elab/attr/...)
+808,CategoryTheory.MonoidalCategory.term_◁_,2.710,CategoryTheory,CategoryTheory,parser / syntax
+809,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.873308310._hygCtx._hyg.2._boxed,2.700,Plausible,_private,init function
+810,Lean.Parser.linter.simpsNoConstructor,2.700,Lean,Lean.Parser,parser / syntax
+811,Mathlib.Linter.linter.countHeartbeatsApprox,2.700,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+812,Parser.Attr.enat_to_nat_coe_proc,2.700,Parser,Parser,parser / syntax
+813,Mathlib.Tactic.Conv.convRHS,2.700,Mathlib,Mathlib.Tactic,parser / syntax
+814,guardHypNums,2.700,guardHypNums,guardHypNums,other (macro/elab/attr/...)
+815,Mathlib.CountHeartbeats.command#count_heartbeats!_In__,2.700,Mathlib,Mathlib.CountHeartbeats,parser / syntax
+816,ringToGrindRegressions,2.700,ringToGrindRegressions,ringToGrindRegressions,other (macro/elab/attr/...)
+817,Aesop.aesop.stats.file,2.690,Aesop,Aesop,other (macro/elab/attr/...)
+818,_private.Mathlib.Tactic.Linter.EmptyLine.0.Mathlib.Linter.EmptyLine.initFn._@.Mathlib.Tactic.Linter.EmptyLine.1134681162._hygCtx._hyg.2._boxed,2.690,Mathlib,_private,init function
+819,Mathlib.Linter.linter.style.multiGoal,2.690,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+820,Mathlib.Meta.NormNum.evalFinsetProd,2.690,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+821,_private.Mathlib.Tactic.Linter.GlobalAttributeIn.0.Mathlib.Linter.globalAttributeInLinter.globalAttributeIn._lam_0._boxed,2.690,Mathlib,_private,parser / syntax
+822,Mathlib.Linter.linter.docPrime,2.680,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+823,_private.Mathlib.Tactic.FastInstance.0.Mathlib.Elab.FastInstance.linter.fast_instance_existing,2.680,Mathlib,_private,parser / syntax
+824,Mathlib.Linter.linter.style.emptyLine,2.670,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+825,Mathlib.Linter.linter.style.setOption,2.670,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+826,finsetStx,2.670,finsetStx,finsetStx,other (macro/elab/attr/...)
+827,Mathlib.Meta.FunProp.command#print_fun_prop_theorems__,2.660,Mathlib,Mathlib.Meta,parser / syntax
+828,Mathlib.CrossRef.stacksTags,2.660,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+829,Aesop.BaseRuleSet.add,2.660,Aesop,Aesop,other (macro/elab/attr/...)
+830,Mathlib.Tactic.Push.push_neg.use_distrib,2.650,Mathlib,Mathlib.Tactic,parser / syntax
+831,Mathlib.Meta.NormNum.evalNatGCD,2.650,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+832,Mathlib.Linter.linter.style.docString,2.640,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+833,Mathlib.Tactic.Push.push_neg,2.640,Mathlib,Mathlib.Tactic,parser / syntax
+834,Asymptotics.term_~[_]_,2.640,Asymptotics,Asymptotics,parser / syntax
+835,Mathlib.Linter.linter.privateModule,2.630,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+836,Mathlib.Linter.linter.unusedTactic,2.630,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+837,_private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._@.Batteries.Tactic.Trans.2247956323._hygCtx._hyg.2._boxed,2.630,Batteries,_private,init function
+838,Mathlib.Tactic.Contrapose.contrapose.negate_iff,2.620,Mathlib,Mathlib.Tactic,parser / syntax
+839,_private.Mathlib.Tactic.CrossRefAttribute.0.Mathlib.CrossRef.initFn._@.Mathlib.Tactic.CrossRefAttribute.2535236365._hygCtx._hyg.2._boxed,2.620,Mathlib,_private,init function
+840,_private.Mathlib.Tactic.CrossRefAttribute.0.Mathlib.CrossRef.initFn._@.Mathlib.Tactic.CrossRefAttribute.3593266836._hygCtx._hyg.2._boxed,2.620,Mathlib,_private,init function
+841,Mathlib.Tactic.Bicategory.tacticBicategory_coherence,2.620,Mathlib,Mathlib.Tactic,parser / syntax
+842,Mathlib.Tactic.ENatToNat.tacticCases_first_enat,2.620,Mathlib,Mathlib.Tactic,parser / syntax
+843,Mathlib.Meta.NormNum.evalIntIsCoprime,2.620,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+844,_private.Mathlib.Tactic.Linter.PrivateModule.0.Mathlib.Linter.privateModule._lam_1._boxed,2.620,Mathlib,_private,parser / syntax
+845,Mathlib.Linter.linter.style.commandStart,2.610,Mathlib,Mathlib.Linter,parser / syntax
+846,Mathlib.Tactic.ClickSuggestions.command#click_suggestions,2.610,Mathlib,Mathlib.Tactic,parser / syntax
+847,Mathlib.Tactic.Abel.abelNF,2.610,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+848,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.longLine.initFn._@.Mathlib.Tactic.Linter.Style.724867545._hygCtx._hyg.2._boxed,2.600,Mathlib,_private,init function
+849,Mathlib.Tactic.Conv.convRun_conv_,2.600,Mathlib,Mathlib.Tactic,parser / syntax
+850,Mathlib.Tactic.Sat.termFrom_lrat___,2.600,Mathlib,Mathlib.Tactic,parser / syntax
+851,Mathlib.Meta.NormNum.evalNatFib,2.600,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+852,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.longFile.initFn._@.Mathlib.Tactic.Linter.Style.3199531762._hygCtx._hyg.2._boxed,2.590,Mathlib,_private,init function
+853,_private.Mathlib.Tactic.ContinuousFunctionalCalculus.0.initFn._@.Mathlib.Tactic.ContinuousFunctionalCalculus.2038506681._hygCtx._hyg.3._boxed,2.590,Mathlib,_private,init function
+854,Aesop.Frontend.Parser.priority-_,2.590,Aesop,Aesop,parser / syntax
+855,Mathlib.Meta.NormNum.evalNNRatDivNat,2.590,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+856,Mathlib.Tactic._aux_Mathlib_Tactic_Use___macroRules_Mathlib_Tactic_tacticUse_discharger_3,2.580,Mathlib,Mathlib.Tactic,parser / syntax
+857,Mathlib.Meta.NormNum.evalIntNatAbs,2.580,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+858,Mathlib.Linter.linter.ppRoundtrip,2.570,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+859,Qq.term_=QL_,2.570,Qq,Qq,parser / syntax
+860,Topology.closure_of,2.570,Topology,Topology,parser / syntax
+861,BigOperators.bigprod,2.560,BigOperators,BigOperators,other (macro/elab/attr/...)
+862,Mathlib.Meta.NormNum.evalMul,2.560,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+863,ext._@.Mathlib.Tactic.Attr.Register.479538640._hygCtx._hyg.3,2.550,ext,ext,other (macro/elab/attr/...)
+864,Mathlib.Linter.linter.minImports,2.550,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+865,Mathlib.Tactic.GRewrite.tacticApply_rewrite___,2.550,Mathlib,Mathlib.Tactic,parser / syntax
+866,term_⤳_,2.550,term_⤳_,term_⤳_,parser / syntax
+867,Mathlib.Linter.linter.globalAttributeIn,2.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+868,def_wanted,2.540,def_wanted,def_wanted,parser / syntax
+869,Sym.term_::_,2.540,Sym,Sym,parser / syntax
+870,Asymptotics.term_=Θ[_]_,2.540,Asymptotics,Asymptotics,parser / syntax
+871,Mathlib.Meta.NormNum.evalIrrationalRpow,2.540,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+872,Mathlib.Tactic.GRewrite.grwSeq,2.530,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+873,"Set.term⋃_,_",2.530,Set,Set,parser / syntax
+874,extProc._@.Mathlib.Tactic.Attr.Register.668879677._hygCtx._hyg.3,2.520,extProc,extProc,other (macro/elab/attr/...)
+875,_private.Mathlib.Tactic.SetLike.0.initFn._@.Mathlib.Tactic.SetLike.2158599001._hygCtx._hyg.3._boxed,2.520,Mathlib,_private,init function
+876,Parser.Attr.zify_simps,2.520,Parser,Parser,parser / syntax
+877,Mathlib.Meta.NormNum.evalOrdinalDiv,2.520,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+878,Mathlib.Meta.FunProp.functionTheoremsExt,2.510,Mathlib,Mathlib.Meta,environment extension
+879,Parser.Attr.typevec,2.510,Parser,Parser,other (macro/elab/attr/...)
+880,Mathlib.Tactic.Conv.tacticConv?,2.510,Mathlib,Mathlib.Tactic,parser / syntax
+881,Mathlib.CrossRef.wikidataTag,2.510,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+882,Aesop.aesop.warn.applyIff,2.500,Aesop,Aesop,other (macro/elab/attr/...)
+883,Batteries.Linter.linter.unreachableTactic,2.500,Batteries,Batteries,other (macro/elab/attr/...)
+884,ext._@.Mathlib.Tactic.Attr.Register.2899626838._hygCtx._hyg.3,2.500,ext,ext,other (macro/elab/attr/...)
+885,ext._@.Mathlib.Tactic.Attr.Register.1133190711._hygCtx._hyg.3,2.500,ext,ext,other (macro/elab/attr/...)
+886,Aesop.doElemAesop_trace[_]__,2.500,Aesop,Aesop,parser / syntax
+887,Lean.Parser.Attr.attrSimps!_,2.500,Lean,Lean.Parser,parser / syntax
+888,commandTopic::_,2.500,commandTopic::_,commandTopic::_,parser / syntax
+889,proof_wanted,2.480,proof_wanted,proof_wanted,parser / syntax
+890,Parser.Attr.fin_omega,2.480,Parser,Parser,parser / syntax
+891,Mathlib.Tactic.CheckCompositions.tacticCheck_compositions,2.480,Mathlib,Mathlib.Tactic,parser / syntax
+892,Nat.term⌈_⌉₊,2.480,Nat,Nat,parser / syntax
+893,Mathlib.Linter.linter.flexible,2.470,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+894,Parser.Attr.functor_norm_proc,2.470,Parser,Parser,parser / syntax
+895,"Mathlib.Tactic.tacticUse!___,,",2.470,Mathlib,Mathlib.Tactic,parser / syntax
+896,Mathlib.Linter.CountHeartbeats.countHeartbeats,2.470,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+897,Mathlib.Linter.linter.haveLet,2.460,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+898,term_≃ₗᵢ[_]_,2.460,term_≃ₗᵢ[_]_,term_≃ₗᵢ[_]_,parser / syntax
+899,Mathlib.Meta.NormNum.evalNNRealRPow,2.460,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+900,Batteries.Linter.linter.unnecessarySeqFocus,2.450,Batteries,Batteries,other (macro/elab/attr/...)
+901,Topology.term𝓝ˢ[_]_,2.450,Topology,Topology,parser / syntax
+902,Mathlib.Meta.NormNum.evalLE,2.450,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+903,Mathlib.Linter.linter.upstreamableDecl,2.430,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+904,TensorProduct.term_⊗ₜ[_]_,2.430,TensorProduct,TensorProduct,parser / syntax
+905,Matrix.matrixNotationRx0,2.430,Matrix,Matrix,other (macro/elab/attr/...)
+906,_private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._@.Mathlib.Tactic.Positivity.Core.2680635229._hygCtx._hyg.2._boxed,2.420,Mathlib,_private,init function
+907,Mathlib.Tactic.Choose.tacticChoose!___Using_,2.420,Mathlib,Mathlib.Tactic,parser / syntax
+908,Mathlib.Meta.NormNum.evalInv,2.420,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+909,Mathlib.Meta.NormNum.evalOfScientific,2.410,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+910,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.openClassical.initFn._@.Mathlib.Tactic.Linter.Style.273924139._hygCtx._hyg.2._boxed,2.400,Mathlib,_private,init function
+911,extProc._@.Mathlib.Tactic.Attr.Register.3059584346._hygCtx._hyg.3,2.400,extProc,extProc,other (macro/elab/attr/...)
+912,Mathlib.CrossRef.lmfdbTag,2.400,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+913,"term∏ᶠ_,_",2.400,"term∏ᶠ_,_","term∏ᶠ_,_",parser / syntax
+914,term_≃ₛₗᵢ[_]_,2.400,term_≃ₛₗᵢ[_]_,term_≃ₛₗᵢ[_]_,parser / syntax
+915,Matrix.term_ᵥ*_,2.400,Matrix,Matrix,parser / syntax
+916,Algebra.Norm.Transitivity.termMulAuxMatBlock,2.400,Algebra,Algebra,parser / syntax
+917,_private.Mathlib.Tactic.TacticAnalysis.0.Mathlib.TacticAnalysis.initFn._@.Mathlib.Tactic.TacticAnalysis.1736486024._hygCtx._hyg.2._boxed,2.390,Mathlib,_private,init function
+918,Parser.Attr.coassoc_simps,2.390,Parser,Parser,parser / syntax
+919,Mathlib.Tactic.Bicategory.tacticBicategory_nf,2.390,Mathlib,Mathlib.Tactic,parser / syntax
+920,Mathlib.Linter.UnusedInstancesInType.withSetBoolOptionIn._boxed,2.390,Mathlib,Mathlib.Linter,parser / syntax
+921,_private.Mathlib.Data.Finset.Attr.0.initFn._@.Mathlib.Data.Finset.Attr.3237354494._hygCtx._hyg.3._boxed,2.380,Mathlib,_private,init function
+922,command#redundant_imports,2.380,command#redundant_imports,command#redundant_imports,parser / syntax
+923,term_→ₗᵢ⋆[_]_,2.380,term_→ₗᵢ⋆[_]_,term_→ₗᵢ⋆[_]_,parser / syntax
+924,Mathlib.Tactic.Polynomial.polynomialNF,2.380,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+925,Mathlib.pp.mathlib.binderPredicates,2.370,Mathlib,Mathlib.pp,parser / syntax
+926,Set.term⋂₀_,2.370,Set,Set,parser / syntax
+927,Set.term⋃₀_,2.370,Set,Set,parser / syntax
+928,term_≃ₗᵢ⋆[_]_,2.370,term_≃ₗᵢ⋆[_]_,term_≃ₗᵢ⋆[_]_,parser / syntax
+929,Mathlib.Linter.linter.style.longLine.maxLineLength,2.360,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+930,CategoryTheory.Iso.term_≪≫_,2.360,CategoryTheory,CategoryTheory,parser / syntax
+931,CategoryTheory.Bicategory.term_▷_,2.360,CategoryTheory,CategoryTheory,parser / syntax
+932,Aesop.BaseRuleSet.add,2.350,Aesop,Aesop,other (macro/elab/attr/...)
+933,Mathlib.Meta.NormNum.evalZero,2.350,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+934,Tactic.NormNum.evalJacobiSymNat,2.350,Tactic,Tactic,other (macro/elab/attr/...)
+935,Parser.Attr.integral_simps_proc,2.340,Parser,Parser,parser / syntax
+936,Mathlib.Tactic.ToAdditive.commandTo_additive_name_hint__,2.340,Mathlib,Mathlib.Tactic,parser / syntax
+937,Mathlib.Meta.NormNum.evalAbs,2.340,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+938,ext._@.Mathlib.Tactic.Attr.Register.1086225606._hygCtx._hyg.3,2.330,ext,ext,other (macro/elab/attr/...)
+939,_private.Mathlib.Combinatorics.Matroid.Init.0.initFn._@.Mathlib.Combinatorics.Matroid.Init.3819442404._hygCtx._hyg.3._boxed,2.330,Mathlib,_private,init function
+940,ProofWidgets.Jsx.proofWidgetsJsxChild{..._},2.330,ProofWidgets,ProofWidgets,parser / syntax
+941,"Set.term⋂_,_",2.330,Set,Set,parser / syntax
+942,MulSemiringActionHomIdLocal≺,2.330,MulSemiringActionHomIdLocal≺,MulSemiringActionHomIdLocal≺,parser / syntax
+943,term_≃ₜ*_,2.330,term_≃ₜ*_,term_≃ₜ*_,parser / syntax
+944,term_≃⋆ₐ[_]_,2.330,term_≃⋆ₐ[_]_,term_≃⋆ₐ[_]_,parser / syntax
+945,_private.Batteries.Tactic.Lint.Basic.0.Batteries.Tactic.Lint.initFn._lam_1._@.Batteries.Tactic.Lint.Basic.880347739._hygCtx._hyg.2._boxed,2.330,Batteries,_private,init function
+946,Mathlib.Meta.NormNum.evalRatCast,2.330,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+947,Mathlib.Meta.NormNum.evalNatFactorial,2.330,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+948,Mathlib.Meta.NormNum.evalRealSqrt,2.330,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+949,Mathlib.Linter.linter.style.header.license,2.320,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+950,extProc._@.Mathlib.Tactic.Attr.Register.1568842782._hygCtx._hyg.3,2.320,extProc,extProc,other (macro/elab/attr/...)
+951,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.3269784351._hygCtx._hyg.2._boxed,2.320,Plausible,_private,init function
+952,ProofWidgets.exprPresenters,2.320,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+953,Aesop.Frontend.Parser.attr_rules_,2.320,Aesop,Aesop,parser / syntax
+954,Lean.Parser.Attr.compactness!,2.320,Lean,Lean.Parser,parser / syntax
+955,Mathlib.Tactic.Slice.convSlice___,2.320,Mathlib,Mathlib.Tactic,parser / syntax
+956,Mathlib.Tactic.MfldSetTac.mfldSetTac,2.320,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+957,term_≃L⋆[_]_,2.320,term_≃L⋆[_]_,term_≃L⋆[_]_,parser / syntax
+958,Matrix.term_*ᵥ_,2.320,Matrix,Matrix,parser / syntax
+959,_private.Mathlib.Tactic.Linter.DocString.0.Mathlib.Linter.Style.initFn._@.Mathlib.Tactic.Linter.DocString.3183647073._hygCtx._hyg.2._boxed,2.310,Mathlib,_private,init function
+960,_private.Mathlib.Tactic.SetNotationForOrder.0.Mathlib.Meta.SetNotationForOrder.linter.setNotationForOrder,2.310,Mathlib,_private,other (macro/elab/attr/...)
+961,Batteries.Tactic.tacticSwap,2.310,Batteries,Batteries,parser / syntax
+962,Qq.termQ(__)_1,2.310,Qq,Qq,parser / syntax
+963,Lean.Elab.Tactic.tacticCalc?,2.310,Lean,Lean.Elab,parser / syntax
+964,Mathlib.Tactic.cases',2.310,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+965,CategoryTheory.MonoidalCategory.term_▷_,2.310,CategoryTheory,CategoryTheory,parser / syntax
+966,term_→ₗᵢ[_]_,2.310,term_→ₗᵢ[_]_,term_→ₗᵢ[_]_,parser / syntax
+967,Mathlib.Tactic.Push.convPush_neg_,2.300,Mathlib,Mathlib.Tactic,parser / syntax
+968,Filter.term_≤ᶠ[_]_,2.300,Filter,Filter,parser / syntax
+969,term_→ₗ.[_]_,2.300,term_→ₗ,term_→ₗ,parser / syntax
+970,linter.tacticAnalysis.regressions.linarithToGrind,2.290,linter,linter,other (macro/elab/attr/...)
+971,ext._@.Mathlib.Tactic.Attr.Register.3215534580._hygCtx._hyg.3,2.290,ext,ext,other (macro/elab/attr/...)
+972,ext._@.Mathlib.Tactic.Attr.Register.1568842782._hygCtx._hyg.3,2.290,ext,ext,other (macro/elab/attr/...)
+973,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.3527612237._hygCtx._hyg.2._boxed,2.290,Plausible,_private,init function
+974,Parser.Attr.qify_simps_proc,2.290,Parser,Parser,parser / syntax
+975,Mathlib.Tactic.GRewrite.applyRwSeq,2.290,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+976,MulDistribMulActionHomIdLocal≺,2.290,MulDistribMulActionHomIdLocal≺,MulDistribMulActionHomIdLocal≺,parser / syntax
+977,Mathlib.Tactic.Hint._aux_Mathlib_Tactic_Hint___elabRules_Mathlib_Tactic_Hint_hintStx_1,2.290,Mathlib,Mathlib.Tactic,parser / syntax
+978,Mathlib.Meta.NormNum.evalRPow,2.290,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+979,Parser.Attr.nontriviality,2.280,Parser,Parser,other (macro/elab/attr/...)
+980,MulActionHomIdLocal≺,2.280,MulActionHomIdLocal≺,MulActionHomIdLocal≺,parser / syntax
+981,term_≃ₗ[_]_,2.280,term_≃ₗ[_]_,term_≃ₗ[_]_,parser / syntax
+982,Mathlib.Tactic.Monoidal.tacticMonoidal_nf,2.280,Mathlib,Mathlib.Tactic,parser / syntax
+983,term_≃ₗ⋆[_]_,2.280,term_≃ₗ⋆[_]_,term_≃ₗ⋆[_]_,parser / syntax
+984,term_→⋆ₐ[_]_,2.280,term_→⋆ₐ[_]_,term_→⋆ₐ[_]_,parser / syntax
+985,Mathlib.Meta.NormNum.evalMinFac,2.280,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+986,Aesop.Frontend.Parser.feature__3,2.270,Aesop,Aesop,parser / syntax
+987,Mathlib.Tactic.ToAdditive.attrTo_additive?_,2.270,Mathlib,Mathlib.Tactic,parser / syntax
+988,DistribMulActionHomLocal≺,2.270,DistribMulActionHomLocal≺,DistribMulActionHomLocal≺,parser / syntax
+989,Mathlib.Meta.NormNum.evalOrdinalSub,2.270,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+990,Mathlib.Meta.Positivity.evalDiv,2.270,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+991,ext._@.Mathlib.Tactic.Attr.Register.3369699945._hygCtx._hyg.3,2.260,ext,ext,other (macro/elab/attr/...)
+992,_private.Mathlib.Tactic.Finiteness.Attr.0.initFn._@.Mathlib.Tactic.Finiteness.Attr.3268942160._hygCtx._hyg.3._boxed,2.260,Mathlib,_private,init function
+993,Mathlib.Tactic.Monoidal.tacticMonoidal_coherence,2.260,Mathlib,Mathlib.Tactic,parser / syntax
+994,"term∏'_,_",2.260,"term∏'_,_","term∏'_,_",parser / syntax
+995,_private.Mathlib.Tactic.Linter.HashCommandLinter.0.Mathlib.Linter.HashCommandLinter.withSetOptionIn'._boxed,2.260,Mathlib,_private,parser / syntax
+996,mathlib.tactic.category.grind,2.250,mathlib,mathlib,other (macro/elab/attr/...)
+997,Qq.matcher,2.250,Qq,Qq,other (macro/elab/attr/...)
+998,Mathlib.Tactic.convTry_this__,2.250,Mathlib,Mathlib.Tactic,parser / syntax
+999,DistribMulActionHomIdLocal≺,2.250,DistribMulActionHomIdLocal≺,DistribMulActionHomIdLocal≺,parser / syntax
+1000,extProc._@.Mathlib.Tactic.Attr.Register.2899626838._hygCtx._hyg.3,2.240,extProc,extProc,other (macro/elab/attr/...)
+1001,ext._@.Mathlib.Tactic.Attr.Register.2133673922._hygCtx._hyg.3,2.240,ext,ext,other (macro/elab/attr/...)
+1002,Parser.Attr.mon_tauto_proc,2.240,Parser,Parser,parser / syntax
+1003,Mathlib.Tactic.unfoldProjsStx,2.240,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1004,Lean.Parser.Attr.compactness!?,2.240,Lean,Lean.Parser,parser / syntax
+1005,term_→ₗ[_]_,2.240,term_→ₗ[_]_,term_→ₗ[_]_,parser / syntax
+1006,statesearch.revision,2.230,statesearch,statesearch,other (macro/elab/attr/...)
+1007,Mathlib.Meta.SetNotationForOrder.binderPred⊆_,2.230,Mathlib,Mathlib.Meta,parser / syntax
+1008,Parser.Attr.monad_norm_proc,2.230,Parser,Parser,parser / syntax
+1009,Parser.Attr.ghost_simps,2.230,Parser,Parser,parser / syntax
+1010,Mathlib.Tactic.RingNF.tacticRing_nf!__,2.230,Mathlib,Mathlib.Tactic,parser / syntax
+1011,"term∑'_,_",2.230,"term∑'_,_","term∑'_,_",parser / syntax
+1012,Nat.termOrdCompl[_]_,2.230,Nat,Nat,parser / syntax
+1013,Mathlib.Tactic.Translate.linter.existingAttributeWarning,2.220,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1014,extProc._@.Mathlib.Tactic.Attr.Register.612238087._hygCtx._hyg.3,2.220,extProc,extProc,other (macro/elab/attr/...)
+1015,ext._@.Mathlib.Tactic.Attr.Register.3059584346._hygCtx._hyg.3,2.220,ext,ext,other (macro/elab/attr/...)
+1016,Batteries.Tactic.seq_focus,2.220,Batteries,Batteries,parser / syntax
+1017,Parser.Attr.typevec_proc,2.220,Parser,Parser,parser / syntax
+1018,Lean.Parser.Command.commandInitialize_simps_projections?_,2.220,Lean,Lean.Parser,parser / syntax
+1019,MulDistribMulActionHomLocal≺,2.220,MulDistribMulActionHomLocal≺,MulDistribMulActionHomLocal≺,parser / syntax
+1020,CategoryTheory.MonoidalCategory.term_≪⊗≫_,2.220,CategoryTheory,CategoryTheory,parser / syntax
+1021,term_≃L[_]_,2.220,term_≃L[_]_,term_≃L[_]_,parser / syntax
+1022,Aesop.Frontend.Parser.feature__1,2.210,Aesop,Aesop,parser / syntax
+1023,Qq.Impl.doElemComefrom_Do_,2.210,Qq,Qq,parser / syntax
+1024,Mathlib.CrossRef.wikidataIdParser,2.210,Mathlib,Mathlib.CrossRef,parser / syntax
+1025,CategoryTheory.MonoidalCategory.term⊗𝟙,2.210,CategoryTheory,CategoryTheory,parser / syntax
+1026,_private.Mathlib.Tactic.FunProp.Theorems.0.Mathlib.Meta.FunProp.initFn._lam_0._@.Mathlib.Tactic.FunProp.Theorems.1545051141._hygCtx._hyg.2,2.210,Mathlib,_private,init function
+1027,Mathlib.Tactic.CategoryTheory.ToApp.to_app,2.200,Mathlib,Mathlib.Tactic,parser / syntax
+1028,Mathlib.Meta.NormNum.evalNNRatCast,2.200,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1029,_private.Mathlib.Tactic.Continuity.Init.0.initFn._@.Mathlib.Tactic.Continuity.Init.3906107317._hygCtx._hyg.3._boxed,2.190,Mathlib,_private,init function
+1030,Mathlib.WhatsNew.oldStx,2.190,Mathlib,Mathlib.WhatsNew,other (macro/elab/attr/...)
+1031,"term⨅_,_",2.190,"term⨅_,_","term⨅_,_",parser / syntax
+1032,_private.Mathlib.Tactic.Linter.UnusedTacticExtension.0.Mathlib.Linter.UnusedTactic.initFn._lam_1._@.Mathlib.Tactic.Linter.UnusedTacticExtension.2679548081._hygCtx._hyg.2._boxed,2.190,Mathlib,_private,init function
+1033,Tactic.NormNum.evalLegendreSym,2.190,Tactic,Tactic,other (macro/elab/attr/...)
+1034,Plausible.Decorations.tacticMk_decorations,2.180,Plausible,Plausible,parser / syntax
+1035,LeanSearchClient.statesearch_search_tactic,2.180,LeanSearchClient,LeanSearchClient,parser / syntax
+1036,LinearEquiv.transNotation,2.180,LinearEquiv,LinearEquiv,other (macro/elab/attr/...)
+1037,CategoryTheory.MonoidalCategory.term𝟙__,2.180,CategoryTheory,CategoryTheory,parser / syntax
+1038,ContinuousLinearMap.term_∘SL_,2.180,ContinuousLinearMap,ContinuousLinearMap,parser / syntax
+1039,Mathlib.Meta.NormNum.evalNatClog,2.180,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1040,Mathlib.Meta.NormNum.evalOrdinalLT,2.180,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1041,linter.mathlibStandardSet,2.170,linter,linter,other (macro/elab/attr/...)
+1042,ext._@.Mathlib.Tactic.Attr.Register.1503578496._hygCtx._hyg.3,2.170,ext,ext,other (macro/elab/attr/...)
+1043,Mathlib.CrossRef.lmfdbIdParser,2.170,Mathlib,Mathlib.CrossRef,parser / syntax
+1044,Computation.term_~__1,2.170,Computation,Computation,parser / syntax
+1045,ext._@.Mathlib.Tactic.Attr.Register.2552594532._hygCtx._hyg.3,2.160,ext,ext,other (macro/elab/attr/...)
+1046,LinearMap.compNotation,2.160,LinearMap,LinearMap,other (macro/elab/attr/...)
+1047,commandEnd_subtopic_,2.160,commandEnd_subtopic_,commandEnd_subtopic_,parser / syntax
+1048,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.initFn._@.Mathlib.Tactic.Linter.Style.1823831825._hygCtx._hyg.2._boxed,2.150,Mathlib,_private,init function
+1049,extProc._@.Mathlib.Tactic.Attr.Register.3215534580._hygCtx._hyg.3,2.150,extProc,extProc,other (macro/elab/attr/...)
+1050,ext._@.Mathlib.Tactic.Attr.Register.612238087._hygCtx._hyg.3,2.150,ext,ext,other (macro/elab/attr/...)
+1051,extProc._@.Mathlib.Tactic.Attr.Register.479538640._hygCtx._hyg.3,2.150,extProc,extProc,other (macro/elab/attr/...)
+1052,extProc._@.Mathlib.Tactic.Attr.Register.3849875863._hygCtx._hyg.3,2.150,extProc,extProc,other (macro/elab/attr/...)
+1053,LeanSearchClient.leansearch_search_term,2.150,LeanSearchClient,LeanSearchClient,parser / syntax
+1054,"RealInnerProductSpace.term⟪_,_⟫",2.150,RealInnerProductSpace,RealInnerProductSpace,parser / syntax
+1055,_private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._lam_1._@.Batteries.Tactic.Trans.3788219280._hygCtx._hyg.2,2.150,Batteries,_private,init function
+1056,Tactic.NormNum.evalJacobiSym,2.150,Tactic,Tactic,other (macro/elab/attr/...)
+1057,Mathlib.Meta.NormNum.evalOrdinalNPow,2.150,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1058,Aesop.aesop.dev.optimizedDynamicStructuring,2.140,Aesop,Aesop,other (macro/elab/attr/...)
+1059,ext._@.Mathlib.Tactic.Attr.Register.3021440532._hygCtx._hyg.3,2.140,ext,ext,other (macro/elab/attr/...)
+1060,extProc._@.Mathlib.Tactic.Attr.Register.3021440532._hygCtx._hyg.3,2.140,extProc,extProc,other (macro/elab/attr/...)
+1061,command#minimize_imports,2.140,command#minimize_imports,command#minimize_imports,parser / syntax
+1062,Parser.Attr.enat_to_nat_top_proc,2.140,Parser,Parser,parser / syntax
+1063,Mathlib.Tactic.Abel.tacticAbel_nf!__,2.140,Mathlib,Mathlib.Tactic,parser / syntax
+1064,ext._@.Mathlib.Tactic.Attr.Register.1131139975._hygCtx._hyg.3,2.130,ext,ext,other (macro/elab/attr/...)
+1065,ext._@.Mathlib.Tactic.Attr.Register.85691930._hygCtx._hyg.3,2.130,ext,ext,other (macro/elab/attr/...)
+1066,Mathlib.Meta.SetNotationForOrder.binderPred⊂_,2.130,Mathlib,Mathlib.Meta,parser / syntax
+1067,Stream'.term_⋈_,2.130,Stream',Stream',parser / syntax
+1068,extProc._@.Mathlib.Tactic.Attr.Register.1133190711._hygCtx._hyg.3,2.120,extProc,extProc,other (macro/elab/attr/...)
+1069,ext._@.Mathlib.Tactic.Attr.Register.1988518680._hygCtx._hyg.3,2.120,ext,ext,other (macro/elab/attr/...)
+1070,ext._@.Mathlib.Tactic.Attr.Register.3849875863._hygCtx._hyg.3,2.120,ext,ext,other (macro/elab/attr/...)
+1071,extProc._@.Mathlib.Tactic.Attr.Register.3369699945._hygCtx._hyg.3,2.120,extProc,extProc,other (macro/elab/attr/...)
+1072,Aesop.Frontend.Parser.aesop,2.120,Aesop,Aesop,parser / syntax
+1073,RingTheory.LinearMap.termη,2.120,RingTheory,RingTheory,parser / syntax
+1074,CategoryTheory.Bicategory.term_▷ᵢ_,2.120,CategoryTheory,CategoryTheory,parser / syntax
+1075,Mathlib.Tactic.Algebra.algebra,2.110,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1076,CategoryTheory.Bicategory.term⊗𝟙,2.110,CategoryTheory,CategoryTheory,parser / syntax
+1077,CategoryTheory.MonoidalCategory.term_◁ᵢ_,2.110,CategoryTheory,CategoryTheory,parser / syntax
+1078,extProc._@.Mathlib.Tactic.Attr.Register.1131139975._hygCtx._hyg.3,2.100,extProc,extProc,other (macro/elab/attr/...)
+1079,ext._@.Mathlib.Tactic.GrindAttrs.2614774725._hygCtx._hyg.3,2.100,ext,ext,other (macro/elab/attr/...)
+1080,_private.Mathlib.Tactic.ArithMult.Init.0.initFn._@.Mathlib.Tactic.ArithMult.Init.3145724027._hygCtx._hyg.3._boxed,2.100,Mathlib,_private,init function
+1081,_private.Mathlib.CategoryTheory.Category.Init.0.initFn._@.Mathlib.CategoryTheory.Category.Init.2570785470._hygCtx._hyg.3._boxed,2.100,Mathlib,_private,init function
+1082,Batteries.Tactic.Conv.exact,2.100,Batteries,Batteries,other (macro/elab/attr/...)
+1083,Parser.Attr.pull_end_proc,2.100,Parser,Parser,parser / syntax
+1084,Qq.doElemAssumeInstancesCommute,2.100,Qq,Qq,other (macro/elab/attr/...)
+1085,Mathlib.Tactic.Coherence.monoidal_simps,2.100,Mathlib,Mathlib.Tactic,parser / syntax
+1086,extProc._@.Mathlib.Tactic.Attr.Register.2133673922._hygCtx._hyg.3,2.090,extProc,extProc,other (macro/elab/attr/...)
+1087,extProc._@.Mathlib.Tactic.Attr.Register.85691930._hygCtx._hyg.3,2.090,extProc,extProc,other (macro/elab/attr/...)
+1088,Lean.Elab.Term.CoeImpl.term(↥),2.090,Lean,Lean.Elab,parser / syntax
+1089,term_≃⋆ₐ_,2.090,term_≃⋆ₐ_,term_≃⋆ₐ_,parser / syntax
+1090,verifyGrindOnly,2.090,verifyGrindOnly,verifyGrindOnly,other (macro/elab/attr/...)
+1091,_private.Mathlib.Tactic.Bound.Init.0.initFn._@.Mathlib.Tactic.Bound.Init.1206815526._hygCtx._hyg.3._boxed,2.080,Mathlib,_private,init function
+1092,ContinuousMonoidHom.term_→ₜ*_,2.080,ContinuousMonoidHom,ContinuousMonoidHom,parser / syntax
+1093,Int.term⌊_⌋,2.080,Int,Int,parser / syntax
+1094,_private.Mathlib.Tactic.GCongr.Core.0.Mathlib.Tactic.GCongr.initFn._@.Mathlib.Tactic.GCongr.Core.1465912347._hygCtx._hyg.2._boxed,2.070,Mathlib,_private,init function
+1095,Lean.Elab.Term.CoeImpl.term(⇑),2.070,Lean,Lean.Elab,parser / syntax
+1096,TensorProduct.term_⊗ₜ_,2.070,TensorProduct,TensorProduct,parser / syntax
+1097,RatFunc.tacticFrac_tac,2.070,RatFunc,RatFunc,parser / syntax
+1098,LinearMap.term_∘ₛₗ_,2.060,LinearMap,LinearMap,parser / syntax
+1099,ArithmeticFunction.Moebius.termμ,2.060,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1100,extProc._@.Mathlib.Tactic.Attr.Register.2552594532._hygCtx._hyg.3,2.050,extProc,extProc,other (macro/elab/attr/...)
+1101,Lean.Parser.linter.simpsUnusedCustomDeclarations,2.050,Lean,Lean.Parser,parser / syntax
+1102,ProofWidgets.Jsx.proofWidgetsJsxChild_,2.050,ProofWidgets,ProofWidgets,parser / syntax
+1103,ValuativeRel.term_<ᵥ_,2.050,ValuativeRel,ValuativeRel,parser / syntax
+1104,Lean.mkStateFromImportedEntries._at_._private.Mathlib.Tactic.Hint.0.Mathlib.Tactic.Hint.initFn._@.Mathlib.Tactic.Hint.2826036628._hygCtx._hyg.2.spec_0._boxed,2.050,Lean,Lean.mkStateFromImportedEntries,init function
+1105,_private.Batteries.Linter.UnnecessarySeqFocus.0.Batteries.Linter.UnnecessarySeqFocus.initFn._@.Batteries.Linter.UnnecessarySeqFocus.3311112716._hygCtx._hyg.2._boxed,2.040,Batteries,_private,init function
+1106,extProc._@.Mathlib.Tactic.Attr.Register.1988518680._hygCtx._hyg.3,2.040,extProc,extProc,other (macro/elab/attr/...)
+1107,_private.Mathlib.Tactic.Measurability.Init.0.initFn._@.Mathlib.Tactic.Measurability.Init.3256345150._hygCtx._hyg.3._boxed,2.040,Mathlib,_private,init function
+1108,Lean.Parser.Attr.attrSimps!?_,2.040,Lean,Lean.Parser,parser / syntax
+1109,termSudoSet_option___In_,2.040,termSudoSet_option___In_,termSudoSet_option___In_,parser / syntax
+1110,OreLocalization.term_-ₒ_,2.040,OreLocalization,OreLocalization,parser / syntax
+1111,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.1795135802._hygCtx._hyg.2._boxed,2.020,Plausible,_private,init function
+1112,termℕ,2.020,termℕ,termℕ,parser / syntax
+1113,RingTheory.LinearMap.termμ,2.020,RingTheory,RingTheory,parser / syntax
+1114,OreLocalization.term_/ₒ_,2.020,OreLocalization,OreLocalization,parser / syntax
+1115,Valued.term𝓀[_],2.020,Valued,Valued,parser / syntax
+1116,Batteries.Tactic.tactic_,2.010,Batteries,Batteries,parser / syntax
+1117,Aesop.tacticAesop_unfold_At_,2.010,Aesop,Aesop,parser / syntax
+1118,tryAtEachStepAesop,2.010,tryAtEachStepAesop,tryAtEachStepAesop,other (macro/elab/attr/...)
+1119,Mathlib.Tactic.Polynomial.polynomialPostExt,2.000,Mathlib,Mathlib.Tactic,environment extension
+1120,Batteries.Tactic.unreachable,2.000,Batteries,Batteries,other (macro/elab/attr/...)
+1121,Mathlib.Tactic.RingNF.ring1NF,2.000,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1122,Matrix.SpecialLinearGroup.term_ᵀ,2.000,Matrix,Matrix,parser / syntax
+1123,Mathlib.Tactic.HaveI.doElemLetI'_,1.990,Mathlib,Mathlib.Tactic,parser / syntax
+1124,Aesop.aesop.warn.nonterminal,1.980,Aesop,Aesop,other (macro/elab/attr/...)
+1125,Mathlib.Tactic.tacticUse_discharger,1.980,Mathlib,Mathlib.Tactic,parser / syntax
+1126,Aesop.aesop.dev.generateScript,1.970,Aesop,Aesop,other (macro/elab/attr/...)
+1127,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.3035915354._hygCtx._hyg.2._boxed,1.970,Plausible,_private,init function
+1128,Parser.Attr.mfld_simps_proc,1.970,Parser,Parser,parser / syntax
+1129,Mathlib.Util.TermReduce.deltaStx,1.970,Mathlib,Mathlib.Util,other (macro/elab/attr/...)
+1130,"Mathlib.Tactic.LibrarySearch.tacticObserve?__:_Using__,,",1.970,Mathlib,Mathlib.Tactic,parser / syntax
+1131,CategoryTheory.MonoidalCategory.term_▷ᵢ_,1.970,CategoryTheory,CategoryTheory,parser / syntax
+1132,Valued.term𝓂[_],1.970,Valued,Valued,parser / syntax
+1133,Mathlib.Tactic.Polynomial.tacticPolynomial_nf!_,1.970,Mathlib,Mathlib.Tactic,parser / syntax
+1134,Mathlib.Linter.linter.minImports.increases,1.960,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1135,Function.term_On_,1.960,Function,Function,parser / syntax
+1136,CategoryTheory.term_⋙_,1.960,CategoryTheory,CategoryTheory,parser / syntax
+1137,term_≃⋆+*_,1.960,term_≃⋆+*_,term_≃⋆+*_,parser / syntax
+1138,Mathlib.Tactic.ComputeDegree.tacticCompute_degree!,1.960,Mathlib,Mathlib.Tactic,parser / syntax
+1139,Aesop.Frontend.Parser.feature__2,1.950,Aesop,Aesop,parser / syntax
+1140,Aesop.Frontend.Parser.featIdent,1.950,Aesop,Aesop,parser / syntax
+1141,Mathlib.Tactic.Push.pushTree,1.950,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1142,Batteries.Tactic.rcongr,1.950,Batteries,Batteries,other (macro/elab/attr/...)
+1143,Mathlib.Elab.FastInstance.termInferInstanceAs%_,1.950,Mathlib,Mathlib.Elab,parser / syntax
+1144,NNReal.termℝ≥0,1.950,NNReal,NNReal,parser / syntax
+1145,Stream'.term_⊛_,1.950,Stream',Stream',parser / syntax
+1146,Real.termRexp,1.950,Real,Real,parser / syntax
+1147,_private.Plausible.Attr.0.initFn._@.Plausible.Attr.357558705._hygCtx._hyg.2._boxed,1.940,Plausible,_private,init function
+1148,_private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._@.Mathlib.Tactic.Positivity.Core.2743057782._hygCtx._hyg.2._boxed,1.940,Mathlib,_private,init function
+1149,LeanSearchClient.search_tactic,1.940,LeanSearchClient,LeanSearchClient,parser / syntax
+1150,Mathlib.Tactic.Push.convPush_____,1.940,Mathlib,Mathlib.Tactic,parser / syntax
+1151,Mathlib.Tactic.GCongr.tacticGcongr_discharger,1.940,Mathlib,Mathlib.Tactic,parser / syntax
+1152,Mathlib.CrossRef.stacksTagParser,1.940,Mathlib,Mathlib.CrossRef,parser / syntax
+1153,Mathlib.Tactic.Tauto._aux_Mathlib_Tactic_Tauto___elabRules_Mathlib_Tactic_Tauto_tauto_1,1.940,Mathlib,Mathlib.Tactic,parser / syntax
+1154,Mathlib.Meta.NormNum.evalIntCast,1.940,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1155,Mathlib.Tactic.acChange!,1.930,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1156,Prefunctor.term_⋙q_,1.930,Prefunctor,Prefunctor,parser / syntax
+1157,term_≃⋆*_,1.930,term_≃⋆*_,term_≃⋆*_,parser / syntax
+1158,LaurentPolynomial.term_[T;T⁻¹],1.930,LaurentPolynomial,LaurentPolynomial,parser / syntax
+1159,Matroid.term_≤r_,1.930,Matroid,Matroid,parser / syntax
+1160,Mathlib.Meta.NormNum.evalNegOfNat,1.930,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1161,_private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.missingEnd.missingEndLinter._lam_0._boxed,1.930,Mathlib,_private,parser / syntax
+1162,command#min_imports,1.920,command#min_imports,command#min_imports,parser / syntax
+1163,Mathlib.Tactic.acChange,1.920,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1164,symmDiff.term_⇔_,1.920,symmDiff,symmDiff,parser / syntax
+1165,CategoryTheory.MonoidalCategory.term_⊗ₘ_,1.920,CategoryTheory,CategoryTheory,parser / syntax
+1166,Lean.Expr.prodAssocStx,1.920,Lean,Lean.Expr,other (macro/elab/attr/...)
+1167,Mathlib.Linter.linter.style.longFile,1.910,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1168,CategoryTheory.MonoidalCategory.term_⊗ᵢ_,1.910,CategoryTheory,CategoryTheory,parser / syntax
+1169,ENNReal.termℝ≥0∞,1.910,ENNReal,ENNReal,parser / syntax
+1170,_private.Mathlib.Tactic.Push.Attr.0.Mathlib.Tactic.Push.initFn._lam_1._@.Mathlib.Tactic.Push.Attr.1668288364._hygCtx._hyg.2,1.910,Mathlib,_private,init function
+1171,Aesop.aesop.dev.statefulForward,1.900,Aesop,Aesop,other (macro/elab/attr/...)
+1172,Mathlib.Util.commandCompile_inductive%_,1.890,Mathlib,Mathlib.Util,parser / syntax
+1173,Lean.Parser.Attr.attrSimps?!_,1.890,Lean,Lean.Parser,parser / syntax
+1174,CategoryTheory.Bicategory.term_◁ᵢ_,1.890,CategoryTheory,CategoryTheory,parser / syntax
+1175,Mathlib.Meta.NormNum.evalNatAscFactorial,1.890,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1176,Aesop.aesop.collectStats,1.880,Aesop,Aesop,other (macro/elab/attr/...)
+1177,linter.tacticAnalysis,1.880,linter,linter,parser / syntax
+1178,Mathlib.Tactic.Tauto.tauto,1.880,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1179,SetRel.term_○_,1.880,SetRel,SetRel,parser / syntax
+1180,Topology.nhdsNE,1.880,Topology,Topology,other (macro/elab/attr/...)
+1181,Mathlib.Tactic.Conv.command#whnf_,1.870,Mathlib,Mathlib.Tactic,parser / syntax
+1182,Mathlib.Tactic.Contrapose.contrapose!,1.870,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1183,Mathlib.Tactic.etaExpandStx,1.870,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1184,Mathlib.Tactic.TFAE.tfaeHave',1.870,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1185,term_≤i_,1.870,term_≤i_,term_≤i_,parser / syntax
+1186,CategoryTheory.TwoSquare.term_≫ᵥ_,1.870,CategoryTheory,CategoryTheory,parser / syntax
+1187,term_⊓_,1.860,term_⊓_,term_⊓_,parser / syntax
+1188,Mathlib.TacticAnalysis.mergeWithGrind,1.860,Mathlib,Mathlib.TacticAnalysis,other (macro/elab/attr/...)
+1189,tryAtEachStepGrindSuggestions,1.860,tryAtEachStepGrindSuggestions,tryAtEachStepGrindSuggestions,other (macro/elab/attr/...)
+1190,term_-ᵥ_,1.850,term_-ᵥ_,term_-ᵥ_,parser / syntax
+1191,Mathlib.Tactic.tacticLinarith?!_,1.850,Mathlib,Mathlib.Tactic,parser / syntax
+1192,Topology.nhdsLE,1.850,Topology,Topology,other (macro/elab/attr/...)
+1193,Mathlib.Tactic.RingNF.tacticRing1_nf!_,1.840,Mathlib,Mathlib.Tactic,parser / syntax
+1194,term_ᵒᵖ,1.840,term_ᵒᵖ,term_ᵒᵖ,parser / syntax
+1195,Stream'.term_++ₛ_,1.840,Stream',Stream',parser / syntax
+1196,Computability.term_∗,1.840,Computability,Computability,parser / syntax
+1197,_private.Mathlib.Tactic.NormNum.Core.0.Mathlib.Meta.NormNum.initFn._lam_1._@.Mathlib.Tactic.NormNum.Core.525676807._hygCtx._hyg.2,1.840,Mathlib,_private,init function
+1198,Mathlib.Meta.NormNum.evalOrdinalLE,1.840,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1199,Mathlib.Tactic.Conv.command#whnfR_,1.830,Mathlib,Mathlib.Tactic,parser / syntax
+1200,term￢_,1.830,term￢_,term￢_,parser / syntax
+1201,term_↪o_,1.830,term_↪o_,term_↪o_,parser / syntax
+1202,Mathlib.Tactic.tacticNlinarith!_,1.830,Mathlib,Mathlib.Tactic,parser / syntax
+1203,Filter.term𝓟,1.830,Filter,Filter,parser / syntax
+1204,Filter.tacticIsBoundedDefault,1.830,Filter,Filter,parser / syntax
+1205,CategoryTheory.Limits.term∐_,1.830,CategoryTheory,CategoryTheory,parser / syntax
+1206,Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___macroRules_Mathlib_Tactic_tacticNlinarith!__1,1.830,Mathlib,Mathlib.Tactic,parser / syntax
+1207,LeanSearchClient.search_cmd,1.820,LeanSearchClient,LeanSearchClient,parser / syntax
+1208,Mathlib.Tactic.tacticLinarith!_,1.820,Mathlib,Mathlib.Tactic,parser / syntax
+1209,Topology.nhdsGE,1.820,Topology,Topology,other (macro/elab/attr/...)
+1210,Polynomial.term_%ₘ_,1.820,Polynomial,Polynomial,parser / syntax
+1211,tacticUse_finite_instance,1.820,tacticUse_finite_instance,tacticUse_finite_instance,parser / syntax
+1212,Mathlib.Meta.NormNum.evalZPow,1.820,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1213,term_⇨_,1.810,term_⇨_,term_⇨_,parser / syntax
+1214,Nat.term_!,1.810,Nat,Nat,parser / syntax
+1215,Mathlib.Tactic.Recall.recall?,1.810,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1216,leansearch.queries,1.800,leansearch,leansearch,other (macro/elab/attr/...)
+1217,fieldSimpExt,1.800,fieldSimpExt,fieldSimpExt,environment extension
+1218,Batteries.Tactic.tacticAbsurd_,1.800,Batteries,Batteries,parser / syntax
+1219,Mathlib.Tactic.Conv.withReducible,1.800,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1220,Mathlib.Tactic.tacticReduce__,1.800,Mathlib,Mathlib.Tactic,parser / syntax
+1221,Mathlib.Tactic.etaReduceStx,1.800,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1222,Mathlib.MoveAdd.tacticMove_add_,1.800,Mathlib,Mathlib.MoveAdd,parser / syntax
+1223,Mathlib.MoveAdd.tacticMove_mul_,1.800,Mathlib,Mathlib.MoveAdd,parser / syntax
+1224,CategoryTheory.Limits.term⊥__,1.800,CategoryTheory,CategoryTheory,parser / syntax
+1225,ArithmeticFunction.sigma.termσ,1.800,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1226,RightActions.term_<•_,1.790,RightActions,RightActions,parser / syntax
+1227,ArithmeticFunction.attrArith_mult,1.790,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1228,InitialSeg.term_≺i_,1.790,InitialSeg,InitialSeg,parser / syntax
+1229,ArithmeticFunction.omega.termω,1.790,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1230,Mathlib.Tactic.Conv.convRefine_,1.780,Mathlib,Mathlib.Tactic,parser / syntax
+1231,Mathlib.Tactic.betaReduceStx,1.780,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1232,Mathlib.Util.TermReduce.reduceProjStx,1.780,Mathlib,Mathlib.Util,other (macro/elab/attr/...)
+1233,CategoryTheory.term_=≫_,1.780,CategoryTheory,CategoryTheory,parser / syntax
+1234,ComplexConjugate.termConj,1.780,ComplexConjugate,ComplexConjugate,parser / syntax
+1235,leansearchclient.useragent,1.770,leansearchclient,leansearchclient,other (macro/elab/attr/...)
+1236,Batteries.Tactic.tacticEapply_,1.770,Batteries,Batteries,parser / syntax
+1237,Parser.Attr.zify_simps_proc,1.770,Parser,Parser,parser / syntax
+1238,Mathlib.Util.TermReduce.zetaStx,1.770,Mathlib,Mathlib.Util,other (macro/elab/attr/...)
+1239,RightActions.term_+ᵥ>_,1.770,RightActions,RightActions,parser / syntax
+1240,Affine.termAffineSpace,1.770,Affine,Affine,parser / syntax
+1241,Kronecker.term_⊗ₖₜ_,1.770,Kronecker,Kronecker,parser / syntax
+1242,Batteries.Tactic.tacticBy_contra_core,1.760,Batteries,Batteries,parser / syntax
+1243,Parser.Attr.rify_simps_proc,1.760,Parser,Parser,parser / syntax
+1244,RightActions.term_<+ᵥ_,1.760,RightActions,RightActions,parser / syntax
+1245,Mathlib.Tactic.linarith?,1.760,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1246,NumberField.term𝓞,1.760,NumberField,NumberField,parser / syntax
+1247,Mathlib.Tactic.Translate.linter.translateRelevantArg,1.750,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1248,Mathlib.CrossRef.kerodonTags,1.750,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+1249,CategoryTheory.term𝟙,1.750,CategoryTheory,CategoryTheory,parser / syntax
+1250,CategoryTheory.Bicategory.termα_,1.750,CategoryTheory,CategoryTheory,parser / syntax
+1251,Mathlib.Tactic.ENatToNat.tacticEnat_to_nat,1.750,Mathlib,Mathlib.Tactic,parser / syntax
+1252,ArithmeticFunction.Omega.termΩ,1.750,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1253,Aesop.TraceOption.script,1.740,Aesop,Aesop,other (macro/elab/attr/...)
+1254,reduceModCharExt,1.740,reduceModCharExt,reduceModCharExt,environment extension
+1255,Batteries.Tactic.tacticFapply_,1.740,Batteries,Batteries,parser / syntax
+1256,term_→+*_,1.740,term_→+*_,term_→+*_,parser / syntax
+1257,CategoryTheory.term_≫=_,1.740,CategoryTheory,CategoryTheory,parser / syntax
+1258,term_≃ₜ+_,1.740,term_≃ₜ+_,term_≃ₜ+_,parser / syntax
+1259,Polynomial.term_[X],1.740,Polynomial,Polynomial,parser / syntax
+1260,ComplexStarModule.termℜ,1.740,ComplexStarModule,ComplexStarModule,parser / syntax
+1261,tacticGcongr?,1.740,tacticGcongr?,tacticGcongr?,parser / syntax
+1262,commandSubtopic::_,1.740,commandSubtopic::_,commandSubtopic::_,parser / syntax
+1263,Mathlib.Tactic.Says.says.no_verify_in_CI,1.730,Mathlib,Mathlib.Tactic,parser / syntax
+1264,WithZero.term_ᵐ⁰,1.730,WithZero,WithZero,parser / syntax
+1265,finiteness_nonterminal,1.730,finiteness_nonterminal,finiteness_nonterminal,parser / syntax
+1266,measurability!?,1.730,measurability!?,measurability!?,other (macro/elab/attr/...)
+1267,RatFunc.term_⟮X⟯,1.730,RatFunc,RatFunc,parser / syntax
+1268,ValuativeRel.term_=ᵥ_,1.730,ValuativeRel,ValuativeRel,parser / syntax
+1269,Aesop.BaseRuleSet.add,1.730,Aesop,Aesop,other (macro/elab/attr/...)
+1270,_private.Aesop.Frontend.Command.0.Aesop.Frontend.Parser.initFn._@.Aesop.Frontend.Command.470559899._hygCtx._hyg.2._boxed,1.720,Aesop,_private,init function
+1271,Mathlib.CrossRef.wikidataTags,1.720,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+1272,Ring.term_⁻¹ʳ,1.720,Ring,Ring,parser / syntax
+1273,Mathlib.Tactic.Bicategory.tacticBicategory,1.720,Mathlib,Mathlib.Tactic,parser / syntax
+1274,term_→⋆ₐ_,1.720,term_→⋆ₐ_,term_→⋆ₐ_,parser / syntax
+1275,unitInterval.termI,1.720,unitInterval,unitInterval,parser / syntax
+1276,Mathlib.Linter.UnusedInstancesInType.linter.unusedFintypeInType,1.710,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1277,Mathlib.Tactic.etaStructStx,1.710,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1278,Mathlib.Tactic.tacticClean_,1.710,Mathlib,Mathlib.Tactic,parser / syntax
+1279,Topology.nhdsGT,1.710,Topology,Topology,other (macro/elab/attr/...)
+1280,term_⁻,1.710,term_⁻,term_⁻,parser / syntax
+1281,Ordinal.termω_,1.710,Ordinal,Ordinal,parser / syntax
+1282,_private.Mathlib.Tactic.FunProp.Decl.0.Mathlib.Meta.FunProp.initFn._lam_1._@.Mathlib.Tactic.FunProp.Decl.160052778._hygCtx._hyg.2,1.710,Mathlib,_private,init function
+1283,Mathlib.Meta.NormNum.evalIntMod,1.710,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1284,Parser.Attr.nontriviality_proc,1.700,Parser,Parser,parser / syntax
+1285,Qq.Impl.termAssertInstancesCommuteDummy,1.700,Qq,Qq,parser / syntax
+1286,Mathlib.Tactic.clear_,1.700,Mathlib,Mathlib.Tactic,parser / syntax
+1287,Fin.tacticFin_omega,1.700,Fin,Fin,parser / syntax
+1288,Mathlib.Tactic.nlinarith,1.700,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1289,Topology.term𝓝,1.700,Topology,Topology,parser / syntax
+1290,term‖_‖₊,1.700,term‖_‖₊,term‖_‖₊,parser / syntax
+1291,Set.tacticToFinite_tac,1.700,Set,Set,parser / syntax
+1292,commandEnd_topic_,1.700,commandEnd_topic_,commandEnd_topic_,parser / syntax
+1293,Mathlib.Tactic.normNum1,1.690,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1294,Mathlib.Tactic.Bound.attrBound_forward,1.690,Mathlib,Mathlib.Tactic,parser / syntax
+1295,Mathlib.Meta.NormNum.evalNatPrime,1.690,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1296,Lean.Parser.Attr.compactness?,1.680,Lean,Lean.Parser,parser / syntax
+1297,Mathlib.CrossRef.lmfdbTags,1.680,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+1298,Int.term⌈_⌉,1.680,Int,Int,parser / syntax
+1299,finiteness?,1.680,finiteness?,finiteness?,other (macro/elab/attr/...)
+1300,term_≃+o_,1.680,term_≃+o_,term_≃+o_,parser / syntax
+1301,Mathlib.Tactic.ComputeDegree.monicityMacro,1.680,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1302,_private.Mathlib.Tactic.NormNum.Core.0.Mathlib.Meta.NormNum.initFn._lam_2._@.Mathlib.Tactic.NormNum.Core.525676807._hygCtx._hyg.2._boxed,1.680,Mathlib,_private,init function
+1303,Rat.evalIntFloor,1.680,Rat,Rat,other (macro/elab/attr/...)
+1304,Mathlib.Meta.NormNum.evalIrrationalSqrt,1.680,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1305,Mathlib.Meta.NormNum.evalIntModEq,1.680,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1306,Mathlib.Linter.linter.style.lambdaSyntax,1.670,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1307,Mathlib.Linter.linter.style.nameCheck,1.670,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1308,Mathlib.Tactic.Translate.linter.translateExisting,1.670,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1309,Mathlib.Tactic.convRefold_let___,1.670,Mathlib,Mathlib.Tactic,parser / syntax
+1310,Lean.Parser.Attr.closedness!?,1.670,Lean,Lean.Parser,parser / syntax
+1311,term_→ₙ*_,1.670,term_→ₙ*_,term_→ₙ*_,parser / syntax
+1312,Mathlib.Tactic.Coherence.liftable_prefixes,1.670,Mathlib,Mathlib.Tactic,parser / syntax
+1313,term‖_‖ₑ,1.670,term‖_‖ₑ,term‖_‖ₑ,parser / syntax
+1314,Matrix.term_ᴴ,1.670,Matrix,Matrix,parser / syntax
+1315,Matroid.term_✶,1.670,Matroid,Matroid,parser / syntax
+1316,Mathlib.Meta.NormNum.evalAdd,1.670,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1317,term_≃r_,1.660,term_≃r_,term_≃r_,parser / syntax
+1318,term_≃*o_,1.660,term_≃*o_,term_≃*o_,parser / syntax
+1319,term_≃+*o_,1.660,term_≃+*o_,term_≃+*o_,parser / syntax
+1320,Matrix.term_ᵀ,1.660,Matrix,Matrix,parser / syntax
+1321,Real.termπ,1.660,Real,Real,parser / syntax
+1322,Nat.termφ,1.660,Nat,Nat,parser / syntax
+1323,Cardinal.termℶ_,1.660,Cardinal,Cardinal,parser / syntax
+1324,tautoToGrind,1.660,tautoToGrind,tautoToGrind,other (macro/elab/attr/...)
+1325,_private.Batteries.Util.LibraryNote.0.Batteries.Util.LibraryNote.initFn._lam_1._@.Batteries.Util.LibraryNote.1081991270._hygCtx._hyg.2._boxed,1.660,Batteries,_private,init function
+1326,Parser.Attr.fin_omega_proc,1.650,Parser,Parser,parser / syntax
+1327,Qq.Impl.termAssumeInstancesCommuteDummy,1.650,Qq,Qq,parser / syntax
+1328,term_⋖_,1.650,term_⋖_,term_⋖_,parser / syntax
+1329,CategoryTheory.Bicategory.termλ_,1.650,CategoryTheory,CategoryTheory,parser / syntax
+1330,term_→*o_,1.650,term_→*o_,term_→*o_,parser / syntax
+1331,Matroid.term_<r_,1.650,Matroid,Matroid,parser / syntax
+1332,Lean.Elab.Term.CoeImpl._aux_Mathlib_Tactic_Coe___elabRules_Lean_Elab_Term_CoeImpl_term(↥)_1,1.650,Lean,Lean.Elab,parser / syntax
+1333,_private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._lam_1._@.Batteries.Tactic.Trans.3788219280._hygCtx._hyg.2,1.650,Batteries,_private,init function
+1334,Mathlib.Meta.NormNum.evalNeg,1.650,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1335,Mathlib.Meta.NormNum.evalSub,1.650,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1336,Set.term_''_,1.640,Set,Set,parser / syntax
+1337,term_≃+_,1.640,term_≃+_,term_≃+_,parser / syntax
+1338,Cardinal.termℵ_,1.640,Cardinal,Cardinal,parser / syntax
+1339,CategoryTheory.TwoSquare.term𝟙ᵥ,1.640,CategoryTheory,CategoryTheory,parser / syntax
+1340,Mathlib.Meta.NormNum.evalIsSquareInt,1.640,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1341,leansearchclient.backend,1.630,leansearchclient,leansearchclient,other (macro/elab/attr/...)
+1342,Aesop.Frontend.Parser.builder_nameDefault,1.630,Aesop,Aesop,parser / syntax
+1343,closednessTac,1.630,closednessTac,closednessTac,other (macro/elab/attr/...)
+1344,Mathlib.Linter.MinImports.command#import_bumps,1.630,Mathlib,Mathlib.Linter,parser / syntax
+1345,term_↪r_,1.630,term_↪r_,term_↪r_,parser / syntax
+1346,term_→+_,1.630,term_→+_,term_→+_,parser / syntax
+1347,cfcContTac,1.630,cfcContTac,cfcContTac,other (macro/elab/attr/...)
+1348,Mathlib.Tactic.Translate.linter.translateOverwrite,1.620,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1349,Qq.doElemAssertInstancesCommute,1.620,Qq,Qq,other (macro/elab/attr/...)
+1350,Mathlib.Linter.command#reset_min_imports,1.620,Mathlib,Mathlib.Linter,parser / syntax
+1351,Mathlib.Linter.Style.linter.style.induction,1.610,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1352,Aesop.Frontend.Parser.phaseNorm,1.610,Aesop,Aesop,parser / syntax
+1353,term_/ₛ_,1.610,term_/ₛ_,term_/ₛ_,parser / syntax
+1354,term_→*_,1.610,term_→*_,term_→*_,parser / syntax
+1355,term_<i_,1.610,term_<i_,term_<i_,parser / syntax
+1356,Mathlib.Tactic.ComputeDegree.tacticMonicity!,1.610,Mathlib,Mathlib.Tactic,parser / syntax
+1357,Mathlib.Tactic.PNatToNat.tacticPnat_to_nat,1.610,Mathlib,Mathlib.Tactic,parser / syntax
+1358,Mathlib.Tactic.Polynomial.tacticPolynomial!,1.610,Mathlib,Mathlib.Tactic,parser / syntax
+1359,Mathlib.Meta.NormNum.evalNatCast,1.610,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1360,Mathlib.Tactic.Translate.linter.translateGenerateName,1.600,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1361,Mathlib.Tactic.Translate.linter.translate.warnInvalid,1.600,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1362,Aesop.Frontend.Parser.feature_,1.600,Aesop,Aesop,parser / syntax
+1363,LeanSearchClient.loogle_term,1.600,LeanSearchClient,LeanSearchClient,parser / syntax
+1364,ArithmeticFunction.arith_mult?,1.600,ArithmeticFunction,ArithmeticFunction,parser / syntax
+1365,Tactic.ReduceModChar.reduce_mod_char!,1.600,Tactic,Tactic,parser / syntax
+1366,MvPolynomial.mvPolynomialInferBaseImpl,1.600,MvPolynomial,MvPolynomial,other (macro/elab/attr/...)
+1367,Mathlib.Tactic.Translate.linter.translateReorder,1.590,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1368,term_≃o_,1.590,term_≃o_,term_≃o_,parser / syntax
+1369,Interval.termΙ,1.590,Interval,Interval,parser / syntax
+1370,CategoryTheory.aesop_cat?,1.590,CategoryTheory,CategoryTheory,parser / syntax
+1371,Topology.nhdsLT,1.590,Topology,Topology,other (macro/elab/attr/...)
+1372,Matrix.termGL,1.590,Matrix,Matrix,parser / syntax
+1373,Mathlib.Meta.NormNum.evalNatDescFactorial,1.590,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1374,Mathlib.Meta.NormNum.evalOrdinalMod,1.590,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1375,Mathlib.Linter.Style.linter.style.cases,1.580,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1376,Mathlib.Linter.Style.linter.style.admit,1.580,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1377,linter.tacticAnalysis.tryAtEachStep.fraction,1.580,linter,linter,other (macro/elab/attr/...)
+1378,Aesop.Frontend.Parser.builder_nameConstructors,1.580,Aesop,Aesop,parser / syntax
+1379,Parser.Attr.ghost_simps_proc,1.580,Parser,Parser,parser / syntax
+1380,CategoryTheory.Bicategory.termρ_,1.580,CategoryTheory,CategoryTheory,parser / syntax
+1381,CategoryTheory.MonoidalCategory.termα_,1.580,CategoryTheory,CategoryTheory,parser / syntax
+1382,CategoryTheory.MonoidalCategory.termλ_,1.580,CategoryTheory,CategoryTheory,parser / syntax
+1383,Mathlib.Tactic.TautoSet.tacticTauto_set,1.580,Mathlib,Mathlib.Tactic,parser / syntax
+1384,Mathlib.Tactic.Module.tacticMatch_scalars,1.580,Mathlib,Mathlib.Tactic,parser / syntax
+1385,Mathlib.Meta.NormNum.evalNNRealSqrt,1.580,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1386,linter.tacticAnalysis.tryAtEachStepGrindSuggestions,1.570,linter,linter,other (macro/elab/attr/...)
+1387,Mathlib.Tactic.Translate.linter.translateRedundant,1.570,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1388,Aesop.Frontend.Parser.builder_nameSimp,1.570,Aesop,Aesop,parser / syntax
+1389,Aesop.Frontend.Parser.builder_nameDestruct,1.570,Aesop,Aesop,parser / syntax
+1390,CategoryTheory.aesop_cat_nonterminal,1.570,CategoryTheory,CategoryTheory,parser / syntax
+1391,CategoryTheory.MonoidalCategory.termρ_,1.570,CategoryTheory,CategoryTheory,parser / syntax
+1392,cfcZeroTac,1.570,cfcZeroTac,cfcZeroTac,other (macro/elab/attr/...)
+1393,Mathlib.Tactic.ITauto.itauto!,1.570,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1394,Mathlib.Linter.linter.style.missingEnd,1.560,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1395,Mathlib.Linter.linter.style.longFileDefValue,1.560,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1396,Aesop.Frontend.Parser.builder_nameTactic,1.560,Aesop,Aesop,parser / syntax
+1397,Aesop.Frontend.Parser.builder_nameForward,1.560,Aesop,Aesop,parser / syntax
+1398,term_ᶜ,1.560,term_ᶜ,term_ᶜ,parser / syntax
+1399,Mathlib.Tactic.Monoidal.tacticMonoidal,1.560,Mathlib,Mathlib.Tactic,parser / syntax
+1400,Mathlib.Tactic.Module.tacticModule,1.560,Mathlib,Mathlib.Tactic,parser / syntax
+1401,measurability!,1.560,measurability!,measurability!,other (macro/elab/attr/...)
+1402,verifyGrind,1.560,verifyGrind,verifyGrind,other (macro/elab/attr/...)
+1403,Mathlib.Meta.NormNum.evalNatLCM,1.560,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1404,Mathlib.Meta.NormNum.evalIsSquareRat,1.560,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1405,Mathlib.Linter.linter.upstreamableDecl.private,1.550,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1406,Lean.Parser.Attr.closedness!,1.550,Lean,Lean.Parser,parser / syntax
+1407,Mathlib.Meta.NormNum.evalOfNat,1.550,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1408,Mathlib.Meta.NormNum.evalIntDvd,1.550,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1409,Mathlib.Meta.NormNum.evalOdd,1.550,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1410,Mathlib.Linter.Style.linter.style.nativeDecide,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1411,Mathlib.Linter.Style.linter.style.maxHeartbeats,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1412,Mathlib.Linter.linter.style.docString.empty,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1413,Mathlib.Linter.linter.style.longLine,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1414,Mathlib.Linter.linter.style.openClassical,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1415,Mathlib.Linter.linter.style.whitespace.verbose,1.540,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1416,Aesop.Frontend.Parser.builder_nameUnfold,1.540,Aesop,Aesop,parser / syntax
+1417,Aesop.Frontend.Parser.builder_nameCases,1.540,Aesop,Aesop,parser / syntax
+1418,Mathlib.Tactic.Abel.abel1,1.540,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1419,Mathlib.Tactic._aux_Mathlib_Tactic_FailIfNoProgress___elabRules_Mathlib_Tactic_failIfNoProgress_1,1.540,Mathlib,Mathlib.Tactic,parser / syntax
+1420,Aesop.BaseRuleSet.add,1.540,Aesop,Aesop,other (macro/elab/attr/...)
+1421,Mathlib.Meta.NormNum.evalFinsetSum,1.540,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1422,Mathlib.Meta.NormNum.evalOrdinalOPow,1.540,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1423,Mathlib.Linter.linter.style.cdot,1.530,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1424,Mathlib.Linter.linter.upstreamableDecl.defs,1.530,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1425,Aesop.Frontend.Parser.builder_nameApply,1.530,Aesop,Aesop,parser / syntax
+1426,Mathlib.Tactic.Find.tactic#find_,1.530,Mathlib,Mathlib.Tactic,parser / syntax
+1427,term_ᵈᵐᵃ,1.530,term_ᵈᵐᵃ,term_ᵈᵐᵃ,parser / syntax
+1428,Lean.Expr.termProd_assoc%,1.530,Lean,Lean.Expr,parser / syntax
+1429,Mathlib.Meta.NormNum.evalIntOfNat,1.530,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1430,Rat.evalIntFract,1.530,Rat,Rat,other (macro/elab/attr/...)
+1431,Mathlib.Linter.linter.style.docStringVerso,1.520,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1432,Mathlib.Tactic.Ring.tacticRing1!,1.520,Mathlib,Mathlib.Tactic,parser / syntax
+1433,termℝ,1.520,termℝ,termℝ,parser / syntax
+1434,tryAtEachStepSimpAllSuggestions,1.520,tryAtEachStepSimpAllSuggestions,tryAtEachStepSimpAllSuggestions,other (macro/elab/attr/...)
+1435,Mathlib.Meta.NormNum.evalOne,1.520,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1436,Mathlib.Meta.NormNum.evalIntGCD,1.520,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1437,Aesop.TraceOption.stats,1.510,Aesop,Aesop,other (macro/elab/attr/...)
+1438,Mathlib.Linter.linter.style.dollarSyntax,1.510,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1439,_private.Mathlib.Tactic.Translate.Core.0.Mathlib.Tactic.Translate.initFn._@.Mathlib.Tactic.Translate.Core.4063640531._hygCtx._hyg.2._boxed,1.510,Mathlib,_private,init function
+1440,Mathlib.CrossRef.stacksTagDBKerodon,1.510,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+1441,Mathlib.CrossRef.stacksTagDBStacks,1.510,Mathlib,Mathlib.CrossRef,other (macro/elab/attr/...)
+1442,Mathlib.Tactic.RingNF.tacticRing!,1.510,Mathlib,Mathlib.Tactic,parser / syntax
+1443,Set.tacticTo_encard_tac,1.510,Set,Set,parser / syntax
+1444,Aesop.TraceOption.tree,1.500,Aesop,Aesop,other (macro/elab/attr/...)
+1445,Mathlib.Linter.linter.style.show,1.500,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1446,_private.Mathlib.Tactic.Linarith.Datatypes.0.initFn._@.Mathlib.Tactic.Linarith.Datatypes.3248332875._hygCtx._hyg.2._boxed,1.500,Mathlib,_private,init function
+1447,Batteries.Tactic.tacticSplit_ands,1.500,Batteries,Batteries,parser / syntax
+1448,Mathlib.Tactic.tacticAssumption',1.500,Mathlib,Mathlib.Tactic,parser / syntax
+1449,Mathlib.Tactic.Hint.hintStx,1.500,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1450,_aux_Mathlib_Data_Fintype_Sets___elabRules_finsetStx_1,1.500,_aux_Mathlib_Data_Fintype_Sets___elabRules_finsetStx_1,_aux_Mathlib_Data_Fintype_Sets___elabRules_finsetStx_1,parser / syntax
+1451,Lean.Parser.Attr.closedness?,1.490,Lean,Lean.Parser,parser / syntax
+1452,Mathlib.Tactic.TFAE.tfaeFinish,1.490,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1453,Mathlib.Tactic.Abel.tacticAbel!,1.490,Mathlib,Mathlib.Tactic,parser / syntax
+1454,tacticBddDefault,1.490,tacticBddDefault,tacticBddDefault,parser / syntax
+1455,termℕ∞,1.490,termℕ∞,termℕ∞,parser / syntax
+1456,Mathlib.Linter.TextBased.linter.pythonStyle,1.480,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1457,Aesop.Frontend.Parser.phaseUnsafe,1.480,Aesop,Aesop,parser / syntax
+1458,Mathlib.Tactic.Find.tacticFind,1.480,Mathlib,Mathlib.Tactic,parser / syntax
+1459,tacticCompareOfLessAndEq_rfl,1.480,tacticCompareOfLessAndEq_rfl,tacticCompareOfLessAndEq_rfl,parser / syntax
+1460,term_ᵃᵒᵖ,1.480,term_ᵃᵒᵖ,term_ᵃᵒᵖ,parser / syntax
+1461,ComplexStarModule.termℑ,1.480,ComplexStarModule,ComplexStarModule,parser / syntax
+1462,Mathlib.Meta.NormNum.evalIntLCM,1.480,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1463,Aesop.Frontend.Parser.phaseSafe,1.470,Aesop,Aesop,parser / syntax
+1464,Mathlib.Tactic.clearAuxDecl,1.470,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1465,term_ᵈᵃᵃ,1.470,term_ᵈᵃᵃ,term_ᵈᵃᵃ,parser / syntax
+1466,Mathlib.Tactic.Coherence.pure_coherence_internal,1.470,Mathlib,Mathlib.Tactic,parser / syntax
+1467,Topology.term𝓝ˢ,1.470,Topology,Topology,parser / syntax
+1468,ENNReal.term∞,1.470,ENNReal,ENNReal,parser / syntax
+1469,termℂ,1.470,termℂ,termℂ,parser / syntax
+1470,commandSuppress_compilation,1.470,commandSuppress_compilation,commandSuppress_compilation,parser / syntax
+1471,Mathlib.Meta.NormNum.evalRatNum,1.470,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1472,Mathlib.Meta.NormNum.evalRatDen,1.470,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1473,Aesop.TraceOption.extraction,1.460,Aesop,Aesop,other (macro/elab/attr/...)
+1474,RatFunc.tacticSmul_tac,1.460,RatFunc,RatFunc,parser / syntax
+1475,CategoryTheory.term𝟭,1.450,CategoryTheory,CategoryTheory,parser / syntax
+1476,term_⁺,1.450,term_⁺,term_⁺,parser / syntax
+1477,Uniformity.term𝓤,1.450,Uniformity,Uniformity,parser / syntax
+1478,unitInterval.termσ,1.450,unitInterval,unitInterval,parser / syntax
+1479,Aesop.TraceOption.ruleSet,1.440,Aesop,Aesop,other (macro/elab/attr/...)
+1480,term_ᵐᵒᵖ,1.440,term_ᵐᵒᵖ,term_ᵐᵒᵖ,parser / syntax
+1481,CategoryTheory.sorryIfSorry,1.440,CategoryTheory,CategoryTheory,other (macro/elab/attr/...)
+1482,Ordinal.termω₁,1.440,Ordinal,Ordinal,parser / syntax
+1483,Mathlib.Meta.NormNum.evalLT,1.440,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1484,Rat.evalIntCeil,1.440,Rat,Rat,other (macro/elab/attr/...)
+1485,Aesop.TraceOption.forward,1.430,Aesop,Aesop,other (macro/elab/attr/...)
+1486,_private.Mathlib.Tactic.FunProp.Types.0.Mathlib.Meta.FunProp.initFn._@.Mathlib.Tactic.FunProp.Types.4092581443._hygCtx._hyg.2._boxed,1.430,Mathlib,_private,init function
+1487,Cardinal.termℵ₀,1.430,Cardinal,Cardinal,parser / syntax
+1488,_private.Mathlib.Tactic.Push.Attr.0.Mathlib.Tactic.Push.initFn._lam_1._@.Mathlib.Tactic.Push.Attr.1668288364._hygCtx._hyg.2,1.430,Mathlib,_private,init function
+1489,Aesop.TraceOption.proof,1.420,Aesop,Aesop,other (macro/elab/attr/...)
+1490,Prefunctor.term𝟭q,1.420,Prefunctor,Prefunctor,parser / syntax
+1491,term_⁺ᵐ,1.420,term_⁺ᵐ,term_⁺ᵐ,parser / syntax
+1492,Cardinal.termℵ₁,1.420,Cardinal,Cardinal,parser / syntax
+1493,Parser.Attr.coassoc_simps_proc,1.410,Parser,Parser,parser / syntax
+1494,tacticCongrm?,1.410,tacticCongrm?,tacticCongrm?,parser / syntax
+1495,Mathlib.Tactic.LibraryRewrite.tacticRw??,1.410,Mathlib,Mathlib.Tactic,parser / syntax
+1496,tacticFconstructor,1.400,tacticFconstructor,tacticFconstructor,parser / syntax
+1497,termℕ+,1.400,termℕ+,termℕ+,parser / syntax
+1498,tacticContinuity?,1.400,tacticContinuity?,tacticContinuity?,parser / syntax
+1499,Aesop.TraceOption.debug,1.390,Aesop,Aesop,other (macro/elab/attr/...)
+1500,tacticEconstructor,1.390,tacticEconstructor,tacticEconstructor,parser / syntax
+1501,term_ᵒᵈ,1.390,term_ᵒᵈ,term_ᵒᵈ,parser / syntax
+1502,attrContinuity,1.390,attrContinuity,attrContinuity,parser / syntax
+1503,Rat.evalRound,1.390,Rat,Rat,other (macro/elab/attr/...)
+1504,tacticClosedness?_,1.380,tacticClosedness?_,tacticClosedness?_,parser / syntax
+1505,_private.Mathlib.Tactic.Push.Attr.0.Mathlib.Tactic.Push.initFn._lam_1._@.Mathlib.Tactic.Push.Attr.3484215244._hygCtx._hyg.2,1.380,Mathlib,_private,init function
+1506,_private.Mathlib.Tactic.NormNum.Core.0.Mathlib.Meta.NormNum.initFn._lam_1._@.Mathlib.Tactic.NormNum.Core.525676807._hygCtx._hyg.2,1.380,Mathlib,_private,init function
+1507,Mathlib.Linter.UnusedInstancesInType.withSetBoolOptionIn._boxed,1.380,Mathlib,Mathlib.Linter,parser / syntax
+1508,linter.tacticAnalysis.dummy,1.370,linter,linter,other (macro/elab/attr/...)
+1509,_private.Mathlib.Tactic.Simps.Basic.0.initFn._@.Mathlib.Tactic.Simps.Basic.2823639423._hygCtx._hyg.2._boxed,1.370,Mathlib,_private,init function
+1510,LeanSearchClient.just_loogle_cmd,1.370,LeanSearchClient,LeanSearchClient,parser / syntax
+1511,termℚ,1.370,termℚ,termℚ,parser / syntax
+1512,termℚ≥0,1.370,termℚ≥0,termℚ≥0,parser / syntax
+1513,term_⁻ᵐ,1.370,term_⁻ᵐ,term_⁻ᵐ,parser / syntax
+1514,evalDet,1.370,evalDet,evalDet,other (macro/elab/attr/...)
+1515,Ordinal.termω,1.370,Ordinal,Ordinal,parser / syntax
+1516,Mathlib.Meta.Positivity.evalMax,1.370,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1517,Aesop.TraceOption.rpinf,1.360,Aesop,Aesop,other (macro/elab/attr/...)
+1518,ext._@.Mathlib.Tactic.Attr.Register.2811593030._hygCtx._hyg.3,1.360,ext,ext,other (macro/elab/attr/...)
+1519,term_ˣ,1.360,term_ˣ,term_ˣ,parser / syntax
+1520,_private.Mathlib.Tactic.Linter.UnusedInstancesInType.0.Mathlib.Linter.UnusedInstancesInType.initFn._@.Mathlib.Tactic.Linter.UnusedInstancesInType.2867144287._hygCtx._hyg.2._boxed,1.350,Mathlib,_private,init function
+1521,_private.Mathlib.Tactic.Linter.OverlappingInstances.0.Mathlib.Linter.OverlappingInstances.initFn._@.Mathlib.Tactic.Linter.OverlappingInstances.4094535516._hygCtx._hyg.2._boxed,1.350,Mathlib,_private,init function
+1522,statesearch.queries,1.350,statesearch,statesearch,other (macro/elab/attr/...)
+1523,_private.Mathlib.Tactic.Simps.Basic.0.initFn._@.Mathlib.Tactic.Simps.Basic.3238860256._hygCtx._hyg.2._boxed,1.350,Mathlib,_private,init function
+1524,Mathlib.Linter.TextBased.linter.trailingWhitespace,1.350,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1525,LeanSearchClient.just_loogle_tactic,1.350,LeanSearchClient,LeanSearchClient,parser / syntax
+1526,Mathlib.Tactic.Polynomial.PolyInferBaseAttr,1.350,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1527,termℤ,1.340,termℤ,termℤ,parser / syntax
+1528,term⊤,1.340,term⊤,term⊤,parser / syntax
+1529,Mathlib.Tactic.Coherence.pure_coherence,1.340,Mathlib,Mathlib.Tactic,parser / syntax
+1530,loogle.queries,1.330,loogle,loogle,other (macro/elab/attr/...)
+1531,_private.Mathlib.Tactic.FunProp.Types.0.Mathlib.Meta.FunProp.initFn._@.Mathlib.Tactic.FunProp.Types.1258255133._hygCtx._hyg.2._boxed,1.330,Mathlib,_private,init function
+1532,Batteries.Tactic._aux_Batteries_Tactic_Unreachable___elabRules_Batteries_Tactic_unreachable_1,1.330,Batteries,Batteries,parser / syntax
+1533,verifyGrindSuggestions,1.330,verifyGrindSuggestions,verifyGrindSuggestions,other (macro/elab/attr/...)
+1534,Mathlib.Meta.Positivity.evalIte,1.330,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1535,Aesop.declaredRuleSetsRef,1.320,Aesop,Aesop,other (macro/elab/attr/...)
+1536,Mathlib.Tactic.Coherence.coherence,1.320,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1537,term⊥,1.310,term⊥,term⊥,parser / syntax
+1538,Mathlib.Meta.Positivity.evalRpow,1.310,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1539,mathlib.tactic.category.log_grind,1.300,mathlib,mathlib,parser / syntax
+1540,mathlib.tactic.category.log_aesop,1.300,mathlib,mathlib,parser / syntax
+1541,Mathlib.Meta.Positivity.evalNNRatCast,1.300,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1542,_private.Mathlib.Tactic.Linter.AuxLemma.0.Mathlib.Linter.AuxLemma.auxLemmaLinter._lam_1._boxed,1.300,Mathlib,_private,parser / syntax
+1543,_private.Mathlib.Tactic.Abel.0.Mathlib.Tactic.Abel.initFn._@.Mathlib.Tactic.Abel.1862938006._hygCtx._hyg.2._boxed,1.290,Mathlib,_private,init function
+1544,Mathlib.Tactic.Monotonicity.Attr.ext,1.290,Mathlib,Mathlib.Tactic,environment extension
+1545,Mathlib.PPWithUniv.ppWithUnivAttr,1.290,Mathlib,Mathlib.PPWithUniv,other (macro/elab/attr/...)
+1546,cfcTac,1.290,cfcTac,cfcTac,other (macro/elab/attr/...)
+1547,Mathlib.Tactic.measurability?,1.290,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1548,_private.Mathlib.Tactic.CongrExclamation.0.initFn._@.Mathlib.Tactic.CongrExclamation.842475840._hygCtx._hyg.2._boxed,1.280,Mathlib,_private,init function
+1549,_private.Mathlib.Tactic.CategoryTheory.Reassoc.0.Mathlib.Tactic.Reassoc.reassocImplRef,1.280,Mathlib,_private,other (macro/elab/attr/...)
+1550,LeanSearchClient.search_term,1.280,LeanSearchClient,LeanSearchClient,parser / syntax
+1551,Mathlib.Meta.Positivity.evalRatCast,1.280,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1552,_private.Mathlib.Tactic.Widget.LibraryRewrite.0.Mathlib.Tactic.LibraryRewrite.importedRewriteLemmasExt,1.270,Mathlib,_private,environment extension
+1553,compactnessTac,1.270,compactnessTac,compactnessTac,other (macro/elab/attr/...)
+1554,Mathlib.Tactic.RingNF._aux_Mathlib_Tactic_Ring_RingNF___elabRules_Mathlib_Tactic_RingNF_ring1NF_1,1.270,Mathlib,Mathlib.Tactic,parser / syntax
+1555,Batteries.machineApplicableDeprecated,1.260,Batteries,Batteries,other (macro/elab/attr/...)
+1556,Mathlib.Tactic.Abel.abel1!,1.260,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1557,IsAbsoluteValue.Mathlib.Meta.Positivity.evalAbv,1.260,IsAbsoluteValue,IsAbsoluteValue,other (macro/elab/attr/...)
+1558,Mathlib.Meta.Positivity.evalMin,1.260,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1559,Mathlib.Meta.FunProp.morTheoremsExt,1.250,Mathlib,Mathlib.Meta,environment extension
+1560,term|___|,1.250,term|___|,term|___|,parser / syntax
+1561,Mathlib.Meta.Positivity.evalFinsetProd,1.250,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1562,_private.Plausible.DeriveArbitrary.0.Plausible.initFn._@.Plausible.DeriveArbitrary.3192332529._hygCtx._hyg.2._boxed,1.240,Plausible,_private,init function
+1563,Parser.Attr.is_poly,1.240,Parser,Parser,parser / syntax
+1564,_private.Mathlib.Tactic.FunProp.Decl.0.Mathlib.Meta.FunProp.initFn._lam_1._@.Mathlib.Tactic.FunProp.Decl.160052778._hygCtx._hyg.2,1.240,Mathlib,_private,init function
+1565,Mathlib.Meta.Positivity.evalENNRealToEReal,1.230,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1566,tacticCompactness?_,1.220,tacticCompactness?_,tacticCompactness?_,parser / syntax
+1567,Lean.Parser.Attr.closedness,1.220,Lean,Lean.Parser,parser / syntax
+1568,Mathlib.Meta.Positivity.evalNNRealRpow,1.220,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1569,linter.nightlyRegressionSet,1.210,linter,linter,other (macro/elab/attr/...)
+1570,Mathlib.Linter.TextBased.linter.whitespaceBeforeSemicolon,1.210,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1571,Batteries.Tactic.triv,1.210,Batteries,Batteries,other (macro/elab/attr/...)
+1572,CategoryTheory.cat_disch,1.210,CategoryTheory,CategoryTheory,parser / syntax
+1573,Mathlib.Meta.Positivity.evalERealToReal,1.210,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1574,Aesop.safeExpansionFailedExceptionId,1.200,Aesop,Aesop,other (macro/elab/attr/...)
+1575,Mathlib.TacticAnalysis.terminalToGrind,1.200,Mathlib,Mathlib.TacticAnalysis,parser / syntax
+1576,Mathlib.Meta.Positivity.evalPowZeroInt,1.200,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1577,Mathlib.Meta.Positivity.evalRealToEReal,1.200,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1578,Mathlib.Tactic.ToDual.translations,1.190,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1579,Mathlib.Tactic.RingNF.ring,1.190,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1580,CategoryTheory.rfl_cat,1.180,CategoryTheory,CategoryTheory,parser / syntax
+1581,Mathlib.Linter.TextBased.linter.unicodeLinter,1.170,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1582,Mathlib.Linter.TextBased.linter.modulesUpperCamelCase,1.170,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1583,Mathlib.ProxyType.elab_proxy_equiv,1.170,Mathlib,Mathlib.ProxyType,parser / syntax
+1584,tautoToGrindRegressions,1.170,tautoToGrindRegressions,tautoToGrindRegressions,other (macro/elab/attr/...)
+1585,Mathlib.Meta.Positivity.evalInv,1.170,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1586,linter.weeklyLintSet,1.160,linter,linter,other (macro/elab/attr/...)
+1587,ProofWidgets.runningRequests,1.160,ProofWidgets,ProofWidgets,other (macro/elab/attr/...)
+1588,LinearMap._aux_Mathlib_Algebra_Module_LinearMap_Defs___macroRules_LinearMap_compNotation_1,1.150,LinearMap,LinearMap,parser / syntax
+1589,Aesop.Frontend.Parser._aux_Aesop_Frontend_Command___elabRules_Aesop_Frontend_Parser_showStats_1,1.150,Aesop,Aesop,parser / syntax
+1590,Aesop.TraceOption.forwardDebug,1.140,Aesop,Aesop,other (macro/elab/attr/...)
+1591,linter.tacticAnalysis.regressions.tautoToGrind,1.140,linter,linter,other (macro/elab/attr/...)
+1592,Mathlib.Linter.TextBased.linter.modulesForbiddenWindows,1.140,Mathlib,Mathlib.Linter,other (macro/elab/attr/...)
+1593,ProofWidgets.Jsx.proofWidgetsJsxChild__1,1.140,ProofWidgets,ProofWidgets,parser / syntax
+1594,linter.tacticAnalysis.tryAtEachStep.showTiming,1.130,linter,linter,other (macro/elab/attr/...)
+1595,_private.Plausible.DeriveShrinkable.0.Plausible.initFn._@.Plausible.DeriveShrinkable.2607000457._hygCtx._hyg.2._boxed,1.130,Plausible,_private,init function
+1596,Mathlib.Tactic.ToAdditive.to_additive_do_translate,1.130,Mathlib,Mathlib.Tactic,parser / syntax
+1597,Mathlib.Tactic.ToAdditive.to_additive_dont_translate,1.130,Mathlib,Mathlib.Tactic,parser / syntax
+1598,Mathlib.Tactic.Erw?._aux_Mathlib_Tactic_ErwQuestion___elabRules_Mathlib_Tactic_Erw?_erw?_1,1.130,Mathlib,Mathlib.Tactic,parser / syntax
+1599,Aesop.BaseRuleSet.add,1.130,Aesop,Aesop,other (macro/elab/attr/...)
+1600,Mathlib.Tactic.GCongr.addGCongrLemmaEntry,1.130,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1601,ProofWidgets.Jsx.proofWidgetsJsxChild{_},1.120,ProofWidgets,ProofWidgets,parser / syntax
+1602,Mathlib.Tactic.convEta_reduce,1.110,Mathlib,Mathlib.Tactic,parser / syntax
+1603,Mathlib.Tactic._aux_Mathlib_Tactic_SimpRw___elabRules_Mathlib_Tactic_tacticSimp_rw____1,1.110,Mathlib,Mathlib.Tactic,parser / syntax
+1604,Mathlib.Tactic.DepRewrite.Conv.depRewrite,1.090,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1605,Mathlib.Tactic.convUnfold_projs,1.090,Mathlib,Mathlib.Tactic,parser / syntax
+1606,Mathlib.Tactic.FieldSimp.convField_simp__,1.090,Mathlib,Mathlib.Tactic,parser / syntax
+1607,LeanSearchClient.leanSearchCache,1.080,LeanSearchClient,LeanSearchClient,other (macro/elab/attr/...)
+1608,"ComplexInnerProductSpace.term⟪_,_⟫",1.080,ComplexInnerProductSpace,ComplexInnerProductSpace,parser / syntax
+1609,_private.Mathlib.Tactic.DeriveTraversable.0.Mathlib.Deriving.Traversable.initFn._@.Mathlib.Tactic.DeriveTraversable.1767371756._hygCtx._hyg.2._boxed,1.070,Mathlib,_private,init function
+1610,Mathlib.Tactic._aux_Mathlib_Tactic_Use___macroRules_Mathlib_Tactic_tacticUse_discharger_4,1.070,Mathlib,Mathlib.Tactic,parser / syntax
+1611,Mathlib.Tactic.Find._aux_Mathlib_Tactic_Find___elabRules_Mathlib_Tactic_Find_tactic#find__1,1.070,Mathlib,Mathlib.Tactic,parser / syntax
+1612,Mathlib.Meta.Positivity.evalRpowZero,1.070,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1613,linter.tacticAnalysis.regressions.omegaToLia,1.060,linter,linter,other (macro/elab/attr/...)
+1614,linter.tacticAnalysis.verifyGrindOnly,1.060,linter,linter,other (macro/elab/attr/...)
+1615,_private.Mathlib.Tactic.Linter.Header.0.Mathlib.Linter.Style.header.headerLinter._lam_3._boxed,1.060,Mathlib,_private,parser / syntax
+1616,LeanSearchClient.unicode_turnstile,1.050,LeanSearchClient,LeanSearchClient,parser / syntax
+1617,Mathlib.Tactic.Push.convPull____,1.050,Mathlib,Mathlib.Tactic,parser / syntax
+1618,Mathlib.Tactic.tacticCancel_denoms_,1.050,Mathlib,Mathlib.Tactic,parser / syntax
+1619,_private.Batteries.Tactic.Trans.0.Batteries.Tactic.initFn._lam_1._@.Batteries.Tactic.Trans.3788219280._hygCtx._hyg.2,1.050,Batteries,_private,init function
+1620,Mathlib.Meta.Positivity.evalERealToENNReal,1.050,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1621,_private.Mathlib.Tactic.Linarith.NNRealPreprocessor.0.Mathlib.Tactic.Linarith.initFn._@.Mathlib.Tactic.Linarith.NNRealPreprocessor.3207370124._hygCtx._hyg.2._boxed,1.040,Mathlib,_private,init function
+1622,Mathlib.Tactic.DepRewrite.Conv.depRw,1.040,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1623,Mathlib.Tactic.RingNF.ringNFConv,1.040,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1624,Mathlib.Tactic.ToAdditive.doTranslateAttr,1.030,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1625,Mathlib.Tactic.ToAdditive.translations,1.030,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1626,Mathlib.Tactic.Abel.convAbel_nf!_,1.030,Mathlib,Mathlib.Tactic,parser / syntax
+1627,Mathlib.Tactic.RingNF.convRing_nf!_,1.030,Mathlib,Mathlib.Tactic,parser / syntax
+1628,MonoidAlgebra.term__[_],1.030,MonoidAlgebra,MonoidAlgebra,parser / syntax
+1629,Qq.Impl.term_comefrom_Do_,1.020,Qq,Qq,parser / syntax
+1630,_private.Mathlib.Tactic.Push.Attr.0.Mathlib.Tactic.Push.initFn._lam_1._@.Mathlib.Tactic.Push.Attr.3484215244._hygCtx._hyg.2,1.020,Mathlib,_private,init function
+1631,Mathlib.Meta.Positivity.evalNNRealSqrt,1.020,Mathlib,Mathlib.Meta,other (macro/elab/attr/...)
+1632,ProofWidgets.Jsx.term_,1.010,ProofWidgets,ProofWidgets,parser / syntax
+1633,Mathlib.Tactic.RingNF.ringConv,1.010,Mathlib,Mathlib.Tactic,other (macro/elab/attr/...)
+1634,_private.Mathlib.Tactic.Hint.0.Mathlib.Tactic.Hint.initFn._@.Mathlib.Tactic.Hint.3357253919._hygCtx._hyg.2._boxed,1.000,Mathlib,_private,init function
+1635,Batteries.Tactic._aux_Batteries_Tactic_Trans___elabRules_Batteries_Tactic_tacticTrans____1,1.000,Batteries,Batteries,parser / syntax

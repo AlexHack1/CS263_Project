@@ -1,0 +1,92 @@
+{
+  "C:\\Users\\alexa\\Programming\\UCSB\\cs263\\CS263_Project\\bench\\HeaderOnly.lean": {
+    "runs": [
+      {
+        "is_warmup": false,
+        "wall_ms": 15603.725799999665,
+        "metrics": {
+          "elaboration": 0.16,
+          "import": 5110.0,
+          "initialization": 39.0,
+          "interpretation": 7760.0,
+          "linting": 0.519,
+          "module linting": 0.003,
+          "overlappingInstancesLinter": 2.95,
+          "parsing": 0.0093,
+          "tacticAnalysis": 18.4
+        },
+        "exit_code": 0,
+        "log": "logs\\t1\\HeaderOnly_run1.txt"
+      }
+    ],
+    "summary": {
+      "wall_ms_mean": 15603.725799999665,
+      "wall_ms_stdev": 0.0,
+      "categories": {
+        "elaboration": {
+          "mean_ms": 0.16,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            0.16
+          ]
+        },
+        "import": {
+          "mean_ms": 5110.0,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            5110.0
+          ]
+        },
+        "initialization": {
+          "mean_ms": 39.0,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            39.0
+          ]
+        },
+        "interpretation": {
+          "mean_ms": 7760.0,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            7760.0
+          ]
+        },
+        "linting": {
+          "mean_ms": 0.519,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            0.519
+          ]
+        },
+        "module linting": {
+          "mean_ms": 0.003,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            0.003
+          ]
+        },
+        "overlappingInstancesLinter": {
+          "mean_ms": 2.95,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            2.95
+          ]
+        },
+        "parsing": {
+          "mean_ms": 0.0093,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            0.0093
+          ]
+        },
+        "tacticAnalysis": {
+          "mean_ms": 18.4,
+          "stdev_ms": 0.0,
+          "runs_ms": [
+            18.4
+          ]
+        }
+      }
+    }
+  }
+}

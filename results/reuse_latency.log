@@ -1,0 +1,35 @@
+  Gen_50.lean [off] initial check: 3.83 s
+    edit at 10% (theorem 6/50): 3.027 ± 0.157 s
+    edit at 50% (theorem 25/50): 1.859 ± 0.246 s
+    edit at 90% (theorem 45/50): 0.550 ± 0.028 s
+  Gen_50.lean [on] initial check: 3.39 s
+    edit at 10% (theorem 6/50): 0.262 ± 0.007 s
+    edit at 50% (theorem 25/50): 0.290 ± 0.005 s
+    edit at 90% (theorem 45/50): 0.295 ± 0.012 s
+  Gen_50.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 90%: diagnostics identical with and without reuse
+  Gen_100.lean [off] initial check: 6.38 s
+    edit at 10% (theorem 11/100): 5.821 ± 0.518 s
+    edit at 50% (theorem 51/100): 3.182 ± 0.164 s
+    edit at 90% (theorem 90/100): 0.745 ± 0.051 s
+  Gen_100.lean [on] initial check: 6.65 s
+    edit at 10% (theorem 11/100): 0.298 ± 0.015 s
+    edit at 50% (theorem 51/100): 0.352 ± 0.009 s
+    edit at 90% (theorem 90/100): 0.367 ± 0.008 s
+  Gen_100.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 90%: diagnostics identical with and without reuse
+  Gen_200.lean [off] initial check: 12.39 s
+    edit at 10% (theorem 21/200): 10.767 ± 0.584 s
+    edit at 50% (theorem 101/200): 6.311 ± 0.394 s
+    edit at 90% (theorem 180/200): 1.556 ± 0.255 s
+  Gen_200.lean [on] initial check: 12.71 s
+    edit at 10% (theorem 21/200): 0.385 ± 0.022 s
+    edit at 50% (theorem 101/200): 0.487 ± 0.014 s
+    edit at 90% (theorem 180/200): 0.517 ± 0.008 s
+  Gen_200.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_200.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_200.lean edit at 90%: diagnostics identical with and without reuse
+wrote ../../results/reuse_latency.json
+exit=0

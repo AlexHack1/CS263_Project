@@ -1,0 +1,3 @@
+Mathlib.Data.Nat.SuccPred
+Mathlib.Algebra.Order.Ring.Nat
+Mathlib.Algebra.Order.Sub.Basic
