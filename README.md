@@ -92,37 +92,25 @@ Options (all can be set with `set_option` at the top of a file):
 
 ## Setup: building the fork
 
-Tested on Ubuntu 24.04 under WSL 2 (Windows 11). The first build compiles all of Lean and can take
-an hour; later builds after small changes take a few minutes.
+The fork builds exactly like Lean itself. Follow Lean's
+[build instructions](https://github.com/AlexHack1/lean4/blob/incremental/doc/make/index.md)
+(platform notes: [Ubuntu](https://github.com/AlexHack1/lean4/blob/incremental/doc/make/ubuntu.md),
+[WSL](https://github.com/AlexHack1/lean4/blob/incremental/doc/make/wsl.md)), with two
+differences:
 
-1. Install build dependencies:
-
-   ```bash
-   sudo apt update
-   sudo apt install -y git build-essential cmake ccache clang libgmp-dev libuv1-dev pkg-config python3
-   ```
-
-2. Install [elan](https://github.com/leanprover/elan) (Lean's version manager):
-
-   ```bash
-   curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh
-   source ~/.elan/env
-   ```
-
-3. Clone the fork and build it:
+1. Clone the fork and check out the `incremental` branch:
 
    ```bash
    git clone https://github.com/AlexHack1/lean4.git
    cd lean4
    git checkout incremental
-   cmake --preset release
-   make -C build/release -j8      # use fewer jobs if you have less than ~8 GB of RAM
    ```
 
-   The compiler ends up in `build/release/stage1/bin/lean`. After changing Lean's source, rerun only
-   the `make` line.
+   Then build as the instructions describe (we used the `release` preset; the compiler ends up in
+   `build/release/stage1/bin/lean`). We built on Ubuntu 24.04 under WSL 2.
 
-4. Register the build with elan under the name `lean4-fork`:
+2. Register the build with [elan](https://github.com/leanprover/elan) (Lean's version manager)
+   under the name `lean4-fork`:
 
    ```bash
    elan toolchain link lean4-fork build/release/stage1
