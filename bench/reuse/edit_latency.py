@@ -1,18 +1,25 @@
-"""Measure how long the Lean server takes to re-check a file after an edit inside a proof.
+"""Measure how long the Lean server takes to re-check a file after an edit to one theorem.
 
-Acts like an editor: starts `lean --server`, opens a file, and then repeatedly edits the last line
-of one theorem's proof (inserting and then removing a trailing comment, so the file returns to its
-original text). After each edit it times how long it takes until the server reports that the whole
-file has been processed again (`textDocument/waitForDiagnostics`).
+Acts like an editor: starts `lean --server`, opens a file, and then repeatedly edits one theorem
+(making an edit and then undoing it, so the file returns to its original text). After each edit it
+times how long it takes until the server reports that the whole file has been processed again
+(`textDocument/waitForDiagnostics`). Kinds of edit (`--edit`):
+
+  comment     append ` -- edit` to the last line of the proof
+  proof       insert a new first tactic `skip` into the proof (the theorem itself is re-checked)
+  whitespace  insert a blank line right after the theorem
+  statement   rename the theorem (append `'`); this changes the statement, so nothing below can be
+              reused. Done on the last theorem, it measures the overhead of the reuse checks.
 
 Each file is measured twice with the same Lean build: with `Elab.reuseBelowProofEdit` on (the
-default) and off (via `set_option` at the top of the file). Edits are made in the theorems at
-10%, 50% and 90% of the way down the file. The final diagnostics after every edit are compared
-between the two modes as a correctness check.
+default) and off (via `set_option` at the top of the file). Edits are made in the theorems at the
+given fractions of the way down the file (`--positions`, default 10%, 50%, 90%; 100% = the last
+theorem). The final diagnostics after every edit are compared between the two modes as a
+correctness check.
 
 Must run where the Lean server runs (WSL). Usage:
-  python3 edit_latency.py --lean ~/cs263/lean4/build/release/stage1/bin/lean \
-      --out ../../results/reuse_latency.json files/Gen_100.lean files/Gen_200.lean
+  python3 edit_latency.py --lean ~/cs263/lean4/build/release/stage1/bin/lean --edit proof \
+      --out ../../results/reuse_latency_proof.json files/Gen_50.lean files/Gen_100.lean
 """
 
 import argparse
@@ -25,8 +32,6 @@ import threading
 import time
 from pathlib import Path
 
-POSITIONS = [0.10, 0.50, 0.90]
-EDIT = " -- edit"
 OFF_HEADER = "set_option Elab.reuseBelowProofEdit false\n"
 
 
@@ -106,18 +111,50 @@ def utf16_len(s: str) -> int:
     return len(s.encode("utf-16-le")) // 2
 
 
-def theorem_edit_lines(text: str) -> list[int]:
-    """For each `theorem` after the preamble, the line index of the last line of its proof."""
-    lines = text.split("\n")
-    starts = [i for i, l in enumerate(lines)
-              if re.match(r"theorem (omega|simp|decide|ind|ring)_\d+", l)]
+THEOREM = re.compile(r"theorem (omega|simp|decide|ind|ring)_\d+")
+
+
+def theorems(lines: list[str]) -> list[dict]:
+    """For each generated `theorem`: its first line, the line of its first tactic, its last line."""
     result = []
-    for s in starts:
-        j = s
-        while j + 1 < len(lines) and lines[j + 1].strip():
-            j += 1
-        result.append(j)
+    for s, l in enumerate(lines):
+        if not THEOREM.match(l):
+            continue
+        tac = s
+        while not lines[tac].rstrip().endswith("by"):
+            tac += 1
+        last = tac + 1
+        while last + 1 < len(lines) and lines[last + 1].strip():
+            last += 1
+        result.append({"start": s, "tactic": tac + 1, "last": last})
     return result
+
+
+def pos(line: int, col: int) -> dict:
+    return {"line": line, "character": col}
+
+
+def edit_pair(kind: str, lines: list[str], thm: dict) -> tuple[dict, dict]:
+    """The LSP change making the edit, and the one undoing it."""
+    if kind == "comment":
+        at, text = pos(thm["last"], utf16_len(lines[thm["last"]])), " -- edit"
+        undo_end = pos(thm["last"], at["character"] + utf16_len(text))
+    elif kind == "whitespace":
+        at, text = pos(thm["last"], utf16_len(lines[thm["last"]])), "\n"
+        undo_end = pos(thm["last"] + 1, 0)
+    elif kind == "proof":
+        line = lines[thm["tactic"]]
+        indent = len(line) - len(line.lstrip(" "))
+        at, text = pos(thm["tactic"], indent), "skip\n" + " " * indent
+        undo_end = pos(thm["tactic"] + 1, indent)
+    elif kind == "statement":
+        name = THEOREM.match(lines[thm["start"]]).end()
+        at, text = pos(thm["start"], name), "'"
+        undo_end = pos(thm["start"], name + 1)
+    else:
+        raise ValueError(kind)
+    return ({"range": {"start": at, "end": at}, "text": text},
+            {"range": {"start": at, "end": undo_end}, "text": ""})
 
 
 def normalize_diags(diags: list, line_offset: int) -> list:
@@ -126,14 +163,15 @@ def normalize_diags(diags: list, line_offset: int) -> list:
                    d["range"]["start"]["character"]) for d in diags)
 
 
-def measure_file(lean: str, path: Path, mode: str, warmup: int, runs: int) -> dict:
+def measure_file(lean: str, path: Path, mode: str, edit: str, positions: list[float],
+                 warmup: int, runs: int) -> dict:
     text = path.read_text(encoding="utf-8")
     line_offset = 0
     if mode == "off":
         text = OFF_HEADER + text
         line_offset = 1
     lines = text.split("\n")
-    edit_lines = theorem_edit_lines(text)
+    thms = theorems(lines)
     uri = path.with_name(f"{path.stem}_{mode}.lean").resolve().as_uri()
 
     server = LeanServer(lean, path.parent.resolve())
@@ -145,28 +183,19 @@ def measure_file(lean: str, path: Path, mode: str, warmup: int, runs: int) -> di
     open_s = time.perf_counter() - t0
     print(f"  {path.name} [{mode}] initial check: {open_s:.2f} s", flush=True)
 
-    result = {"file": path.name, "mode": mode, "theorems": len(edit_lines),
+    result = {"file": path.name, "mode": mode, "edit": edit, "theorems": len(thms),
               "initial_check_s": open_s, "positions": {}}
-    for frac in POSITIONS:
-        idx = min(len(edit_lines) - 1, round(frac * (len(edit_lines) - 1)))
-        line = edit_lines[idx]
-        col = utf16_len(lines[line])
+    for frac in positions:
+        idx = min(len(thms) - 1, round(frac * (len(thms) - 1)))
+        changes = edit_pair(edit, lines, thms[idx])
         samples, diags = [], []
         for rep in range(warmup + runs):
-            for kind in ("insert", "delete"):
+            for change in changes:
                 version += 1
-                if kind == "insert":
-                    rng = {"start": {"line": line, "character": col},
-                           "end": {"line": line, "character": col}}
-                    new_text = EDIT
-                else:
-                    rng = {"start": {"line": line, "character": col},
-                           "end": {"line": line, "character": col + utf16_len(EDIT)}}
-                    new_text = ""
                 t0 = time.perf_counter()
                 server.notify("textDocument/didChange", {
                     "textDocument": {"uri": uri, "version": version},
-                    "contentChanges": [{"range": rng, "text": new_text}]})
+                    "contentChanges": [change]})
                 server.request("textDocument/waitForDiagnostics", {"uri": uri, "version": version})
                 elapsed = time.perf_counter() - t0
                 if rep >= warmup:
@@ -175,11 +204,12 @@ def measure_file(lean: str, path: Path, mode: str, warmup: int, runs: int) -> di
                     diags.append(normalize_diags(server.diagnostics.get(version, []), line_offset))
         mean = statistics.mean(samples)
         sd = statistics.stdev(samples) if len(samples) > 1 else 0.0
-        print(f"    edit at {int(frac * 100)}% (theorem {idx + 1}/{len(edit_lines)}): "
-              f"{mean:.3f} ± {sd:.3f} s", flush=True)
+        print(f"    {edit} edit at {int(frac * 100)}% (theorem {idx + 1}/{len(thms)}): "
+              f"{mean:.3f} ± {sd:.3f} s (median {statistics.median(samples):.3f})", flush=True)
         result["positions"][str(frac)] = {
-            "theorem_index": idx, "line": line - line_offset, "samples_s": samples,
-            "mean_s": mean, "sd_s": sd, "diagnostics": diags}
+            "theorem_index": idx, "line": thms[idx]["start"] - line_offset, "samples_s": samples,
+            "mean_s": mean, "sd_s": sd, "median_s": statistics.median(samples),
+            "diagnostics": diags}
     server.close()
     return result
 
@@ -188,6 +218,10 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("files", nargs="+", type=Path)
     ap.add_argument("--lean", required=True, help="path to the (forked) lean binary")
+    ap.add_argument("--edit", choices=["comment", "proof", "whitespace", "statement"],
+                    default="comment", help="kind of edit (see above)")
+    ap.add_argument("--positions", type=float, nargs="+", default=[0.10, 0.50, 0.90],
+                    help="fractions of the way down the file of the edited theorems")
     ap.add_argument("--warmup", type=int, default=1, help="warmup edit pairs per position")
     ap.add_argument("--runs", type=int, default=5, help="measured edit pairs per position")
     ap.add_argument("--out", type=Path, required=True)
@@ -197,11 +231,11 @@ def main() -> None:
     for path in args.files:
         per_mode = {}
         for mode in ("off", "on"):
-            per_mode[mode] = measure_file(os.path.expanduser(args.lean), path, mode,
-                                          args.warmup, args.runs)
+            per_mode[mode] = measure_file(os.path.expanduser(args.lean), path, mode, args.edit,
+                                          args.positions, args.warmup, args.runs)
             results.append(per_mode[mode])
         # correctness: diagnostics after every edit must be identical with and without reuse
-        for frac in POSITIONS:
+        for frac in args.positions:
             off = per_mode["off"]["positions"][str(frac)]["diagnostics"]
             on = per_mode["on"]["positions"][str(frac)]["diagnostics"]
             same = off == on

@@ -1,0 +1,57 @@
+  Gen_50.lean [off] initial check: 3.63 s
+    whitespace edit at 10% (theorem 6/50): 2.554 ± 0.184 s (median 2.503)
+    whitespace edit at 50% (theorem 25/50): 1.530 ± 0.066 s (median 1.515)
+    whitespace edit at 90% (theorem 45/50): 0.492 ± 0.039 s (median 0.479)
+  Gen_50.lean [on] initial check: 3.18 s
+    whitespace edit at 10% (theorem 6/50): 0.262 ± 0.010 s (median 0.263)
+    whitespace edit at 50% (theorem 25/50): 0.291 ± 0.007 s (median 0.291)
+    whitespace edit at 90% (theorem 45/50): 0.291 ± 0.005 s (median 0.292)
+  Gen_50.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 90%: diagnostics identical with and without reuse
+  Gen_100.lean [off] initial check: 5.47 s
+    whitespace edit at 10% (theorem 11/100): 4.886 ± 0.070 s (median 4.888)
+    whitespace edit at 50% (theorem 51/100): 2.876 ± 0.071 s (median 2.895)
+    whitespace edit at 90% (theorem 90/100): 0.684 ± 0.022 s (median 0.685)
+  Gen_100.lean [on] initial check: 5.69 s
+    whitespace edit at 10% (theorem 11/100): 0.306 ± 0.010 s (median 0.307)
+    whitespace edit at 50% (theorem 51/100): 0.360 ± 0.010 s (median 0.358)
+    whitespace edit at 90% (theorem 90/100): 0.365 ± 0.005 s (median 0.364)
+  Gen_100.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 90%: diagnostics identical with and without reuse
+wrote out/reuse_latency_whitespace.json
+  Gen_50.lean [off] initial check: 3.08 s
+    proof edit at 10% (theorem 6/50): 2.507 ± 0.082 s (median 2.463)
+    proof edit at 50% (theorem 25/50): 1.504 ± 0.038 s (median 1.498)
+    proof edit at 90% (theorem 45/50): 0.496 ± 0.021 s (median 0.491)
+  Gen_50.lean [on] initial check: 3.03 s
+    proof edit at 10% (theorem 6/50): 0.265 ± 0.006 s (median 0.264)
+    proof edit at 50% (theorem 25/50): 0.279 ± 0.015 s (median 0.277)
+    proof edit at 90% (theorem 45/50): 0.295 ± 0.009 s (median 0.291)
+  Gen_50.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_50.lean edit at 90%: diagnostics identical with and without reuse
+  Gen_100.lean [off] initial check: 5.97 s
+    proof edit at 10% (theorem 11/100): 4.943 ± 0.100 s (median 4.948)
+    proof edit at 50% (theorem 51/100): 2.908 ± 0.048 s (median 2.906)
+    proof edit at 90% (theorem 90/100): 0.682 ± 0.021 s (median 0.682)
+  Gen_100.lean [on] initial check: 5.61 s
+    proof edit at 10% (theorem 11/100): 0.305 ± 0.015 s (median 0.306)
+    proof edit at 50% (theorem 51/100): 0.357 ± 0.015 s (median 0.353)
+    proof edit at 90% (theorem 90/100): 0.370 ± 0.007 s (median 0.369)
+  Gen_100.lean edit at 10%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 50%: diagnostics identical with and without reuse
+  Gen_100.lean edit at 90%: diagnostics identical with and without reuse
+wrote out/reuse_latency_proof.json
+  Gen_50.lean [off] initial check: 3.14 s
+    statement edit at 100% (theorem 50/50): 0.237 ± 0.007 s (median 0.240)
+  Gen_50.lean [on] initial check: 3.35 s
+    statement edit at 100% (theorem 50/50): 0.234 ± 0.009 s (median 0.233)
+  Gen_50.lean edit at 100%: diagnostics identical with and without reuse
+  Gen_100.lean [off] initial check: 5.58 s
+    statement edit at 100% (theorem 100/100): 0.263 ± 0.005 s (median 0.262)
+  Gen_100.lean [on] initial check: 5.50 s
+    statement edit at 100% (theorem 100/100): 0.264 ± 0.006 s (median 0.262)
+  Gen_100.lean edit at 100%: diagnostics identical with and without reuse
+wrote out/reuse_overhead.json
